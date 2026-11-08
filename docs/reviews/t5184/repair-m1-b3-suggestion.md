@@ -10,6 +10,18 @@ Audience: repository developers / agents. Internal technical artifact; external-
 
 ---
 
+## 0.1 定性修正（2026-11-08）
+
+本报告标题与 §0 中的 `UNDECIDABLE` 标签应读作 **「证据充分但结果风险被拒」（③ 只登记不改）**，**不是**「证据不足」：
+
+- 本报告 §0 自身已记录 **GM-1 evidence = Sufficient**（GB/T-4960.9 `:110` 把 `fusion`/`核聚变`/`nuclear fusion` 映射到同一权威 cid `fusion`）与 **GM-4 = Feasible**（scratch 变异可通过全部门禁）；
+- 实际阻断是**结果风险**：把领域名 `核聚变` 挂到自述 `Generic academic glue word` 的 `fusion` 概念，且 `allowlist_zh.txt` 钉住 `核聚变`；
+- 该定性与 `.github/plans/completed/5184-m3-m1-repair.md` §8.5 rev 4（R11）及 `docs/reviews/t5184/repair-m1-execution.md` §5 **O-5** 一致。
+
+**本节不改变任何数据、结论或 M1 计数**（`m1-summary.md` 仍为 55 PASS / 9 FAIL / 0 UNDECIDABLE）。
+
+---
+
 ## 0. Summary of the decision
 
 | Aspect | Result |
