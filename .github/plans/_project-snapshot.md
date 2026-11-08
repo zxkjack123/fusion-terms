@@ -2,7 +2,7 @@
 
 **Generated**: 2026-10-25
 **Updated**: 2026-11-08 (v2026.11.08 release; counts re-measured with `python3 -m pipeline.validate_registry` — **use that caliber only**)
-**Release**: `v2026.10.29` (tag → release commit)；**下方 registry 计数为 2026-11-06 HEAD 实测值，不是该 release 的值**
+**Release**: `v2026.11.08` (tag → release commit)；**下方 registry 计数即 v2026.11.08 的实测值**
 
 ## Architecture
 
@@ -93,4 +93,4 @@ ruff check . && ruff format --check .               # Lint + format check
 ## Tag Convention
 
 - Semantic versioning: `vYYYY.MM.DD[.N]`
-- Latest tags: v2026.10.29, v2026.10.25, v2026.08.12
+- Latest tags: v2026.11.08, v2026.10.30, v2026.10.29
