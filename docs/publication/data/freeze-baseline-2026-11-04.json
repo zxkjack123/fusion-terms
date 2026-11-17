@@ -1,0 +1,110 @@
+{
+  "schema": "fusion-terms/publication-baseline/1",
+  "captured_at": "2026-11-04",
+  "status": "PRE-TAG / registry-verified (numbers citable once tagged)",
+  "repository": "/home/gw/opt/fusion-terms",
+  "git": {
+    "head": "1d2dfc1",
+    "latest_tag": "v2026.10.30",
+    "latest_tag_commit": "fa34be1",
+    "commits_ahead_of_tag": 70,
+    "tracked_clean": true,
+    "untracked_publication_files": [
+      "docs/publication/",
+      "evaluation/",
+      "scripts/paper_audit.py",
+      "scripts/sample_gold.py",
+      "tests/test_paper_audit.py",
+      "tests/test_sample_gold.py",
+      ".github/plans/publication-program-lre-scientificdata.md"
+    ]
+  },
+  "checks": {
+    "pytest": {
+      "passed": 191,
+      "failed": 0,
+      "duration_s": 7.18,
+      "command": "python3 -m pytest -o addopts=\"\" -q"
+    },
+    "validate_registry": {
+      "exit_code": 0,
+      "stdout": "registry OK: 3076 concepts, 10249 aliases, 3203 evidence rows, 6152 definitions"
+    }
+  },
+  "counts": {
+    "concepts": 3076,
+    "concepts_unique_id": 3076,
+    "aliases_raw_rows": 10269,
+    "aliases_unique_pairs": 10249,
+    "aliases_duplicate_pairs": 20,
+    "definitions": 6152,
+    "definitions_en": 3076,
+    "definitions_zh": 3076,
+    "evidence_rows": 3203,
+    "evidence_with_quote": 2163,
+    "evidence_empty_quote": 1040,
+    "concepts_empty_preferred_zh": 19,
+    "concepts_empty_preferred_en": 0
+  },
+  "integrity": {
+    "alias_orphans": 0,
+    "definition_orphans": 0,
+    "evidence_orphans": 0,
+    "concepts_without_alias": 0,
+    "concepts_without_definition": 0,
+    "concepts_without_evidence": 0
+  },
+  "alias_kind": {
+    "preferred": 5451,
+    "alias": 2670,
+    "forbidden": 1554,
+    "deprecated": 594
+  },
+  "alias_lang": {
+    "zh": 5097,
+    "en": 4756,
+    "abbr": 386,
+    "mixed": 28,
+    "unknown": 2
+  },
+  "concept_source": {
+    "corpus": 1872,
+    "IAEA-safety-glossary": 787,
+    "GB/T-4960.9": 340,
+    "ITER-glossary": 77
+  },
+  "definition_source": {
+    "internal:dict-improvements": 2411,
+    "corpus": 1329,
+    "IAEA-safety-glossary": 858,
+    "translated:IAEA-safety-glossary": 705,
+    "GB/T-4960.9": 617,
+    "ITER-glossary": 144,
+    "translated:ITER-glossary": 42,
+    "url_keyed": 46
+  },
+  "evidence_source_class": {
+    "internal": 1665,
+    "http": 1499,
+    "other": 39
+  },
+  "derived_rates": {
+    "evidence_quote_completeness": 0.6753,
+    "preferred_zh_completeness": 0.9938,
+    "definitions_verbatim_named_glossary": 0.2632,
+    "definitions_internal_opaque": 0.3919,
+    "evidence_internal_share": 0.5198,
+    "evidence_external_share": 0.468
+  },
+  "sha256": {
+    "terms/registry/concepts.tsv": "41b73ab2f3f19ba8d3081dec252f29417cbb0fd8af0a062787e14aa9a660c3bf",
+    "terms/registry/aliases.tsv": "f9739c1d4186741ddeed1b3003b0d325be92f5a8db0d7f4a477979cc4a38f38b",
+    "terms/registry/definitions.tsv": "380aa5445c1fb8379fc24f18373cc4a0ffed9152be4787b25e39fe227b626ace",
+    "terms/registry/evidence.tsv": "35191d3bb2ec6a006c5d485e65af251e087549b17bd8d4c795151ff7bfd79708"
+  },
+  "notes": [
+    "Registry content re-audited at HEAD 1d2dfc1 after commit 5013321 (物理溅射 alias->preferred); all counts, distributions, derived rates and file SHA256 are identical to the 2026-11-04 measurement.",
+    "Numbers are reproducible with: python3 scripts/paper_audit.py --out-json <path>.",
+    "Still not a citable snapshot until a paper-* tag is created on a clean tree."
+  ]
+}

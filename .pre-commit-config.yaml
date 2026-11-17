@@ -19,6 +19,18 @@ repos:
         args: ["."]
         pass_filenames: false
 
+  - repo: local
+    hooks:
+      # Registry integrity gate: a bad row must not reach history. README/CONTRIBUTING
+      # require validate_registry before committing registry edits; this is the mechanical
+      # enforcement of that sentence. Runs whenever anything under terms/ is staged.
+      - id: validate-registry
+        name: validate terminology registry
+        entry: python3 -m pipeline.validate_registry
+        language: system
+        files: ^terms/
+        pass_filenames: false
+
   # Run unit tests on commit (fast for this repo). Disable with SKIP=pytest if needed.
   - repo: local
     hooks:
