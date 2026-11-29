@@ -94,3 +94,8 @@ traces/
 # Registry evidence bundles are machine-local; preserve historical runs.
 artifacts/registry-evidence/*
 !artifacts/registry-evidence/README.md
+
+# 软著/交付物渲染件（PDF 与分割件，可由 deliverables/build_*.py 重建；docx 与 src 正文源必须入库）
+deliverables/build/
+# 说明书正文的旧快照（非源，源是 deliverables/src/manual/）；盘上保留，不入库
+deliverables/src/manual.bak-*/
