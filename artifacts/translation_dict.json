@@ -937,8 +937,10 @@
     "backing pump": "粗抽泵",
     "baffle": "挡板",
     "baffle element": "阻隔部件",
-    "bake-out": "烘烤除气",
-    "bakeout": "烘烤除气",
+    "bake-out": "烘烤",
+    "bakeout": "烘烤",
+    "baking": "烘烤",
+    "baking out": "烘烤",
     "balance burning": "平衡燃烧",
     "balance of plant": "电站辅助系统",
     "balance-of-plant": "电站辅助系统",
@@ -4554,7 +4556,7 @@
     "use": "使用",
     "vacancy": "空位",
     "vacancy defect": "空位",
-    "vacuum bakeout": "烘烤除气",
+    "vacuum bakeout": "烘烤",
     "vacuum leak": "真空泄漏",
     "vacuum leak rate": "真空漏率",
     "vacuum pumping": "真空抽气",
@@ -6264,10 +6266,10 @@
     }
   },
   "metadata": {
-    "generated_at": "2026-11-08",
-    "pairs_en2zh": 4676,
+    "generated_at": "2026-12-09",
+    "pairs_en2zh": 4678,
     "pairs_en2zh_short": 396,
-    "pairs_zh2en": 3419
+    "pairs_zh2en": 3420
   },
   "schema_version": 2,
   "zh2en": {
@@ -8470,6 +8472,7 @@
     "点火条件": "ignition condition",
     "点火温度": "ignition temperature",
     "点蚀": "Pitting Corrosion",
+    "烘烤": "bakeout",
     "烘烤除气": "bakeout",
     "烧蚀体": "ablator",
     "烧蚀前沿": "ablation front",

@@ -3437,7 +3437,7 @@ REBCO磁带	rebco	zh	forbidden	误译tape：正确为 REBCO带材
 # ==== Batch 2E: tritium, fuel cycle, safety ====
 硼处理	boronization	zh	deprecated	笼统化：应为 硼化
 硼化处理	boronization	zh	deprecated	啰嗦：应为 硼化
-烘烤	bakeout	zh	deprecated	缺修饰：应为 烘烤除气
+烘烤	bakeout	zh	preferred	preferred zh
 焚烧控制	burn-control	zh	forbidden	误译burn：聚变应为 燃烧控制
 容量系数	capacity-factor	zh	forbidden	误译factor：正确为 容量因子
 接触辐射率	contact-dose-rate	zh	forbidden	误译dose rate：正确为 接触剂量率
@@ -7091,9 +7091,11 @@ exhaust processing	tokamak-exhaust-processing-system	en	alias	generic short form
 # ==== Wall conditioning: preferred_zh corrections + variant coverage ====
 壁调理	wall-conditioning	zh	preferred	preferred zh
 壁清洁	wall-conditioning	zh	forbidden	不规范：正确为 壁调理
-烘烤除气	bakeout	zh	preferred	preferred zh
-低温烘烤	bakeout	zh	deprecated	非标准：应为 烘烤除气
+烘烤除气	bakeout	zh	alias	说明性别名：强调除气目的或效果
+低温烘烤	bakeout	zh	deprecated	非标准：应为 烘烤
 bake-out	bakeout	en	alias	hyphenated variant
+baking	bakeout	en	alias	
+baking out	bakeout	en	alias	
 锂化	lithium-coating	zh	preferred	preferred zh
 辉光清洗	glow-discharge-cleaning	zh	deprecated	缩略：应为 辉光放电清洗
 辉光放电清理	glow-discharge-cleaning	zh	deprecated	非标准：应为 辉光放电清洗

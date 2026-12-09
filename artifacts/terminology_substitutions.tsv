@@ -245,7 +245,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 低温容器	低温恒温器	deprecated	zh	非标准：应为 低温恒温器
 低温工厂	低温制冷系统	forbidden	zh	误译plant：正确为 低温制冷系统
 低温恒温箱	低温恒温器	deprecated	zh	非标准：应为 低温恒温器
-低温烘烤	烘烤除气	deprecated	zh	非标准：应为 烘烤除气
+低温烘烤	烘烤	deprecated	zh	非标准：应为 烘烤
 低温目标	低温靶	forbidden	zh	误译target：正确为 低温靶
 低温超级导体	低温超导体	forbidden	zh	误译super-(超导≠超级导)：正确为 低温超导体
 低温颗粒	低温弹丸	forbidden	zh	误译pellet：正确为 低温弹丸
@@ -1224,7 +1224,6 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 点火点温度	点火温度	deprecated	zh	internal:dict-improvements
 点燃	点火	forbidden	zh	误译ignition(聚变义)：正确为 点火
 点燃温度	点火温度	forbidden	zh	internal:dict-improvements
-烘烤	烘烤除气	deprecated	zh	缺修饰：应为 烘烤除气
 热交换器	换热器	deprecated	zh	非标准：工程应为 换热器
 热休克	热冲击	forbidden	zh	误用医学义：正确为 热冲击
 热传导性	热导率	forbidden	zh	误译conductivity(热导率≠传导性)：正确为 热导率
