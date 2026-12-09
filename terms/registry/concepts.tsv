@@ -797,7 +797,7 @@ thermo-mechanical-analysis	method	热机械分析	thermo-mechanical analysis		ac
 vacuum-pumping	system	真空抽气	vacuum pumping		active	Pumping system maintaining vacuum vessel base pressure	corpus
 base-pressure	metric	本底气压	base pressure		active	Vacuum vessel background pressure before plasma operation	corpus
 outgassing	concept	出气	outgassing		active	Release of adsorbed gases from vacuum vessel walls	corpus
-bakeout	method	烘烤除气	bakeout		active	High-temperature degassing to reduce base pressure	corpus
+bakeout	method	烘烤	bakeout		active	Vacuum heating to desorb water and impurities and reduce base pressure	corpus
 gas-injection-valve	system	进气阀	gas injection valve		active	Fast electromagnetic valve for gas injection	corpus
 pellet-guide-tube	system	弹丸导管	pellet guide tube		active	Curved tube guiding pellets from injector to plasma	corpus
 pellet-ablation	concept	弹丸烧蚀	pellet ablation		active	Fuel pellet surface ablation in hot plasma	corpus

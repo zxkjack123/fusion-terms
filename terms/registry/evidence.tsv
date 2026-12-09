@@ -730,6 +730,12 @@ vacuum-pumping	internal:expansion:batch-32	VV pumping system	copilot	2026-03-17
 base-pressure	internal:expansion:batch-32	Background vacuum pressure	copilot	2026-03-17
 outgassing	internal:expansion:batch-32	Wall adsorbed gas release	copilot	2026-03-17
 bakeout	internal:expansion:batch-32	High-temperature degassing	copilot	2026-03-17
+bakeout	https://doi.org/10.13385/j.cnki.vacuum.2015.01.12	中文关键词：真空度/烘烤/除气/拟合函数；英文关键词：vacuum degree/baking/degassing/fitting function	hongyi652	2026-12-09
+bakeout	https://hdlgc.xml-journal.net/article/id/1ac94acc-96c7-485b-9254-5b553470834b	中文题名使用“热烘烤”，英文题名使用“Baking out System”；中文摘要使用“250℃壁处理烘烤”，英文摘要使用“250℃ baking out”及“baking of the vacuum vessel”	hongyi652	2026-12-09
+bakeout	https://doi.org/10.7498/aps.61.205203	中文正文第3.1节标题为“烘烤壁处理”；英文关键词为“wall conditioning / glow discharge cleaning / baking”	hongyi652	2026-12-09
+bakeout	https://doi.org/10.1016/0022-3115(80)90303-7	In-situ vacuum vessel treatments include “(1) vacuum baking; (2) discharge cleaning; and (3) gettering”	hongyi652	2026-12-09
+bakeout	https://doi.org/10.1080/15361055.2023.2241004	Wall-conditioning techniques include “baking and glow discharge cleaning (GDC)”	hongyi652	2026-12-09
+bakeout	https://doi.org/10.5757/ASCT.2017.26.5.95	The review uses “Bakeout is one of the most commonly used procedures” and “Baking is either carried out under vacuum or in air” for the same outgassing-reduction procedure	hongyi652	2026-12-09
 gas-injection-valve	internal:expansion:batch-32	Fast gas valve	copilot	2026-03-17
 pellet-guide-tube	internal:expansion:batch-32	Pellet curved guide tube	copilot	2026-03-17
 pellet-ablation	internal:expansion:batch-32	Pellet surface ablation	copilot	2026-03-17
