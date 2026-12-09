@@ -1,0 +1,31 @@
+# term	status	zh	en	concept_id	category	definition
+island width	new	岛宽	island width	island-width	metric	Magnetic island full width w of a tearing mode; closed-flux region bounded by the separatrix.
+island half-width	new	岛半宽	island half-width	island-half-width	metric	Half the island full width; the form used in analytic island-evolution expressions.
+reconnected flux	new	已重联磁通	reconnected flux	reconnected-flux	metric	Magnetic flux reconnected across the tearing layer / island separatrix during island growth.
+magnetic diffusivity	new	磁扩散率	magnetic diffusivity	magnetic-diffusivity	metric	Resistive diffusion coefficient of the magnetic field, eta/mu_0, in resistive MHD.
+marginal stability	new	临界稳定	marginal stability	marginal-stability	concept	Zero-linear-growth boundary; for the tearing mode the condition Delta-prime = 0.
+eigenvalue	new	本征值	eigenvalue	eigenvalue	metric	Radial eigenvalue of the tearing-mode radial equation.
+eigenfunction	new	本征函数	eigenfunction	eigenfunction	concept	Radial eigenfunction of the tearing-mode radial equation.
+radial mode equation	new	径向模方程	radial mode equation	radial-mode-equation	concept	Reduced-MHD radial equation solved in the outer ideal region and matched to the layer.
+tearing layer	new	撕裂层	tearing layer	tearing-layer	concept	Resistive inner layer of finite width in which the ideal solution is matched to the resistive one.
+tearing stability index	new	撕裂稳定性指数	tearing stability index	tearing-stability-index	metric	Delta-prime: jump in the logarithmic derivative of the outer radial eigenfunction across the layer.
+poloidal mode number	new	极向模数	poloidal mode number	poloidal-mode-number	metric	Poloidal harmonic number m of the perturbation.
+toroidal mode number	new	环向模数	toroidal mode number	toroidal-mode-number	metric	Toroidal harmonic number n of the perturbation.
+current sheet	new	电流片	current sheet	current-sheet	concept	Localized current concentration forming in the tearing layer.
+ion sound speed	new	离子声速	ion sound speed	ion-sound-speed	metric	Ion sound speed c_s = sqrt(T_e/m_i); sets the resistive layer width and the island threshold scale.
+Alfvén speed	new	阿尔芬速度	Alfvén speed	alfven-speed	metric	Alfvén velocity v_A = B/sqrt(mu_0 rho); the Alfvén time normalisation of MHD growth rates.
+resistive wall	new	电阻壁	resistive wall	resistive-wall	concept	Wall of finite conductivity; its finite penetration time is what makes the resistive wall mode grow.
+conducting wall	new	导体壁	conducting wall	conducting-wall	concept	Perfectly conducting wall boundary condition; suppresses the external kink and sets the no-wall stability limit.
+feedback stabilization	new	反馈稳定	feedback stabilization	feedback-stabilization	method	Active feedback control of a tearing mode or resistive wall mode using sensors and coils.
+tearing mode equation	new	撕裂模方程	tearing mode equation	tearing-mode-equation	concept	The modified Rutherford equation governing nonlinear island width evolution.
+Rutherford equation	new	Rutherford 方程	Rutherford equation	rutherford-equation	concept	Nonlinear island-evolution equation for the tearing mode in the constant-psi limit.
+quasi-linear	new	准线性	quasi-linear	quasi-linear	concept	Quasi-linear treatment in which the mode modifies the equilibrium profiles it depends on.
+seed island	new	种子岛	seed island	seed-island	concept	Seed magnetic island that must exceed the NTM threshold before the mode grows.
+polarization current	new	极化电流	polarization current	polarization-current	concept	Polarization-current term in the modified Rutherford equation, from finite ion inertia.
+diamagnetic drift frequency	new	抗磁漂移频率	diamagnetic drift frequency	diamagnetic-drift-frequency	metric	Diamagnetic frequency omega_star entering the NTM threshold and the island rotation.
+plasma viscosity	new	粘性	plasma viscosity	plasma-viscosity	metric	Momentum diffusivity of the plasma; the viscosity term in the layer and in the modified Rutherford equation.
+collisionless	new	无碰撞	collisionless	collisionless	concept	Collisionless regime: the collisionless / semi-collisional limits of the tearing layer.
+saturation	new	饱和	saturation	saturation	concept	Nonlinear saturation of the island width; the saturated island sets the confinement degradation.
+tokamak equilibrium	new	托卡马克平衡	tokamak equilibrium	tokamak-equilibrium	concept	Axisymmetric equilibrium about which the tearing perturbation is expanded.
+boundary layer	new	边界层	boundary layer	boundary-layer	concept	Thin layer separating the ideal outer region from the resistive inner region.
+wavenumber	new	波数	wavenumber	wavenumber	metric	Wave number of the perturbation, in poloidal or perpendicular form depending on context.

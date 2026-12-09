@@ -551,3 +551,37 @@ def test_validate_registry_allows_acronym_present_in_en_or_preferred_en(
     )
     p = _run_validator(repo_root, terms_dir)
     assert p.returncode == 0, f"legitimate acronyms must pass:\n{p.stdout}\n{p.stderr}"
+
+
+def test_validate_registry_rejects_conflicting_kinds_for_same_pair(
+    tmp_path: Path,
+) -> None:
+    """One string + one concept must carry ONE kind, not a ruling and a licence.
+
+    Regression for T-6185: a batch import re-attached a `forbidden` string as
+    `alias`, leaving the pair both banned and approved, so downstream consumers
+    could not tell which ruling governed it.
+    """
+    repo_root = Path(__file__).resolve().parents[1]
+
+    terms_dir = tmp_path / "terms"
+    terms_dir.mkdir(parents=True, exist_ok=True)
+    (terms_dir / "allowlist_zh.txt").write_text("\n", encoding="utf-8")
+    (terms_dir / "allowlist_en.txt").write_text("\n", encoding="utf-8")
+
+    _write_registry_tables(
+        terms_dir,
+        concepts="iter\tdevice\t\t\t\tactive\t\t\n",
+        aliases=(
+            "# alias\tconcept_id\tlang\tkind\n"
+            "ITER\titer\tabbr\tpreferred\n"
+            "国际热核聚变实验堆\titer\tzh\tforbidden\n"
+            "国际热核聚变实验堆\titer\tzh\talias\n"
+        ),
+        evidence="iter\thttps://www.iter.org\t\t\t2026-02-04\n",
+    )
+
+    p = _run_validator(repo_root, terms_dir)
+    assert p.returncode != 0
+    combined = (p.stdout or "") + "\n" + (p.stderr or "")
+    assert "conflicting kinds" in combined, combined

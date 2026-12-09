@@ -4598,8 +4598,8 @@
     "voxel geometry": "体素模型",
     "voxel model": "体素模型",
     "wall": "壁",
-    "wall conditioning": "壁调理",
-    "wall conditioning technique": "壁调理",
+    "wall conditioning": "壁处理",
+    "wall conditioning technique": "壁处理",
     "wall etch": "壁腐蚀",
     "wall loading": "壁载荷",
     "wall material migration": "材料迁移",
@@ -6264,7 +6264,7 @@
     }
   },
   "metadata": {
-    "generated_at": "2026-11-08",
+    "generated_at": "2026-12-02",
     "pairs_en2zh": 4676,
     "pairs_en2zh_short": 396,
     "pairs_zh2en": 3419
@@ -7555,11 +7555,11 @@
     "壁": "wall",
     "壁侵蚀寿命": "erosion lifetime",
     "壁内屏蔽": "in-wall shielding",
+    "壁处理": "wall conditioning",
     "壁抽气": "wall pumping",
     "壁抽气效应": "wall pumping",
     "壁材料迁移": "material migration",
     "壁腐蚀": "wall etch",
-    "壁调理": "wall conditioning",
     "壁载荷": "wall loading",
     "声加热": "acoustic heating",
     "声学驱动器": "acoustic driver",

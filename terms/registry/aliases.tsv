@@ -328,6 +328,7 @@ scrape-off-layer	scrape-off-layer	en	alias	IME token-only form
 SOL	scrape-off-layer	abbr	preferred	canonical abbr
 
 分界面	separatrix	zh	preferred	preferred zh
+磁分界面	separatrix	zh	alias	语料亦用「磁分界面」（撕裂模书 41 次），与「分界面」同指
 separatrix	separatrix	en	preferred	preferred en
 最后闭合磁面	separatrix	zh	alias	LCFS zh synonym
 
@@ -2334,6 +2335,7 @@ plasma triangularity	plasma-triangularity	en	preferred
 triangularity	plasma-triangularity	en	alias
 aspect ratio	aspect-ratio	en	preferred
 纵横比	aspect-ratio	zh	preferred
+环径比	aspect-ratio	zh	alias	通行写法「环径比」（撕裂模书 14 次），与「纵横比」同指
 magnetic shear	magnetic-shear	en	preferred
 磁剪切	magnetic-shear	zh	preferred
 reversed shear	reversed-shear	en	preferred
@@ -2511,7 +2513,7 @@ mixed material	mixed-material	en	preferred
 混合材料	mixed-material	zh	preferred
 co-deposited layer	mixed-material	en	alias
 wall conditioning	wall-conditioning	en	preferred
-壁面处理	wall-conditioning	zh	deprecated	非推荐：应为 壁调理
+壁面处理	wall-conditioning	zh	deprecated	非推荐：应为 壁处理
 glow discharge cleaning	glow-discharge-cleaning	en	preferred
 GDC	glow-discharge-cleaning	abbr	preferred
 辉光放电清洗	glow-discharge-cleaning	zh	preferred
@@ -3241,7 +3243,7 @@ H系数	h-factor	zh	forbidden	误译factor：聚变应为 H因子
 杂质传输	impurity-transport	zh	deprecated	非标准：应为 杂质输运
 异常传输	anomalous-transport	zh	forbidden	误译：聚变应为 反常输运
 异常输运	anomalous-transport	zh	deprecated	非标准：应为 反常输运
-壁调节	wall-conditioning	zh	deprecated	非标准：应为 壁调理
+壁调节	wall-conditioning	zh	deprecated	非标准：应为 壁处理
 飞溅	sputtering	zh	forbidden	误译sputtering：正确为 溅射
 喷射	sputtering	zh	forbidden	误译sputtering：正确为 溅射
 喷溅	sputtering	zh	forbidden	误译sputtering：正确为 溅射
@@ -4536,7 +4538,7 @@ radiation embrittlement	irradiation-embrittlement	en	alias	synonym
 激光能量守恒	laser-energy-balance	zh	alias	conservation form
 限制器结构	limiter	zh	alias	structural form
 线谱辐射	line-radiation	zh	alias	spectral form
-锁模不稳定性	locked-mode	zh	alias	instability form
+锁模不稳定性	locked-mode	zh	deprecated	撕裂模书语料 0 次，未见用例；且「不稳定性」与「锁定后的状态」是否同义未证，暂缓获准
 长腿型偏滤器	long-leg-divertor	zh	alias	variant
 磁轴位置	magnetic-axis	zh	alias	position context
 磁螺旋度守恒	magnetic-helicity	zh	alias	conservation form
@@ -4680,7 +4682,7 @@ HCD	helicon-current-drive	abbr	alias	abbreviation
 合成诊断方法	synthetic-diagnostics	zh	alias	method form
 热力学-机械分析	thermo-mechanical-analysis	zh	alias	variant
 TMA	thermo-mechanical-analysis	abbr	alias	abbreviation
-壁处理	wall-conditioning	zh	deprecated	笼统化：应为 壁调理
+壁处理	wall-conditioning	zh	preferred	preferred zh（甲方技术负责人 2026-11-30 评审意见指定）
 wall conditioning technique	wall-conditioning	en	alias	technique form
 工作流自动化系统	workflow-automation	zh	alias	system form
 # ==== Batch 50b: alias enrichment — metric ====
@@ -5220,17 +5222,7 @@ flux loop	magnetic-flux-loop	en	alias
 COMSOL Multiphysics	comsol	en	alias	full product name
 JET Integrated Transport Code	jintrac	en	alias	full name
 # ==== batch 55: sparse concept enrichment ====
-致动器	actuator	zh	alias	variant
 电流空穴	current-hole	zh	alias	variant
-功率沉积剖面	power-deposition-profile	zh	alias	variant
-表面粗化	surface-roughening	zh	alias	variant
-泰勒弛豫	taylor-relaxation	zh	alias	transliteration variant
-泰勒态	taylor-state	zh	alias	transliteration variant
-贝叶斯推理	bayesian-inference	zh	alias	variant
-替代模型	surrogate-model	zh	alias	variant
-退役成本	decommissioning-cost	zh	alias	variant
-学习速率	learning-rate	zh	alias	variant
-散热器	heat-sink	zh	alias	variant
 ARC tokamak	arc	en	alias	device form
 ARC device	arc	en	alias	device form
 DIII D	diii-d	en	alias	space variant
@@ -7089,8 +7081,8 @@ attached-regime	attached-regime	en	alias	IME token-only form
 exhaust processing	tokamak-exhaust-processing-system	en	alias	generic short form
 燃耗率	burn-fraction	zh	forbidden	混淆burn fraction与burnup：正确为 燃烧份额
 # ==== Wall conditioning: preferred_zh corrections + variant coverage ====
-壁调理	wall-conditioning	zh	preferred	preferred zh
-壁清洁	wall-conditioning	zh	forbidden	不规范：正确为 壁调理
+壁调理	wall-conditioning	zh	deprecated	非推荐：应为 壁处理（甲方技术负责人 2026-11-30 评审意见）
+壁清洁	wall-conditioning	zh	forbidden	不规范：正确为 壁处理
 烘烤除气	bakeout	zh	preferred	preferred zh
 低温烘烤	bakeout	zh	deprecated	非标准：应为 烘烤除气
 bake-out	bakeout	en	alias	hyphenated variant
@@ -7303,8 +7295,8 @@ surface-recombination	surface-recombination	en	alias	hyphenated form
 # -- existing concept anti-patterns: mixed-material
 混合材质	mixed-material	zh	deprecated	非标准(材质≠材料)：应为 混合材料
 # -- existing concept anti-patterns: wall-conditioning
-墙处理	wall-conditioning	zh	forbidden	AI误译wall(壁≠墙)：正确为 壁调理
-壁面调节	wall-conditioning	zh	deprecated	非标准：应为 壁调理
+墙处理	wall-conditioning	zh	forbidden	AI误译wall(壁≠墙)：正确为 壁处理
+壁面调节	wall-conditioning	zh	deprecated	非标准：应为 壁处理
 # -- existing concept anti-patterns: plasma-facing-component
 血浆面部件	plasma-facing-component	zh	forbidden	AI误译plasma(等离子体≠血浆)：正确为 面向等离子体部件
 等离子面对部件	plasma-facing-component	zh	forbidden	误译facing语序错误+缺体字：正确为 面向等离子体部件
@@ -11567,3 +11559,342 @@ tenth-value-layer	tenth-value-layer	en	alias	IME token-only form
 TVL	tenth-value-layer	abbr	alias	acronym
 tenth-value thickness	tenth-value-layer	en	alias	synonymous phrase
 十分之一值厚度	tenth-value-layer	zh	alias	synonymous phrase
+
+# ---- Imported from corpus (2026-12-02) ----
+particle transport	particle-transport	en	preferred	imported from corpus
+粒子输运	particle-transport	zh	preferred	imported from corpus
+drifts	charged-particle-drift	en	alias	源语料写法（drifts / 漂移）
+漂移	charged-particle-drift	zh	alias	源语料写法（drifts / 漂移）
+heat transport	heat-transport	en	preferred	imported from corpus
+热输运	heat-transport	zh	preferred	imported from corpus
+thermal plasma	thermal-plasma	en	preferred	imported from corpus
+热等离子体	thermal-plasma	zh	preferred	imported from corpus
+sawtooth period	sawtooth-period	en	preferred	imported from corpus
+锯齿周期	sawtooth-period	zh	preferred	imported from corpus
+machine learning	machine-learning	en	preferred	imported from corpus
+机器学习	machine-learning	zh	preferred	imported from corpus
+plasma transport	plasma-transport	en	preferred	imported from corpus
+等离子体输运	plasma-transport	zh	preferred	imported from corpus
+等离子体输运过程	plasma-transport	zh	alias	源语料变体（与 等离子体输运 同义）
+high-performance computing	high-performance-computing	en	preferred	imported from corpus
+高性能计算	high-performance-computing	zh	preferred	imported from corpus
+artificial intelligence	artificial-intelligence	en	preferred	imported from corpus
+人工智能	artificial-intelligence	zh	preferred	imported from corpus
+particle flux	particle-flux	en	preferred	imported from corpus
+粒子通量	particle-flux	zh	preferred	imported from corpus
+integrated data analysis	integrated-data-analysis	en	preferred	imported from corpus
+集成数据分析	integrated-data-analysis	zh	preferred	imported from corpus
+burn-through	burn-through	en	preferred	imported from corpus
+烧穿	burn-through	zh	preferred	imported from corpus
+plasma initiation	plasma-initiation	en	preferred	imported from corpus
+等离子体建立	plasma-initiation	zh	preferred	imported from corpus
+fusion product diagnostics	fusion-product-diagnostics	en	preferred	imported from corpus
+聚变产物诊断	fusion-product-diagnostics	zh	preferred	imported from corpus
+passive spectroscopy	passive-spectroscopy	en	preferred	imported from corpus
+被动光谱学	passive-spectroscopy	zh	preferred	imported from corpus
+velocity distribution function	velocity-distribution-function	en	preferred	imported from corpus
+速度分布函数	velocity-distribution-function	zh	preferred	imported from corpus
+integrated operation scenarios	integrated-operation-scenarios	en	preferred	imported from corpus
+集成运行场景	integrated-operation-scenarios	zh	preferred	imported from corpus
+ITER Research Plan	iter-research-plan	en	preferred	imported from corpus
+ITER研究计划	iter-research-plan	zh	preferred	imported from corpus
+all-metal walls	all-metal-walls	en	preferred	imported from corpus
+全金属壁	all-metal-walls	zh	preferred	imported from corpus
+共振有理面	rational-surface	zh	alias	Campbell2025 译稿 zh/sec04.md:23「共振有理面（rational surface）」，与「有理面」同指；撕裂模书语料 0 次
+有理面	rational-surface	zh	preferred	首选中文（语料 有理面 5 次 vs 共振面 2 次）
+rational surface	rational-surface	en	preferred	首选英文（全书语料 332 次，resonant surface 11 次）
+fast-ion loss detector	fast-ion-loss-detector	en	preferred	imported from corpus
+快离子损失探测器	fast-ion-loss-detector	zh	preferred	imported from corpus
+radiators	radiators	en	preferred	imported from corpus
+辐射杂质	radiators	zh	preferred	imported from corpus
+collective Thomson scattering	collective-thomson-scattering	en	preferred	imported from corpus
+集体汤姆逊散射	collective-thomson-scattering	zh	preferred	imported from corpus
+离子集体汤姆逊散射	collective-thomson-scattering	zh	alias	离子种类变体（与 集体汤姆逊散射 同指）
+集体汤姆孙散射	collective-thomson-scattering	zh	deprecated	源语料写法，非标准：应为 集体汤姆逊散射
+离子集体汤姆孙散射	collective-thomson-scattering	zh	deprecated	源语料写法，非标准：应为 集体汤姆逊散射
+saddle coil	saddle-coil	en	preferred	imported from corpus
+鞍形线圈	saddle-coil	zh	preferred	imported from corpus
+prefill density	prefill-density	en	preferred	imported from corpus
+预充气密度	prefill-density	zh	preferred	imported from corpus
+neutral penetration length	neutral-penetration-length	en	preferred	imported from corpus
+中性粒子穿透长度	neutral-penetration-length	zh	preferred	imported from corpus
+active spectroscopy	active-spectroscopy	en	preferred	imported from corpus
+主动光谱技术	active-spectroscopy	zh	preferred	imported from corpus
+Lundquist number	lundquist-number	en	preferred	imported from corpus
+伦德奎斯特数	lundquist-number	zh	preferred	imported from corpus
+modified Rutherford equation	modified-rutherford-equation	en	preferred	imported from corpus
+修正卢瑟福方程	modified-rutherford-equation	zh	preferred	imported from corpus
+heat load footprint	heat-load-footprint	en	preferred	imported from corpus
+偏滤器热负荷足迹	heat-load-footprint	zh	preferred	imported from corpus
+quasi-coherent mode	quasi-coherent-mode	en	preferred	imported from corpus
+准相干模	quasi-coherent-mode	zh	preferred	imported from corpus
+quasi-stationary plasma operation	quasi-stationary-plasma-operation	en	preferred	imported from corpus
+准稳态等离子体运行	quasi-stationary-plasma-operation	zh	preferred	imported from corpus
+quasi-continuous exhaust	quasi-continuous-exhaust	en	preferred	imported from corpus
+准连续排出	quasi-continuous-exhaust	zh	preferred	imported from corpus
+准连续排灰	quasi-continuous-exhaust	zh	deprecated	源语料写法，非标准：应为 准连续排出
+birth energy	birth-energy	en	preferred	imported from corpus
+初始能量	birth-energy	zh	preferred	imported from corpus
+出生能量	birth-energy	zh	deprecated	源语料写法，非标准：应为 初始能量
+feedforward	feedforward	en	preferred	imported from corpus
+前馈	feedforward	zh	preferred	imported from corpus
+counter-NBI	counter-nbi	en	preferred	imported from corpus
+反向中性束注入	counter-nbi	zh	preferred	imported from corpus
+tritiated ammonia	tritiated-ammonia	en	preferred	imported from corpus
+含氚氨	tritiated-ammonia	zh	preferred	imported from corpus
+heuristic drift model	heuristic-drift-model	en	preferred	imported from corpus
+启发式漂移模型	heuristic-drift-model	zh	preferred	imported from corpus
+oxygen getter	oxygen-getter	en	preferred	imported from corpus
+吸氧剂	oxygen-getter	zh	preferred	imported from corpus
+gyro-center drift	gyro-center-drift	en	preferred	imported from corpus
+回旋中心漂移	gyro-center-drift	zh	preferred	imported from corpus
+International Tokamak Physics Activity	international-tokamak-physics-activity	en	preferred	imported from corpus
+国际托卡马克物理活动	international-tokamak-physics-activity	zh	preferred	imported from corpus
+extrinsic impurity	extrinsic-impurity	en	preferred	imported from corpus
+外源杂质	extrinsic-impurity	zh	preferred	imported from corpus
+density shoulder	density-shoulder	en	preferred	imported from corpus
+密度肩部	density-shoulder	zh	preferred	imported from corpus
+tomographic methods	tomographic-methods	en	preferred	imported from corpus
+层析成像方法	tomographic-methods	zh	preferred	imported from corpus
+ballistic implantation	ballistic-implantation	en	preferred	imported from corpus
+弹道注入	ballistic-implantation	zh	preferred	imported from corpus
+radial electric field	radial-electric-field	en	preferred	imported from corpus
+径向电场	radial-electric-field	zh	preferred	imported from corpus
+imaging bolometers	imaging-bolometers	en	preferred	imported from corpus
+成像辐射热计	imaging-bolometers	zh	preferred	imported from corpus
+control synthesis	control-synthesis	en	preferred	imported from corpus
+控制综合	control-synthesis	zh	preferred	imported from corpus
+pacing	event-pacing	en	preferred	imported from corpus
+节律控制	event-pacing	zh	preferred	imported from corpus
+整步	event-pacing	zh	deprecated	源语料写法，非标准：应为 节律控制
+finite Larmor radius	finite-larmor-radius-effect	en	preferred	imported from corpus
+有限拉莫尔半径效应	finite-larmor-radius-effect	zh	preferred	imported from corpus
+有限拉莫尔半径	finite-larmor-radius-effect	zh	deprecated	源语料写法，非标准：应为 有限拉莫尔半径效应
+fringe jumps	fringe-jumps	en	preferred	imported from corpus
+条纹跳变	fringe-jumps	zh	preferred	imported from corpus
+xenon	xenon	en	preferred	imported from corpus
+氙	xenon	zh	preferred	imported from corpus
+krypton	krypton	en	preferred	imported from corpus
+氪	krypton	zh	preferred	imported from corpus
+turbulent fluctuations	turbulent-fluctuations	en	preferred	imported from corpus
+湍流涨落	turbulent-fluctuations	zh	preferred	imported from corpus
+laser-induced breakdown spectroscopy	laser-induced-breakdown-spectroscopy	en	preferred	imported from corpus
+激光诱导击穿光谱	laser-induced-breakdown-spectroscopy	zh	preferred	imported from corpus
+laser-induced fluorescence	laser-induced-fluorescence	en	preferred	imported from corpus
+激光诱导荧光	laser-induced-fluorescence	zh	preferred	imported from corpus
+laser-induced desorption spectroscopy	laser-induced-desorption-spectroscopy	en	preferred	imported from corpus
+激光诱导解吸光谱	laser-induced-desorption-spectroscopy	zh	preferred	imported from corpus
+激光诱导脱附光谱	laser-induced-desorption-spectroscopy	zh	alias	源语料变体（与 激光诱导解吸光谱 同义）
+thermo-mechanical limits	thermo-mechanical-limits	en	preferred	imported from corpus
+热机械极限	thermo-mechanical-limits	zh	preferred	imported from corpus
+melt layer motion	melt-layer-motion	en	preferred	imported from corpus
+熔融层运动	melt-layer-motion	zh	preferred	imported from corpus
+burn dynamics	burn-dynamics	en	preferred	imported from corpus
+燃烧动力学	burn-dynamics	zh	preferred	imported from corpus
+system-on-chip	system-on-chip	en	preferred	imported from corpus
+片上系统	system-on-chip	zh	preferred	imported from corpus
+toroidal bevel	toroidal-bevel	en	preferred	imported from corpus
+环向倒角	toroidal-bevel	zh	preferred	imported from corpus
+toroidal interferometry/polarimetry	toroidal-interferometry-polarimetry	en	preferred	imported from corpus
+环向干涉测量／偏振测量	toroidal-interferometry-polarimetry	zh	preferred	imported from corpus
+环向干涉-偏振仪	toroidal-interferometry-polarimetry	zh	alias	源语料变体（与 环向干涉测量／偏振测量 同义）
+resistive wall tearing mode	resistive-wall-tearing-mode	en	preferred	imported from corpus
+电阻壁撕裂模	resistive-wall-tearing-mode	zh	preferred	imported from corpus
+supervisory control system	supervisory-control-system	en	preferred	imported from corpus
+监控系统	supervisory-control-system	zh	preferred	imported from corpus
+similarity experiments	similarity-experiments	en	preferred	imported from corpus
+相似性实验	similarity-experiments	zh	preferred	imported from corpus
+relativistic down-shifted radiation	relativistic-down-shifted-radiation	en	preferred	imported from corpus
+相对论频率下移辐射	relativistic-down-shifted-radiation	zh	preferred	imported from corpus
+mineral-insulated cables	mineral-insulated-cables	en	preferred	imported from corpus
+矿物绝缘电缆	mineral-insulated-cables	zh	preferred	imported from corpus
+field pitch	field-pitch	en	preferred	imported from corpus
+磁场螺距	field-pitch	zh	preferred	imported from corpus
+magnetic mode spectra	magnetic-mode-spectra	en	preferred	imported from corpus
+磁模谱	magnetic-mode-spectra	zh	preferred	imported from corpus
+magnetically confined plasma	magnetically-confined-plasma	en	preferred	imported from corpus
+磁约束等离子体	magnetically-confined-plasma	zh	preferred	imported from corpus
+Cotton–Mouton effect	cottonmouton-effect	en	preferred	imported from corpus
+科顿–穆顿效应	cottonmouton-effect	zh	preferred	imported from corpus
+plasma transients	plasma-transients	en	preferred	imported from corpus
+等离子体瞬态过程	plasma-transients	zh	preferred	imported from corpus
+dispersion interferometer	dispersion-interferometer	en	preferred	imported from corpus
+色散干涉仪	dispersion-interferometer	zh	preferred	imported from corpus
+harmonic overlap	harmonic-overlap	en	preferred	imported from corpus
+谐波重叠	harmonic-overlap	zh	preferred	imported from corpus
+edge harmonic oscillation	edge-harmonic-oscillation	en	preferred	imported from corpus
+边缘谐波振荡	edge-harmonic-oscillation	zh	preferred	imported from corpus
+边缘谐振荡	edge-harmonic-oscillation	zh	deprecated	源语料写法，非标准：应为 边缘谐波振荡
+Hall probes	hall-probes	en	preferred	imported from corpus
+霍尔探针	hall-probes	zh	preferred	imported from corpus
+non-axisymmetric perturbation	non-axisymmetric-perturbation	en	preferred	imported from corpus
+非轴对称扰动	non-axisymmetric-perturbation	zh	preferred	imported from corpus
+control-oriented simulations	control-oriented-simulations	en	preferred	imported from corpus
+面向控制的模拟	control-oriented-simulations	zh	preferred	imported from corpus
+preionization	preionization	en	preferred	imported from corpus
+预电离	preionization	zh	preferred	imported from corpus
+frequency chirping	frequency-chirping	en	preferred	imported from corpus
+频率啁啾	frequency-chirping	zh	preferred	imported from corpus
+ITER Physics Basis	iter-physics-basis	en	preferred	imported from corpus
+ITER物理基础	iter-physics-basis	zh	preferred	imported from corpus
+Progress in the ITER Physics Basis	progress-in-the-iter-physics-basis	en	preferred	imported from corpus
+ITER物理基础进展	progress-in-the-iter-physics-basis	zh	preferred	imported from corpus
+beta-induced Alfvén-acoustic eigenmode	beta-induced-alfven-acoustic-eigenmode	en	preferred	imported from corpus
+β诱导阿尔芬-声学本征模	beta-induced-alfven-acoustic-eigenmode	zh	preferred	imported from corpus
+gamma-ray spectroscopy	gamma-ray-spectroscopy	en	preferred	imported from corpus
+γ射线光谱	gamma-ray-spectroscopy	zh	preferred	imported from corpus
+neutron emission spectroscopy	neutron-emission-spectroscopy	en	preferred	imported from corpus
+中子发射光谱	neutron-emission-spectroscopy	zh	preferred	imported from corpus
+dynamic error field correction	dynamic-error-field-correction	en	preferred	imported from corpus
+动态误差场校正	dynamic-error-field-correction	zh	preferred	imported from corpus
+compressional Alfvén eigenmode	compressional-alfven-eigenmode	en	preferred	imported from corpus
+压缩性阿尔芬本征模	compressional-alfven-eigenmode	zh	preferred	imported from corpus
+National Spherical Tokamak eXperiment	national-spherical-tokamak-experiment	en	preferred	imported from corpus
+国家球形托卡马克实验装置	national-spherical-tokamak-experiment	zh	preferred	imported from corpus
+fast-ion Dα spectroscopy	fast-ion-d-spectroscopy	en	preferred	imported from corpus
+快离子Dα光谱	fast-ion-d-spectroscopy	zh	preferred	imported from corpus
+imaging neutral particle analyser	imaging-neutral-particle-analyser	en	preferred	imported from corpus
+成像中性粒子分析器	imaging-neutral-particle-analyser	zh	preferred	imported from corpus
+Japan Torus-60 Upgrade	japan-torus-60-upgrade	en	preferred	imported from corpus
+日本环-60升级装置	japan-torus-60-upgrade	zh	preferred	imported from corpus
+ellipticity-induced Alfvén eigenmode	ellipticity-induced-alfven-eigenmode	en	preferred	imported from corpus
+椭圆度诱导阿尔芬本征模	ellipticity-induced-alfven-eigenmode	zh	preferred	imported from corpus
+COMPact ASSembly	compact-assembly	en	preferred	imported from corpus
+紧凑装配式托卡马克	compact-assembly	zh	preferred	imported from corpus
+Axially Symmetric Divertor Experiment	axially-symmetric-divertor-experiment	en	preferred	imported from corpus
+轴对称偏滤器实验装置	axially-symmetric-divertor-experiment	zh	preferred	imported from corpus
+non-circular triangularity-induced Alfvén eigenmode	non-circular-triangularity-induced-alfven-eigenmode	en	preferred	imported from corpus
+非圆三角形变诱导阿尔芬本征模	non-circular-triangularity-induced-alfven-eigenmode	zh	preferred	imported from corpus
+非圆三角度诱导阿尔芬本征模	non-circular-triangularity-induced-alfven-eigenmode	zh	deprecated	源语料写法，非标准：应为 非圆三角形变诱导阿尔芬本征模
+energetic particle-induced geodesic acoustic mode	energetic-particle-induced-geodesic-acoustic-mode	en	preferred	imported from corpus
+高能粒子诱导测地声模	energetic-particle-induced-geodesic-acoustic-mode	zh	preferred	imported from corpus
+粒子漂移	charged-particle-drift	zh	preferred	imported from corpus
+particle drift	charged-particle-drift	en	preferred	imported from corpus
+
+# ---- Imported from FITZPATRICK-tearing-book (2026-12-02) ----
+island width	island-width	en	preferred	imported from FITZPATRICK-tearing-book
+岛宽	island-width	zh	preferred	imported from FITZPATRICK-tearing-book
+island half-width	island-half-width	en	preferred	imported from FITZPATRICK-tearing-book
+岛半宽	island-half-width	zh	preferred	imported from FITZPATRICK-tearing-book
+reconnected flux	reconnected-flux	en	preferred	imported from FITZPATRICK-tearing-book
+已重联磁通	reconnected-flux	zh	preferred	imported from FITZPATRICK-tearing-book
+magnetic diffusivity	magnetic-diffusivity	en	preferred	imported from FITZPATRICK-tearing-book
+磁扩散率	magnetic-diffusivity	zh	preferred	imported from FITZPATRICK-tearing-book
+marginal stability	marginal-stability	en	preferred	imported from FITZPATRICK-tearing-book
+临界稳定	marginal-stability	zh	preferred	imported from FITZPATRICK-tearing-book
+eigenvalue	eigenvalue	en	preferred	imported from FITZPATRICK-tearing-book
+本征值	eigenvalue	zh	preferred	imported from FITZPATRICK-tearing-book
+eigenfunction	eigenfunction	en	preferred	imported from FITZPATRICK-tearing-book
+本征函数	eigenfunction	zh	preferred	imported from FITZPATRICK-tearing-book
+radial mode equation	radial-mode-equation	en	preferred	imported from FITZPATRICK-tearing-book
+径向模方程	radial-mode-equation	zh	preferred	imported from FITZPATRICK-tearing-book
+tearing layer	tearing-layer	en	preferred	imported from FITZPATRICK-tearing-book
+撕裂层	tearing-layer	zh	preferred	imported from FITZPATRICK-tearing-book
+tearing stability index	tearing-stability-index	en	preferred	imported from FITZPATRICK-tearing-book
+撕裂稳定性指数	tearing-stability-index	zh	preferred	imported from FITZPATRICK-tearing-book
+poloidal mode number	poloidal-mode-number	en	preferred	imported from FITZPATRICK-tearing-book
+极向模数	poloidal-mode-number	zh	preferred	imported from FITZPATRICK-tearing-book
+toroidal mode number	toroidal-mode-number	en	preferred	imported from FITZPATRICK-tearing-book
+环向模数	toroidal-mode-number	zh	preferred	imported from FITZPATRICK-tearing-book
+current sheet	current-sheet	en	preferred	imported from FITZPATRICK-tearing-book
+电流片	current-sheet	zh	preferred	imported from FITZPATRICK-tearing-book
+ion sound speed	ion-sound-speed	en	preferred	imported from FITZPATRICK-tearing-book
+离子声速	ion-sound-speed	zh	preferred	imported from FITZPATRICK-tearing-book
+resistive wall	resistive-wall	en	preferred	imported from FITZPATRICK-tearing-book
+电阻壁	resistive-wall	zh	preferred	imported from FITZPATRICK-tearing-book
+conducting wall	conducting-wall	en	preferred	imported from FITZPATRICK-tearing-book
+导体壁	conducting-wall	zh	preferred	imported from FITZPATRICK-tearing-book
+feedback stabilization	feedback-stabilization	en	preferred	imported from FITZPATRICK-tearing-book
+反馈稳定	feedback-stabilization	zh	preferred	imported from FITZPATRICK-tearing-book
+tearing mode equation	tearing-mode-equation	en	preferred	imported from FITZPATRICK-tearing-book
+撕裂模方程	tearing-mode-equation	zh	preferred	imported from FITZPATRICK-tearing-book
+Rutherford equation	rutherford-equation	en	preferred	imported from FITZPATRICK-tearing-book
+Rutherford 方程	rutherford-equation	zh	preferred	imported from FITZPATRICK-tearing-book
+quasi-linear	quasi-linear	en	preferred	imported from FITZPATRICK-tearing-book
+准线性	quasi-linear	zh	preferred	imported from FITZPATRICK-tearing-book
+seed island	seed-island	en	preferred	imported from FITZPATRICK-tearing-book
+种子岛	seed-island	zh	preferred	imported from FITZPATRICK-tearing-book
+polarization current	polarization-current	en	preferred	imported from FITZPATRICK-tearing-book
+极化电流	polarization-current	zh	preferred	imported from FITZPATRICK-tearing-book
+diamagnetic drift frequency	diamagnetic-drift-frequency	en	preferred	imported from FITZPATRICK-tearing-book
+抗磁漂移频率	diamagnetic-drift-frequency	zh	preferred	imported from FITZPATRICK-tearing-book
+plasma viscosity	plasma-viscosity	en	preferred	imported from FITZPATRICK-tearing-book
+粘性	plasma-viscosity	zh	preferred	imported from FITZPATRICK-tearing-book
+collisionless	collisionless	en	preferred	imported from FITZPATRICK-tearing-book
+无碰撞	collisionless	zh	preferred	imported from FITZPATRICK-tearing-book
+saturation	saturation	en	preferred	imported from FITZPATRICK-tearing-book
+饱和	saturation	zh	preferred	imported from FITZPATRICK-tearing-book
+tokamak equilibrium	tokamak-equilibrium	en	preferred	imported from FITZPATRICK-tearing-book
+托卡马克平衡	tokamak-equilibrium	zh	preferred	imported from FITZPATRICK-tearing-book
+boundary layer	boundary-layer	en	preferred	imported from FITZPATRICK-tearing-book
+边界层	boundary-layer	zh	preferred	imported from FITZPATRICK-tearing-book
+wavenumber	wavenumber	en	preferred	imported from FITZPATRICK-tearing-book
+波数	wavenumber	zh	preferred	imported from FITZPATRICK-tearing-book
+Alfvén speed	alfven-velocity	en	alias	book glossary form (Fitzpatrick); GB/T preferred_en 为 Alfven velocity
+
+# ---- Imported from corpus (2026-12-02) ----
+H 模	h-mode	zh	alias	imported from corpus
+磁约束聚变	magnetic-confinement-fusion	zh	alias	imported from corpus
+大破裂	disruption	zh	alias	imported from corpus
+内部输运垒	internal-transport-barrier	zh	alias	imported from corpus
+第一反射镜	first-mirrors	zh	alias	imported from corpus
+长脉冲运行	long-pulse	zh	alias	imported from corpus
+基准比对	benchmark	zh	alias	imported from corpus
+低约束模式	l-mode	zh	alias	imported from corpus
+平顶阶段	flat-top	zh	alias	imported from corpus
+抽空效应	density-pump-out	zh	alias	imported from corpus
+新经典环向黏滞	ntv	zh	alias	imported from corpus
+电子回旋加热	electron-cyclotron-resonance-heating	zh	alias	imported from corpus
+电流下降阶段	plasma-ramp-down	zh	alias	imported from corpus
+破碎弹丸注入	shattered-pellet-injection	zh	alias	imported from corpus
+聚变功率增益	energy-gain	zh	alias	imported from corpus
+静态 H 模	quiescent-h-mode	zh	alias	imported from corpus
+反剪切阿尔芬本征模	rsae	zh	alias	imported from corpus
+多普勒反射测量	doppler-backscattering	zh	alias	imported from corpus
+巨量气体注入	massive-gas-injection	zh	alias	imported from corpus
+强反磁剪切	reversed-shear	zh	alias	imported from corpus
+最外闭合磁面	separatrix	zh	alias	imported from corpus
+极向迎流边缘	leading-edge	zh	alias	imported from corpus
+核辐照肿胀	void-swelling	zh	alias	imported from corpus
+氚共沉积	co-deposition	zh	alias	imported from corpus
+氢同位素燃料	hydrogen-isotope	zh	alias	imported from corpus
+离子回旋半径	larmor-radius	zh	alias	imported from corpus
+离子回旋射频	ion-cyclotron-resonance-heating	zh	alias	imported from corpus
+聚变反应率系数	fusion-reactivity	zh	alias	imported from corpus
+阿尔芬马赫数	magnetic-mach-number	zh	alias	imported from corpus
+非相干汤姆孙散射	thomson-scattering	zh	deprecated	源语料写法，用字非标准（汤姆孙→汤姆逊）
+DIII-D 托卡马克	diii-d	zh	alias	imported from corpus
+β 诱导阿尔芬本征模	bae	zh	alias	imported from corpus
+兆安级球形托卡马克升级版	mast-u	zh	deprecated	装置名不译：全称直译，判废（2026-12-02 政策裁决）
+全超导托卡马克实验装置	east	zh	alias	imported from corpus
+原子离位次数	dpa	zh	alias	imported from corpus
+可变位形托卡马克	tcv	zh	alias	imported from corpus
+垂直稳定化	vertical-stability-control	zh	alias	imported from corpus
+托卡马克聚变试验反应堆	tftr	zh	alias	imported from corpus
+日本环-60 超先进装置	jt-60sa	zh	alias	imported from corpus
+环向度诱导阿尔芬本征模	toroidal-alfven-eigenmode	zh	alias	imported from corpus
+稳态托卡马克钨环境装置	west	zh	alias	imported from corpus
+轴对称偏滤器实验装置升级版	asdex-upgrade	zh	deprecated	装置名不译：全称直译，判废（2026-12-02 政策裁决）
+韩国超导托卡马克先进研究装置	kstar	zh	deprecated	装置名不译：全称直译，判废（2026-12-02 政策裁决）
+非相干汤姆逊散射	thomson-scattering	zh	alias	非相干汤姆逊散射（thomson-scattering 的合法变体）
+
+# ---- Imported from FITZPATRICK-tearing-book (2026-12-02) ----
+resonant surface	resonant-surface	en	preferred	imported from FITZPATRICK-tearing-book
+共振面	resonant-surface	zh	preferred	imported from FITZPATRICK-tearing-book
+共振磁面	resonant-surface	zh	alias	源语料变体（与 共振面 同义）
+magnetic island chain	magnetic-island-chain	en	preferred	imported from FITZPATRICK-tearing-book
+磁岛链	magnetic-island-chain	zh	preferred	imported from FITZPATRICK-tearing-book
+magnetic field line	magnetic-field-line	en	preferred	imported from FITZPATRICK-tearing-book
+磁力线	magnetic-field-line	zh	preferred	imported from FITZPATRICK-tearing-book
+inner region	inner-region	en	preferred	imported from FITZPATRICK-tearing-book
+内区	inner-region	zh	preferred	imported from FITZPATRICK-tearing-book
+outer region	outer-region	en	preferred	imported from FITZPATRICK-tearing-book
+外区	outer-region	zh	preferred	imported from FITZPATRICK-tearing-book
+growth rate	growth-rate	en	preferred	imported from FITZPATRICK-tearing-book
+增长率	growth-rate	zh	preferred	imported from FITZPATRICK-tearing-book
+mode locking	mode-locking	en	preferred	imported from FITZPATRICK-tearing-book
+模锁定	mode-locking	zh	preferred	imported from FITZPATRICK-tearing-book
+锁模过程	mode-locking	zh	alias	全书语料 1 块译作「锁模过程」，与「模锁定」同指（两者均指过程义）
+rotation braking	rotation-braking	en	preferred	imported from FITZPATRICK-tearing-book
+转动制动	rotation-braking	zh	preferred	imported from FITZPATRICK-tearing-book
+有理磁面	rational-surface	zh	alias	语料亦用「有理磁面」（撕裂模书 3 次），与「有理面」同指

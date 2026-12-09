@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import subprocess
 import sys
+import pathlib
 from pathlib import Path
 
 
@@ -41,7 +42,7 @@ def test_export_tag_rules_jsonl_is_deterministic_and_coalesces_kinds(
             "ITER\titer\tabbr\tpreferred\n"
             "International Thermonuclear Experimental Reactor\titer\ten\talias\n"
             "Foo\titer\ten\talias\n"
-            "Foo\titer\ten\tforbidden\n"
+            "Bar\titer\ten\tforbidden\n"
         ),
         evidence="iter\thttps://www.iter.org\t\t\t\n",
     )
@@ -87,8 +88,10 @@ def test_export_tag_rules_jsonl_is_deterministic_and_coalesces_kinds(
     assert by_alias["ITER"]["category"] == "device"
     assert by_alias["ITER"]["kind"] == "preferred"
 
-    # Same alias appears twice; forbidden should win.
-    assert by_alias["Foo"]["kind"] == "forbidden"
+    # One kind per (alias, concept_id) is a validator invariant (O-7), so a
+    # validated table carries exactly one kind per string and nothing to merge.
+    assert by_alias["Foo"]["kind"] == "alias"
+    assert by_alias["Bar"]["kind"] == "forbidden"
 
     manifest = json.loads((out_dir / "registry_exports.json").read_text("utf-8"))
     assert (out_dir / "tag_rules.jsonl").as_posix() == manifest["tag_rules"]
@@ -129,3 +132,51 @@ def test_export_tag_rules_direct_call(tmp_path: Path) -> None:
     aliases = {r["alias"] for r in parsed}
     assert "ITER" in aliases
     assert "Bad" in aliases
+
+
+def test_export_tag_rules_coalesces_kinds_without_validation(tmp_path: Path) -> None:
+    """Severity merge is a fallback for tables that skipped the validator.
+
+    O-7 forbids two kinds for one (alias, concept_id) in the registry, so a
+    validated table never reaches this branch. The merge still has to be
+    deterministic when export_registry is called directly on raw rows.
+    """
+    from pipeline.export_registry import export_tag_rules
+
+    terms_dir = tmp_path / "terms"
+    reg = terms_dir / "registry"
+    reg.mkdir(parents=True)
+    (reg / "concepts.tsv").write_text(
+        "# concept_id\tcategory\tpreferred_zh\tpreferred_en\tpreferred_abbr\tstatus\n"
+        "iter\tdevice\t\tITER\tITER\tactive\n",
+        encoding="utf-8",
+    )
+    (reg / "aliases.tsv").write_text(
+        "# alias\tconcept_id\tlang\tkind\n"
+        "ITER\titer\tabbr\tpreferred\n"
+        "Foo\titer\ten\talias\n"
+        "Foo\titer\ten\tforbidden\n"
+        "Foo\titer\ten\tdeprecated\n",
+        encoding="utf-8",
+    )
+    (reg / "evidence.tsv").write_text(
+        "# concept_id\tsource\tquote\tadded_by\tadded_at\n"
+        "iter\thttps://www.iter.org\t\t\t\n",
+        encoding="utf-8",
+    )
+    out_dir = tmp_path / "artifacts"
+    out_dir.mkdir()
+
+    result = export_tag_rules(terms_dir=terms_dir, out_dir=out_dir)
+
+    import json
+
+    parsed = [
+        json.loads(ln)
+        for ln in pathlib.Path(result["tag_rules"]).read_text("utf-8").splitlines()
+        if ln.strip()
+    ]
+    by_alias = {r["alias"]: r for r in parsed}
+    # forbidden outranks deprecated outranks alias.
+    assert by_alias["Foo"]["kind"] == "forbidden"
+    assert len([r for r in parsed if r["alias"] == "Foo"]) == 1

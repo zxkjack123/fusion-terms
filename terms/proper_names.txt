@@ -33,6 +33,7 @@
 # not by case-by-case editorial review.
 
 # --- EXCLUDE_FROM_IME ---
+International Tokamak Physics Activity	registry:international-tokamak-physics-activity:preferred_en (organization)
 # Registry proper-name strings that must not reach the IME word list.
 ENN	registry:enn:preferred_en (organization)
 EUROfusion	registry:eurofusion:preferred_en (organization)
@@ -129,3 +130,4 @@ ITER Organization	registry:iter-organization:preferred_en (organization)
 通用原子能	Chinese organization name, high frequency in fusion Chinese text (#T-5110 用户裁决) [general-atomics:preferred_zh]
 马克斯·普朗克等离子体物理研究所	Chinese organization name, high frequency in fusion Chinese text (#T-5110 用户裁决) [ipp-garching:preferred_zh]
 国际原子能机构	Chinese organization name, high frequency in fusion Chinese text (#T-5110 用户裁决) [iaea:preferred_zh]
+国际托卡马克物理活动	Chinese organization name, high frequency in fusion Chinese text (#T-5110 用户裁决) [international-tokamak-physics-activity:preferred_zh]

@@ -1154,7 +1154,7 @@ langmuir-frequency	zh	在电场作用下，电子作集体运动而引起的等�
 larmor-radius	zh	回旋半径 cyclotron radius 对于在磁场中作横向运动的带电粒子，将其轨迹投影在与磁场垂直的平面上的曲率半径。	GB/T-4960.9
 lawson-criterion	zh	由劳逊导出的实现氘氚受控核聚变的判据。即等离子体温度大于1亿度(10 keV)，等离子体密度和等离子体能量约束时间的乘积大于 2×10^20 m^-3·s。	GB/T-4960.9
 line-tying	zh	磁力线束缚 tying down of the line of force 当等离子体中的磁力线指向导体壁时出现的一种效应。因为磁力线不能迅速穿过导体，于是，就能对等离子体的交换不稳定性起稳定作用。	GB/T-4960.9
-locked-mode	zh	旋转的磁流体模的频率被锁定的状态。	GB/T-4960.9
+locked-mode	zh	撕裂模的转动在实验室系中停止转动、频率降为零的状态。	FITZPATRICK-tearing-book
 loss-cone	zh	磁镜位形中，平行速度和垂直速度比大于一定值时，带电粒子可以穿越磁镜损失，这个比值的阈值在速度空间坐标中呈现一个锥形。	GB/T-4960.9
 loss-cone-instability	zh	在开端系统中，由于损失锥内等离子体产生电荷不平衡，而出现的静电微观不稳定性。	GB/T-4960.9
 low-beta-plasma	zh	比压值 (β) 一般为 0 sim 0.01 的等离子体。	GB/T-4960.9
@@ -2673,7 +2673,7 @@ shielding-analysis	zh	基于中子与伽马输运计算生物屏蔽外剂量率�
 shock-ignition	en	ICF scheme launching a strong converging shock at end of compression to trigger central ignition.	internal:dict-improvements
 shock-ignition	zh	在压缩末端发射汇聚强激波以触发中心点火的ICF方案。	internal:dict-improvements
 siliconization	en	Wall conditioning depositing thin silicon film via silane glow discharge to getter oxygen.	internal:dict-improvements
-siliconization	zh	以硅烷辉光放电沉积薄硅层吸气氧的壁调理方法。	internal:dict-improvements
+siliconization	zh	以硅烷辉光放电沉积薄硅层吸气氧的壁处理方法。	internal:dict-improvements
 site-acceptance-test	en	SAT, contractual test at owner site verifying installed system meets specifications.	internal:dict-improvements
 site-acceptance-test	zh	在业主现场进行的合同验收测试，验证已安装系统满足规范（SAT）。	internal:dict-improvements
 small-punch-test	en	Miniaturized mechanical test using small disc specimens, suitable for irradiated material characterization.	internal:dict-improvements
@@ -4671,7 +4671,7 @@ lithium-6-enrichment	en	Increasing the Li-6 fraction of the lithium used in a br
 lithium-6-enrichment	zh	锂-6富集：把增殖包层用锂中锂-6 的丰度提高，以提高氚增殖比。	corpus
 load-following	en	The ability to adjust power output so that it follows fluctuations in demand.	corpus
 load-following	zh	负荷跟踪：调节功率输出以匹配需求波动的能力。	corpus
-locked-mode	en	A state in which the frequency of a rotating magnetohydrodynamic mode is locked.	GB/T-4960.9
+locked-mode	en	A state in which a tearing mode has ceased to rotate in the laboratory frame, its frequency having fallen to zero.	FITZPATRICK-tearing-book
 logic	zh	逻辑：指按照预定规则，由若干二进制输入信号生成所需的二进制输出信号。该术语也用于指用于生成此信号的设备类型（例如逻辑门、逻辑板）。	translated:IAEA-safety-glossary
 long-leg-divertor	en	A divertor with an extended outer leg that increases the radiation volume.	corpus
 long-leg-divertor	zh	长腿偏滤器是外腿延长以增大辐射体积的偏滤器。	corpus
@@ -6152,3 +6152,246 @@ acp-deposition-coefficient	zh	沉积系数：颗粒态腐蚀产物沉积到冷�
 acp-erosion-coefficient	zh	侵蚀系数：已沉积腐蚀产物被侵蚀回冷却剂流中的速率系数。	corpus
 dissolution-precipitation-coefficient	zh	溶解沉淀系数：冷却剂回路中氧化层溶解与溶解态核素沉淀的速率系数。	corpus
 acp-filter-model	zh	过滤器计算模型：源项程序中描述冷却剂净化过滤器对活化腐蚀产物去除的模型。	corpus
+# ---- Imported from FITZPATRICK-tearing-book (2026-12-02) ----
+island-width	en	Magnetic island full width w of a tearing mode; closed-flux region bounded by the separatrix.	FITZPATRICK-tearing-book
+island-half-width	en	Half the island full width; the form used in analytic island-evolution expressions.	FITZPATRICK-tearing-book
+reconnected-flux	en	Magnetic flux reconnected across the tearing layer / island separatrix during island growth.	FITZPATRICK-tearing-book
+magnetic-diffusivity	en	Resistive diffusion coefficient of the magnetic field, eta/mu_0, in resistive MHD.	FITZPATRICK-tearing-book
+marginal-stability	en	Zero-linear-growth boundary; for the tearing mode the condition Delta-prime = 0.	FITZPATRICK-tearing-book
+eigenvalue	en	Radial eigenvalue of the tearing-mode radial equation.	FITZPATRICK-tearing-book
+eigenfunction	en	Radial eigenfunction of the tearing-mode radial equation.	FITZPATRICK-tearing-book
+radial-mode-equation	en	Reduced-MHD radial equation solved in the outer ideal region and matched to the layer.	FITZPATRICK-tearing-book
+tearing-layer	en	Resistive inner layer of finite width in which the ideal solution is matched to the resistive one.	FITZPATRICK-tearing-book
+tearing-stability-index	en	Delta-prime: jump in the logarithmic derivative of the outer radial eigenfunction across the layer.	FITZPATRICK-tearing-book
+poloidal-mode-number	en	Poloidal harmonic number m of the perturbation.	FITZPATRICK-tearing-book
+toroidal-mode-number	en	Toroidal harmonic number n of the perturbation.	FITZPATRICK-tearing-book
+current-sheet	en	Localized current concentration forming in the tearing layer.	FITZPATRICK-tearing-book
+ion-sound-speed	en	Ion sound speed c_s = sqrt(T_e/m_i); sets the resistive layer width and the island threshold scale.	FITZPATRICK-tearing-book
+resistive-wall	en	Wall of finite conductivity; its finite penetration time is what makes the resistive wall mode grow.	FITZPATRICK-tearing-book
+conducting-wall	en	Perfectly conducting wall boundary condition; suppresses the external kink and sets the no-wall stability limit.	FITZPATRICK-tearing-book
+feedback-stabilization	en	Active feedback control of a tearing mode or resistive wall mode using sensors and coils.	FITZPATRICK-tearing-book
+tearing-mode-equation	en	The modified Rutherford equation governing nonlinear island width evolution.	FITZPATRICK-tearing-book
+rutherford-equation	en	Nonlinear island-evolution equation for the tearing mode in the constant-psi limit.	FITZPATRICK-tearing-book
+quasi-linear	en	Quasi-linear treatment in which the mode modifies the equilibrium profiles it depends on.	FITZPATRICK-tearing-book
+seed-island	en	Seed magnetic island that must exceed the NTM threshold before the mode grows.	FITZPATRICK-tearing-book
+polarization-current	en	Polarization-current term in the modified Rutherford equation, from finite ion inertia.	FITZPATRICK-tearing-book
+diamagnetic-drift-frequency	en	Diamagnetic frequency omega_star entering the NTM threshold and the island rotation.	FITZPATRICK-tearing-book
+plasma-viscosity	en	Momentum diffusivity of the plasma; the viscosity term in the layer and in the modified Rutherford equation.	FITZPATRICK-tearing-book
+collisionless	en	Collisionless regime: the collisionless / semi-collisional limits of the tearing layer.	FITZPATRICK-tearing-book
+saturation	en	Nonlinear saturation of the island width; the saturated island sets the confinement degradation.	FITZPATRICK-tearing-book
+tokamak-equilibrium	en	Axisymmetric equilibrium about which the tearing perturbation is expanded.	FITZPATRICK-tearing-book
+boundary-layer	en	Thin layer separating the ideal outer region from the resistive inner region.	FITZPATRICK-tearing-book
+wavenumber	en	Wave number of the perturbation, in poloidal or perpendicular form depending on context.	FITZPATRICK-tearing-book
+# ---- Imported from corpus (2026-12-02) ----
+finite-larmor-radius-effect	en	The dependence of ion cyclotron heating power coupling on finite ion Larmor radius, with larger radii improving coupling in second- and third-harmonic heating.	corpus:callaghan2025-ch1-en-sec05
+finite-larmor-radius-effect	zh	离子回旋加热功率耦合随离子拉莫尔半径变化的效应，在二次和三次谐波加热中，较大的拉莫尔半径有利于功率耦合。	corpus:callaghan2025-ch1-zh-sec08
+fringe-jumps	en	Discontinuous fringe changes affecting interferometric density measurements, against which polarimetry provides resilience in a combined diagnostic.	corpus:callaghan2025-ch1-en-sec05
+fringe-jumps	zh	干涉密度测量中出现的条纹不连续跳变，在联合诊断中可利用偏振测量对这类跳变的抵抗能力降低其影响。	corpus:callaghan2025-ch1-zh-sec09
+xenon	en	A noble-gas impurity element considered under DEMO-like conditions for enhancing core radiation so as to relieve increased edge power flow; the corpus raises it only alongside krypton, without a criterion for choosing between them.	corpus:callaghan2025-ch1-en-sec05
+xenon	zh	稀有气体杂质元素，在类 DEMO 条件下被考虑用于增强芯部辐射以缓解边缘功率流增大；语料只把它与氪并列提出，未给出两者取舍判据。	corpus:callaghan2025-ch1-zh-sec06
+krypton	en	A noble-gas impurity element considered under DEMO-like conditions for enhancing core radiation so as to relieve increased edge power flow; the corpus raises it only alongside xenon, without a criterion for choosing between them.	corpus:callaghan2025-ch1-en-sec05
+krypton	zh	稀有气体杂质元素，在类 DEMO 条件下被考虑用于增强芯部辐射以缓解边缘功率流增大；语料只把它与氙并列提出，未给出两者取舍判据。	corpus:callaghan2025-ch1-zh-sec06
+turbulent-fluctuations	en	Microscopic plasma fluctuations associated with turbulence that can interact with energetic alpha particles and thereby affect thermal-plasma and alpha-particle behavior.	corpus:callaghan2025-ch1-en-sec05
+turbulent-fluctuations	zh	与湍流有关的微观等离子体涨落，可与高能α粒子相互作用，进而影响热等离子体及α粒子群的行为。	corpus:callaghan2025-ch1-zh-sec02
+laser-induced-breakdown-spectroscopy	en	A diagnostic technique that induces breakdown on a plasma-facing component surface with a laser and assesses component quality and surface composition from the spectrum that breakdown produces.	corpus:callaghan2025-ch1-en-sec05
+laser-induced-breakdown-spectroscopy	zh	用激光在面向等离子体部件表面引发击穿，并据击穿产生的光谱评价部件质量与表面成分的诊断技术。	corpus:callaghan2025-ch1-zh-sec09
+laser-induced-fluorescence	en	A laser-aided diagnostic for measuring ion and neutral-particle parameters near the plasma edge, proposed for use alongside divertor Thomson scattering in ITER.	corpus:callaghan2025-ch1-en-sec05
+laser-induced-fluorescence	zh	一种激光辅助诊断技术，用于测量等离子体边缘附近的离子和中性粒子参数，拟与偏滤器汤姆逊散射一同用于ITER。	corpus:callaghan2025-ch1-zh-sec09
+laser-induced-desorption-spectroscopy	en	A technique that uses a laser to desorb gases or impurities adsorbed on a plasma-facing component surface and assesses component quality and surface composition from the spectrum of the desorbed species.	corpus:callaghan2025-ch1-en-sec05
+laser-induced-desorption-spectroscopy	zh	用激光使面向等离子体部件表面吸附的气体或杂质脱附，并据脱附产物的光谱评价部件质量与表面成分的技术。	corpus:callaghan2025-ch1-zh-sec09
+thermo-mechanical-limits	en	Limits on the heat loads that plasma-facing components can tolerate without thermomechanical damage, used to assess the need for mitigation or suppression of edge localized modes.	corpus:callaghan2025-ch1-en-sec05
+thermo-mechanical-limits	zh	面向等离子体部件在不发生热机械损伤的条件下能够承受的热负荷限值，用于评估缓解或抑制边缘局域模的必要性。	corpus:callaghan2025-ch1-zh-sec06
+melt-layer-motion	en	Movement of the molten layer formed on a plasma-facing component after melting under excessive steady-state or ELM-like heat loads.	corpus:callaghan2025-ch1-en-sec05
+melt-layer-motion	zh	面向等离子体部件在过高稳态或类边缘局域模热负荷下熔化后，其熔融层发生的运动。	corpus:callaghan2025-ch1-zh-sec06
+burn-dynamics	en	The time-dependent behavior of fusion burning that is emulated in present devices to test burn controllers before ITER operation.	corpus:callaghan2025-ch1-en-sec05
+burn-dynamics	zh	聚变燃烧随时间演化的行为，可在现有装置上加以模拟，用于在ITER运行前检验燃烧控制器。	corpus:callaghan2025-ch1-zh-sec07
+system-on-chip	en	An integrated electronic technology used to miniaturize the backend of electron cyclotron emission diagnostics and improve their signal-to-noise ratio.	corpus:callaghan2025-ch1-en-sec05
+system-on-chip	zh	一种用于电子回旋辐射诊断后端的集成电子技术，可缩小后端体积并提高信噪比。	corpus:callaghan2025-ch1-zh-sec09
+toroidal-bevel	en	A toroidally oriented bevel in the shaping of ITER divertor components that protects their poloidal leading edges.	corpus:callaghan2025-ch1-en-sec05
+toroidal-bevel	zh	ITER偏滤器部件成形设计中的环向斜面，用于保护部件的极向前缘。	corpus:callaghan2025-ch1-zh-sec06
+toroidal-interferometry-polarimetry	en	A combined electron-density diagnostic that couples the high time resolution of toroidal interferometry with the resilience of polarimetry against fringe jumps.	corpus:callaghan2025-ch1-en-sec05
+toroidal-interferometry-polarimetry	zh	一种电子密度联合诊断方法，将环向干涉测量的高时间分辨率与偏振测量抵抗条纹跳变的能力结合起来。	corpus:callaghan2025-ch1-zh-sec09
+resistive-wall-tearing-mode	en	The resistive branch of wall-coupled plasma instabilities, whose global eigenfunctions resemble kink/ballooning modes modified by coupling to an external conducting structure.	corpus:callaghan2025-ch1-en-sec05
+resistive-wall-tearing-mode	zh	与导体壁耦合的等离子体不稳定性的电阻性分支，其全局本征函数类似扭曲／气球模，并受与外部导体结构耦合的影响。	corpus:callaghan2025-ch1-zh-sec05
+supervisory-control-system	en	A control system that establishes the priorities and interconnections of plasma-control tasks and their interfaces with safety and interlock systems, accounting for coupling through plasma physics and shared actuators.	corpus:callaghan2025-ch1-en-sec05
+supervisory-control-system	zh	一种确定等离子体控制任务优先级、相互联系及其与安全和联锁系统接口的控制系统，需要考虑物理过程和共用执行器造成的控制耦合。	corpus:callaghan2025-ch1-zh-sec09
+similarity-experiments	en	Coordinated experiments across tokamaks used to investigate comparable operating scenarios, including collaboration of EAST and KSTAR with DIII-D on advanced long-pulse operation.	corpus:callaghan2025-ch1-en-sec05
+similarity-experiments	zh	在不同托卡马克间协同开展、用于研究可比运行场景的实验，包括EAST和KSTAR与DIII-D围绕先进长脉冲运行开展的合作实验。	corpus:callaghan2025-ch1-zh-sec07
+relativistic-down-shifted-radiation	en	Electron cyclotron radiation whose frequency is shifted downward by relativistic effects, limiting the region accessible to electron-temperature diagnostics in burning plasmas.	corpus:callaghan2025-ch1-en-sec05
+relativistic-down-shifted-radiation	zh	因相对论效应而频率下移的电子回旋辐射，会限制燃烧等离子体中可通过该辐射诊断电子温度的区域。	corpus:callaghan2025-ch1-zh-sec09
+mineral-insulated-cables	en	A cable with mineral insulation considered for radiation-resistant diagnostic systems in the harsh nuclear environment of ITER.	corpus:callaghan2025-ch1-en-sec05
+mineral-insulated-cables	zh	一种采用矿物绝缘的电缆，用于适应ITER严苛核辐射环境的耐辐射诊断系统设计。	corpus:callaghan2025-ch1-zh-sec09
+field-pitch	en	The helical orientation of the magnetic field used as a resonant reference when comparing applied perturbations for edge localized mode suppression.	corpus:callaghan2025-ch1-en-sec05
+field-pitch	zh	磁场的螺旋取向，在比较用于抑制边缘局域模的外加扰动时作为共振参考。	corpus:callaghan2025-ch1-zh-sec04
+magnetic-mode-spectra	en	Spectral representations of magnetic modes observed during edge localized mode evolution, used as experimental targets for time-dependent simulations of the full mode cycle.	corpus:callaghan2025-ch1-en-sec05
+magnetic-mode-spectra	zh	边缘局域模演化过程中所观测磁模式的谱表征，是全周期含时模拟需要重现的实验特征之一。	corpus:callaghan2025-ch1-zh-sec04
+magnetically-confined-plasma	en	A plasma confined by magnetic fields, whose behavior underlies tokamak studies aimed at sustained burning-plasma operation with deuterium-tritium fuel.	corpus:callaghan2025-ch1-en-sec05
+magnetically-confined-plasma	zh	由磁场约束的等离子体，其行为是托卡马克研究的对象，相关研究旨在实现氘氚燃料下的持续燃烧等离子体运行。	corpus:callaghan2025-ch1-zh-sec01
+cottonmouton-effect	en	An effect that contaminates polarimetric signals used to measure internal plasma magnetic fields and magnetic fluctuations.	corpus:callaghan2025-ch1-en-sec05
+cottonmouton-effect	zh	一种会污染偏振测量信号的效应，影响利用偏振测量获取等离子体内部磁场和磁涨落。	corpus:callaghan2025-ch1-zh-sec09
+plasma-transients	en	Non-stationary plasma events, notably edge localized modes, during which power and particle exhaust must be controlled as well as during stationary operation.	corpus:callaghan2025-ch1-en-sec05
+plasma-transients	zh	等离子体中的非稳态事件，尤其包括边缘局域模，其发生期间与稳态运行期间一样，需要控制功率和粒子排出。	corpus:callaghan2025-ch1-zh-sec02
+dispersion-interferometer	en	An interferometric diagnostic providing plasma-density measurements that are insensitive to mechanical vibrations.	corpus:callaghan2025-ch1-en-sec05
+dispersion-interferometer	zh	一种不受机械振动影响、能够提供可靠等离子体密度测量的干涉诊断仪器。	corpus:callaghan2025-ch1-zh-sec09
+harmonic-overlap	en	Overlap of electron cyclotron radiation harmonics that restricts the plasma region accessible to electron-temperature measurements in burning plasmas.	corpus:callaghan2025-ch1-en-sec05
+harmonic-overlap	zh	电子回旋辐射不同谐波的重叠，会限制燃烧等离子体中可通过该辐射测量电子温度的区域。	corpus:callaghan2025-ch1-zh-sec09
+edge-harmonic-oscillation	en	A coherent low-toroidal-mode-number edge oscillation in quiescent H-mode that appears to provide sufficient transport to prevent edge localized mode crashes.	corpus:callaghan2025-ch1-en-sec05
+edge-harmonic-oscillation	zh	静态H模中出现的相干低环向模数边缘振荡，似乎能够提供足够的输运，从而防止边缘局域模崩塌。	corpus:callaghan2025-ch1-zh-sec04
+hall-probes	en	Magnetic probes considered in radiation-hard forms to complement magnetic diagnostics in the nuclear environment of ITER.	corpus:callaghan2025-ch1-en-sec05
+hall-probes	zh	拟采用耐辐射形式、在ITER核辐射环境中补充磁诊断的磁场探针。	corpus:callaghan2025-ch1-zh-sec09
+non-axisymmetric-perturbation	en	A magnetic-field perturbation that breaks tokamak axisymmetry and can, when appropriately applied to H-mode plasmas, suppress edge localized modes.	corpus:callaghan2025-ch1-en-sec05
+non-axisymmetric-perturbation	zh	一种破坏托卡马克轴对称性的磁场扰动，在适当施加于H模等离子体时可抑制边缘局域模。	corpus:callaghan2025-ch1-zh-sec04
+control-oriented-simulations	en	Physics-based plasma simulations designed for control applications, enabling the development of control-oriented models and the testing of control solutions before implementation.	corpus:callaghan2025-ch1-en-sec05
+control-oriented-simulations	zh	面向等离子体控制应用的物理模拟，用于建立面向控制的模型，并在实际实施前检验控制方案。	corpus:callaghan2025-ch1-zh-sec07
+preionization	en	Ionization assisted by electron cyclotron heating during plasma initiation to ease breakdown and burn-through under the low electric fields available in large superconducting devices.	corpus:callaghan2025-ch1-en-sec05
+preionization	zh	等离子体建立阶段由电子回旋加热辅助的电离过程，用于在大型超导装置可用电场较低的条件下促进击穿和烧穿。	corpus:callaghan2025-ch1-zh-sec07
+frequency-chirping	en	Rapid variation of a mode frequency during nonlinear energetic-particle-mode evolution, exemplified by fishbone oscillations.	corpus:callaghan2025-ch1-en-sec05
+frequency-chirping	zh	高能粒子模非线性演化过程中模式频率的快速变化，鱼骨模振荡中可观测到这种现象。	corpus:callaghan2025-ch1-zh-sec08
+iter-physics-basis	en	A physics-basis report published by the ITER Physics Expert Groups that informed the design of ITER.	corpus:callaghan2025-ch1-en-sec05
+iter-physics-basis	zh	由ITER物理专家组发表、为ITER装置设计提供依据的物理基础报告。	corpus:callaghan2025-ch1-zh-sec01
+progress-in-the-iter-physics-basis	en	An ITPA progress report aimed at strengthening the physics design basis of ITER and supporting evaluation of its updated design.	corpus:callaghan2025-ch1-en-sec05
+progress-in-the-iter-physics-basis	zh	国际托卡马克物理活动组织发布的研究进展报告，旨在加强ITER的物理设计基础，并为其更新设计的物理基础评估提供支持。	corpus:callaghan2025-ch1-zh-sec01
+beta-induced-alfven-acoustic-eigenmode	en	A beta-induced Alfvén-acoustic mode belonging to the low-frequency energetic-particle-driven instabilities near the diamagnetic frequency, generally more stable than low-frequency Alfvén modes under typical experimental conditions.	corpus:callaghan2025-ch1-en-sec05
+beta-induced-alfven-acoustic-eigenmode	zh	一种比压诱导的阿尔芬与声学耦合本征模，属于频率接近抗磁频率的低频高能粒子驱动不稳定性，在典型实验条件下通常比低频阿尔芬模更稳定。	corpus:callaghan2025-ch1-zh-sec08
+gamma-ray-spectroscopy	en	A diagnostic technique that measures gamma-ray spectra to characterize energetic particles, using resolved Doppler-broadened spectral shapes to infer their velocity distribution and bremsstrahlung to diagnose runaway electrons.	corpus:callaghan2025-ch1-en-sec05
+gamma-ray-spectroscopy	zh	一种通过测量γ射线谱表征高能粒子的诊断技术，可利用分辨出的多普勒展宽谱形推断高能粒子速度分布，并利用韧致辐射诊断逃逸电子。	corpus:callaghan2025-ch1-zh-sec08
+neutron-emission-spectroscopy	en	A diagnostic technique measuring emitted-neutron energy spectra, with high-resolution deuterium-tritium neutron spectra providing direct characterization of fusion reactions.	corpus:callaghan2025-ch1-en-sec05
+neutron-emission-spectroscopy	zh	一种测量发射中子能谱的诊断技术，其中高分辨率氘氚中子能谱可直接表征聚变反应。	corpus:callaghan2025-ch1-zh-sec08
+dynamic-error-field-correction	en	Time-dependent compensation of error fields intended to address residual effects such as plasma-rotation braking while maintaining sufficient correction to avoid destructive locked modes.	corpus:callaghan2025-ch1-en-sec05
+dynamic-error-field-correction	zh	随时间变化的误差场补偿，用于处理等离子体旋转制动等残余效应，同时保持足够的校正以避免破坏性锁模。	corpus:callaghan2025-ch1-zh-sec05
+compressional-alfven-eigenmode	en	A compressional Alfvén mode in the high-frequency class of energetic-particle-driven instabilities, occurring near the ion cyclotron frequency.	corpus:callaghan2025-ch1-en-sec05
+compressional-alfven-eigenmode	zh	一种压缩性阿尔芬模，属于频率接近离子回旋频率的高频高能粒子驱动不稳定性。	corpus:callaghan2025-ch1-zh-sec08
+national-spherical-tokamak-experiment	en	A spherical tokamak research facility at the Princeton Plasma Physics Laboratory in Princeton, USA, used in studies including active resistive wall mode control.	corpus:callaghan2025-ch1-en-sec05
+national-spherical-tokamak-experiment	zh	位于美国普林斯顿等离子体物理实验室的球形托卡马克研究装置，用于包括电阻壁模主动控制在内的等离子体研究。	corpus:callaghan2025-ch1-zh-glossary
+fast-ion-d-spectroscopy	en	A fast-ion diagnostic based on D-alpha spectroscopy, used on contemporary tokamaks and stellarators to obtain high-resolution information on energetic-particle populations.	corpus:callaghan2025-ch1-en-sec05
+fast-ion-d-spectroscopy	zh	一种基于Dα光谱的快离子诊断，已用于当代托卡马克和仿星器，以获取高能粒子群的高分辨率信息。	corpus:callaghan2025-ch1-zh-sec08
+imaging-neutral-particle-analyser	en	An imaging neutral-particle diagnostic used on contemporary tokamaks and stellarators to provide high-resolution information on energetic-particle populations.	corpus:callaghan2025-ch1-en-sec05
+imaging-neutral-particle-analyser	zh	一种具有成像能力的中性粒子诊断仪器，已用于当代托卡马克和仿星器，以获取高能粒子群的高分辨率信息。	corpus:callaghan2025-ch1-zh-sec08
+japan-torus-60-upgrade	en	A tokamak research device at QST in Naka, Japan, used for plasma experiments including impurity-transport and confinement studies.	corpus:callaghan2025-ch1-en-sec05
+japan-torus-60-upgrade	zh	位于日本那珂、隶属量子科学技术研究开发机构的托卡马克研究装置，用于包括杂质输运和约束研究在内的等离子体实验。	corpus:callaghan2025-ch1-zh-glossary
+ellipticity-induced-alfven-eigenmode	en	An Alfvén eigenmode associated with plasma ellipticity, belonging to the energetic-particle-driven modes with frequencies near the Alfvén frequency.	corpus:callaghan2025-ch1-en-sec05
+ellipticity-induced-alfven-eigenmode	zh	一种与等离子体椭圆度有关的阿尔芬本征模，属于频率接近阿尔芬频率的高能粒子驱动模式。	corpus:callaghan2025-ch1-zh-sec08
+compact-assembly	en	A tokamak at the Institute of Plasma Physics in Prague, Czech Republic, used in plasma research including experimental assessment of disruption electromagnetic loads.	corpus:callaghan2025-ch1-en-sec05
+compact-assembly	zh	位于捷克布拉格、隶属捷克科学院等离子体物理研究所的托卡马克装置，用于包括破裂电磁负荷实验评估在内的等离子体研究。	corpus:callaghan2025-ch1-zh-glossary
+axially-symmetric-divertor-experiment	en	A tokamak at the Max Planck Institute for Plasma Physics in Garching, Germany, used for confinement research and identified as the device in which H-mode was discovered.	corpus:callaghan2025-ch1-en-sec05
+axially-symmetric-divertor-experiment	zh	位于德国加兴、隶属马普等离子体物理研究所的托卡马克装置，用于约束研究，是发现H模的实验装置。	corpus:callaghan2025-ch1-zh-glossary
+non-circular-triangularity-induced-alfven-eigenmode	en	An Alfvén eigenmode associated with non-circular triangular shaping, included among energetic-particle-driven modes with frequencies near the Alfvén frequency.	corpus:callaghan2025-ch1-en-sec05
+non-circular-triangularity-induced-alfven-eigenmode	zh	一种与非圆三角形变有关的阿尔芬本征模，属于频率接近阿尔芬频率的高能粒子驱动模式。	corpus:callaghan2025-ch1-zh-sec08
+energetic-particle-induced-geodesic-acoustic-mode	en	A geodesic acoustic mode excited by energetic particles, with zero toroidal mode number and a drive that does not arise from spatial gradients.	corpus:callaghan2025-ch1-en-sec05
+energetic-particle-induced-geodesic-acoustic-mode	zh	由高能粒子激发的测地声模，其环向模数为零，驱动并非来自空间梯度。	corpus:callaghan2025-ch1-zh-sec08
+# ---- Imported from corpus (2026-12-02) ----
+particle-transport	en	The redistribution of plasma particles through processes including diffusion and particle pinches, which determine density profiles and influence fusion power and impurity behavior.	corpus:callaghan2025-ch1-en-sec05
+particle-transport	zh	等离子体粒子通过扩散、粒子箍缩等过程发生的再分布，决定粒子密度分布，并影响聚变功率和杂质行为。	corpus:callaghan2025-ch1-zh-sec03
+charged-particle-drift	en	An umbrella term for motion arising from the displacement of charged-particle gyro-centers, whose neoclassical component may enhance radial particle transport near the edge pedestal.	corpus:callaghan2025-ch1-en-sec05
+charged-particle-drift	zh	带电粒子回旋中心位移这一类运动的统称，其中新经典成分可能增强边缘台基附近的径向粒子输运。	corpus:callaghan2025-ch1-zh-sec04
+heat-transport	en	The transfer of thermal energy through ion and electron transport channels, linking heat fluxes to temperature profiles and their gradients.	corpus:callaghan2025-ch1-en-sec05
+heat-transport	zh	通过离子和电子输运通道传递热能的过程，将热流密度与温度分布及其梯度联系起来。	corpus:callaghan2025-ch1-zh-sec03
+thermal-plasma	en	The thermal electron and ion component of a plasma, distinguished from the energetic particle population that heats it through collisions and can modify its transport and stability.	corpus:callaghan2025-ch1-en-sec05
+thermal-plasma	zh	等离子体中的热电子和热离子组分，区别于通过碰撞对其加热、并可改变其输运和稳定性的高能粒子群体。	corpus:callaghan2025-ch1-zh-sec02
+sawtooth-period	en	The time interval between successive sawtooth crashes, which can be modified by heating and current drive and influences the triggering of tearing modes.	corpus:callaghan2025-ch1-en-sec05
+sawtooth-period	zh	相邻锯齿崩塌之间的时间间隔，可通过加热与电流驱动调节，并影响撕裂模的触发。	corpus:callaghan2025-ch1-zh-sec05
+machine-learning	en	Data-driven statistical techniques used to characterize plasma behavior and identify correlations in experimental databases, including signatures preceding disruptions.	corpus:callaghan2025-ch1-en-sec05
+machine-learning	zh	利用实验数据库表征等离子体行为、识别数据相关性的统计技术，包括识别破裂前兆特征。	corpus:callaghan2025-ch1-zh-sec05
+plasma-transport	en	The coupled transfer of heat, particles and momentum in a plasma, governed by processes that determine temperature, density and rotation profiles and hence confinement.	corpus:callaghan2025-ch1-en-sec05
+plasma-transport	zh	等离子体中热、粒子和动量相互耦合的传递过程，决定温度、密度和旋转分布，进而影响约束。	corpus:callaghan2025-ch1-zh-sec03
+high-performance-computing	en	Computing capability that enables more demanding plasma simulations, including nonlinear gyrokinetic calculations with additional physics and multiple spatial scales.	corpus:callaghan2025-ch1-en-sec05
+high-performance-computing	zh	支持高计算需求等离子体模拟的计算能力，包括纳入更多物理过程和多种空间尺度的非线性回旋动理学计算。	corpus:callaghan2025-ch1-zh-sec03
+artificial-intelligence	en	Computational methods supporting machine-learning tools for extracting correlations from plasma experimental data and improving statistical disruption prediction.	corpus:callaghan2025-ch1-en-sec05
+artificial-intelligence	zh	支撑机器学习工具从等离子体实验数据中提取相关性、改进统计破裂预测的计算方法。	corpus:callaghan2025-ch1-zh-sec05
+particle-flux	en	The rate of particle arrival per unit surface area, used to characterize particle loading on plasma-facing components during steady operation or transient events.	corpus:callaghan2025-ch1-en-sec05
+particle-flux	zh	单位表面积上粒子的到达率，用于表征稳态运行或瞬态事件中面向等离子体部件承受的粒子负荷。	corpus:callaghan2025-ch1-zh-sec06
+integrated-data-analysis	en	An analysis and validation approach that combines data from different diagnostics to obtain a more consistent and accurate set of plasma parameters.	corpus:callaghan2025-ch1-en-sec05
+integrated-data-analysis	zh	将不同诊断的数据融合并进行分析和验证，以获得更一致、更准确的等离子体参数的方法。	corpus:callaghan2025-ch1-zh-sec09
+burn-through	en	An early discharge stage required for successful progression from breakdown toward current ramp-up, whose accessibility is constrained by the available electric field, prefill density and auxiliary heating.	corpus:callaghan2025-ch1-en-sec05
+burn-through	zh	放电从击穿向电流爬升发展时必须完成的早期阶段，其实现受可用电场、预充气密度和辅助加热条件制约。	corpus:callaghan2025-ch1-zh-sec07
+plasma-initiation	en	The establishment of a tokamak plasma at the start of a discharge, requiring reliable breakdown and coordinated conditions for subsequent burn-through and current ramp-up.	corpus:callaghan2025-ch1-en-sec05
+plasma-initiation	zh	托卡马克放电开始时建立等离子体的过程，需要可靠击穿，并协调后续烧穿和电流爬升所需的条件。	corpus:callaghan2025-ch1-zh-sec07
+fusion-product-diagnostics	en	Diagnostic techniques that use fusion-related particle and radiation signals, particularly neutron and gamma-ray measurements, to characterize fusion processes.	corpus:callaghan2025-ch1-en-sec05
+fusion-product-diagnostics	zh	利用与聚变有关的粒子和辐射信号表征聚变过程的诊断技术，重点包括中子和伽马射线测量。	corpus:callaghan2025-ch1-zh-sec09
+passive-spectroscopy	en	Spectroscopic diagnosis of plasma parameters from plasma emission lines, supported by atomic-process modeling and distinguished from techniques based on injected neutral beams.	corpus:callaghan2025-ch1-en-sec05
+passive-spectroscopy	zh	通过等离子体发射谱线诊断其参数的光谱技术，以原子过程建模为支撑，区别于基于外部注入中性束的光谱诊断。	corpus:callaghan2025-ch1-zh-sec09
+velocity-distribution-function	en	A function describing how a particle population is distributed in velocity space, inferred for energetic particles from spectroscopic measurements and multi-view tomographic reconstruction.	corpus:callaghan2025-ch1-en-sec05
+velocity-distribution-function	zh	描述粒子群体在速度空间中分布的函数，可由光谱测量和多视角层析重建推断高能粒子的速度分布。	corpus:callaghan2025-ch1-zh-sec08
+integrated-operation-scenarios	en	Tokamak operating scenarios that coordinate core and edge physics, transport, stability, actuators and control throughout discharge development and sustainment.	corpus:callaghan2025-ch1-en-sec05
+integrated-operation-scenarios	zh	在放电建立与维持过程中，统筹芯部和边缘物理、输运、稳定性、执行器及控制的托卡马克运行方案。	corpus:callaghan2025-ch1-zh-sec07
+iter-research-plan	en	The plan organizing ITER research and operation into phases, linking system commissioning and operating scenarios to the preparation for fusion-power production.	corpus:callaghan2025-ch1-en-sec05
+iter-research-plan	zh	组织ITER分阶段研究与运行的计划，将系统调试和运行场景安排与聚变功率产生的准备工作相衔接。	corpus:callaghan2025-ch1-zh-sec07
+all-metal-walls	en	A plasma-facing wall configuration using metallic materials, exemplified by the beryllium first wall and tungsten divertor targets of JET with the ITER-like wall.	corpus:callaghan2025-ch1-en-sec05
+all-metal-walls	zh	采用金属面向等离子体材料的壁面配置，具有ITER类似壁的JET所用铍第一壁和钨偏滤器靶板是其一例。	corpus:callaghan2025-ch1-zh-sec01
+rational-surface	en	A magnetic surface on which the safety factor is a rational number. Whether it resonates with a particular helical perturbation depends on the mode numbers, so the resonant response belongs to a separate concept, the resonant surface.	corpus:callaghan2025-ch1-en-sec05
+rational-surface	zh	安全因子为有理数的磁面。是否与特定螺旋扰动共振取决于扰动模数，故共振响应对应的是共振面，属另一概念。	corpus:callaghan2025-ch1-zh-sec04
+fast-ion-loss-detector	en	A diagnostic that detects energetic ions lost from magnetic confinement, including losses associated with plasma instabilities.	corpus:callaghan2025-ch1-en-sec05
+fast-ion-loss-detector	zh	探测从磁约束中损失的高能离子的诊断装置，包括探测与等离子体不稳定性有关的离子损失。	corpus:callaghan2025-ch1-zh-sec08
+radiators	en	Impurity species introduced to dissipate plasma power by radiation, including neon and argon used or envisaged for divertor heat-load reduction.	corpus:callaghan2025-ch1-en-sec05
+radiators	zh	通过辐射耗散等离子体功率而引入的杂质种类，包括用于或拟用于降低偏滤器热负荷的氖和氩。	corpus:callaghan2025-ch1-zh-sec06
+collective-thomson-scattering	en	A diagnostic that probes fast-ion populations through scattered radiation measured along different directions, typically using a high-power gyrotron source.	corpus:callaghan2025-ch1-en-sec05
+collective-thomson-scattering	zh	通常采用高功率回旋管作为辐射源，通过测量不同方向的散射辐射诊断快离子群体的方法。	corpus:callaghan2025-ch1-zh-sec09
+saddle-coil	en	An in-vessel coil used to apply magnetic perturbations for experiments on suppression or mitigation of edge-localized modes.	corpus:callaghan2025-ch1-en-sec05
+saddle-coil	zh	安装在真空室内、用于施加磁扰动以研究边缘局域模抑制或缓解的线圈。	corpus:callaghan2025-ch1-zh-sec04
+prefill-density	en	The density of the gas introduced before plasma initiation, whose choice affects breakdown, burn-through and the risk of runaway-electron production.	corpus:callaghan2025-ch1-en-sec05
+prefill-density	zh	等离子体建立之前预先充入气体的密度，其选取影响击穿、烧穿以及逃逸电子产生的风险。	corpus:callaghan2025-ch1-zh-sec07
+neutral-penetration-length	en	A characteristic length describing neutral-particle penetration into the plasma, considered as a possible physical scale for comparison with measured pedestal widths.	corpus:callaghan2025-ch1-en-sec05
+neutral-penetration-length	zh	表征中性粒子进入等离子体深度的特征长度，被用作与实测台基宽度进行比较的候选物理尺度。	corpus:callaghan2025-ch1-zh-sec04
+active-spectroscopy	en	Spectroscopic diagnostic techniques that exploit injected neutral beams, including charge-exchange recombination spectroscopy, the motional Stark effect and beam-emission spectroscopy.	corpus:callaghan2025-ch1-en-sec05
+active-spectroscopy	zh	利用注入中性束开展测量的光谱诊断技术，包括电荷交换复合光谱、运动斯塔克效应和束发射光谱。	corpus:callaghan2025-ch1-zh-sec09
+lundquist-number	en	A plasma parameter used to characterize the regime of resistive magnetohydrodynamic simulations, with large values in large, hot plasmas imposing demanding spatial resolution of current layers.	corpus:callaghan2025-ch1-en-sec05
+lundquist-number	zh	表征电阻磁流体力学模拟所处参数区间的等离子体参数，大型高温等离子体中的高数值使电流层解析需要很高的空间分辨率。	corpus:callaghan2025-ch1-zh-sec05
+modified-rutherford-equation	en	A physics model describing the evolution of magnetic islands associated with tearing and neoclassical tearing modes, used as a basis for real-time mode control.	corpus:callaghan2025-ch1-en-sec05
+modified-rutherford-equation	zh	描述撕裂模及新经典撕裂模相关磁岛演化的物理模型，可作为实时模式控制的依据。	corpus:callaghan2025-ch1-zh-sec05
+heat-load-footprint	en	The spatial pattern of heat deposited on divertor surfaces by an edge-localized-mode event, used to compare time-dependent simulations with experimental observations.	corpus:callaghan2025-ch1-en-sec05
+heat-load-footprint	zh	边缘局域模事件在偏滤器表面形成的热量沉积分布，用于比较含时模拟与实验观测。	corpus:callaghan2025-ch1-zh-sec04
+quasi-coherent-mode	en	An edge fluctuation mode usually localized near the outer pedestal or separatrix, apparently providing additional transport in enhanced D-alpha H-mode, although its physical mechanism remains unsettled.	corpus:callaghan2025-ch1-en-sec05
+quasi-coherent-mode	zh	通常位于台基外侧或分界面附近的边缘涨落模式，似乎在增强氘α辐射高约束模中提供额外输运，但其物理机制尚未形成共识。	corpus:callaghan2025-ch1-zh-sec04
+quasi-stationary-plasma-operation	en	Plasma operation in which the operating state is sustained approximately stationary over an extended pulse rather than being limited to a transient phase.	corpus:callaghan2025-ch1-en-sec05
+quasi-stationary-plasma-operation	zh	在较长脉冲内维持近似稳定运行状态、而非仅处于瞬态阶段的等离子体运行方式。	corpus:callaghan2025-ch1-zh-sec01
+quasi-continuous-exhaust	en	A high-confinement regime with relatively small periodic edge instabilities and filamentary transport into the scrape-off layer, associated with high collisionality at the pedestal foot and a broadened scrape-off layer.	corpus:callaghan2025-ch1-en-sec05
+quasi-continuous-exhaust	zh	一种高约束运行模式，具有幅度较小的周期性边缘不稳定性，并通过丝状结构向刮削层输运，与台基底部高碰撞率和刮削层展宽相联系。	corpus:callaghan2025-ch1-zh-sec04
+birth-energy	en	The energy of a particle when it is created, referring here to fusion-generated alpha particles before collisional slowing down.	corpus:callaghan2025-ch1-en-sec05
+birth-energy	zh	粒子产生时所具有的能量，此处指聚变产生的α粒子在碰撞慢化之前的能量。	corpus:callaghan2025-ch1-zh-sec02
+feedforward	en	The control-solution component treated alongside feedback in model-based control synthesis, with the physical dynamics of the controlled plasma embedded in its design.	corpus:callaghan2025-ch1-en-sec05
+feedforward	zh	在基于模型的控制综合中与反馈并列设计的控制方案组成部分，其设计纳入受控等离子体的物理动力学。	corpus:callaghan2025-ch1-zh-sec07
+counter-nbi	en	Neutral beam injection directed counter to the plasma current, used in studies of rotation and access to quiescent H-mode.	corpus:callaghan2025-ch1-en-sec05
+counter-nbi	zh	注入方向与等离子体电流方向相反的中性粒子束注入方式，用于研究等离子体旋转和静态高约束模的进入条件。	corpus:callaghan2025-ch1-zh-sec04
+tritiated-ammonia	en	Ammonia containing tritium that may form when nitrogen is seeded into a tritium-containing plasma and presents handling difficulties for gas exhaust and tritium processing systems.	corpus:callaghan2025-ch1-en-sec05
+tritiated-ammonia	zh	在含氚等离子体中播撒氮时可能形成的含氚氨类物质，会给气体排放和氚处理系统带来处理困难。	corpus:callaghan2025-ch1-zh-sec06
+heuristic-drift-model	en	A drift-based model consistent with present-device measurements of scrape-off-layer heat-flux width in attached H-mode plasmas between edge-localized modes, used in assessing extrapolation to ITER.	corpus:callaghan2025-ch1-en-sec05
+heuristic-drift-model	zh	一种基于漂移的模型，与现有装置在边缘局域模间歇期附着高约束模条件下的刮削层热流宽度测量相符，用于评估向ITER条件的外推。	corpus:callaghan2025-ch1-zh-sec06
+oxygen-getter	en	A material that removes oxygen, exemplified by beryllium whose gettering action reduced the need for a dedicated boronization system in the originally envisaged ITER wall configuration.	corpus:callaghan2025-ch1-en-sec05
+oxygen-getter	zh	能够清除氧的材料，例如铍，其吸氧作用降低了ITER原设想壁面配置对专用硼化系统的需求。	corpus:callaghan2025-ch1-zh-sec06
+gyro-center-drift	en	Drift motion of particle gyro-centers, whose neoclassical contribution is a possible source of enhanced radial particle transport when resonant magnetic perturbations are applied.	corpus:callaghan2025-ch1-en-sec05
+gyro-center-drift	zh	粒子回旋中心的漂移运动，其新经典贡献可能是施加共振磁扰动后径向粒子输运增强的来源之一。	corpus:callaghan2025-ch1-zh-sec04
+international-tokamak-physics-activity	en	An international collaboration operating under the ITER Agreement and sponsored by the fusion programs of the ITER Members, whose topical groups coordinate experiments, theory and modeling to support burning-plasma device design and operation.	corpus:callaghan2025-ch1-en-sec05
+international-tokamak-physics-activity	zh	在ITER协议框架下运行、由ITER成员方聚变计划资助的国际合作组织，其专题组协调实验、理论和建模研究，为燃烧等离子体装置的设计与运行提供支持。	corpus:callaghan2025-ch1-zh-sec01
+extrinsic-impurity	en	An impurity deliberately introduced from outside the plasma, whose injection can act as an actuator for real-time divertor detachment control and heat-load reduction.	corpus:callaghan2025-ch1-en-sec05
+extrinsic-impurity	zh	从等离子体外部有意引入的杂质，其注入可作为执行手段，用于偏滤器脱靶的实时控制和热负荷降低。	corpus:callaghan2025-ch1-zh-sec06
+density-shoulder	en	A broadened region of the scrape-off-layer density profile observed during operation at high density or strong gas fuelling, with possible consequences for first-wall particle and heat loads.	corpus:callaghan2025-ch1-en-sec05
+density-shoulder	zh	高密度或高气体加料运行条件下出现的刮削层密度分布展宽区域，可能影响第一壁的粒子负荷和热负荷。	corpus:callaghan2025-ch1-zh-sec06
+tomographic-methods	en	Reconstruction methods that combine measurements from multiple diagnostic techniques or viewing directions to determine a particle population and its distribution.	corpus:callaghan2025-ch1-en-sec05
+tomographic-methods	zh	结合多种诊断技术或多个观测方向的测量，重建粒子群体及其分布的方法。	corpus:callaghan2025-ch1-zh-sec09
+ballistic-implantation	en	The penetration of incident helium through a growing porous tungsten fuzz layer into the underlying bulk tungsten, considered in models of material evolution under helium exposure.	corpus:callaghan2025-ch1-en-sec05
+ballistic-implantation	zh	入射氦穿过不断生长的多孔钨绒毛层进入下方钨体内的过程，用于描述氦暴露条件下材料的演化。	corpus:callaghan2025-ch1-zh-sec06
+radial-electric-field	en	The radial component of the plasma electric field, whose changes can influence turbulent transport through shear in the electric-cross-magnetic-field flow.	corpus:callaghan2025-ch1-en-sec05
+radial-electric-field	zh	等离子体电场的径向分量，其变化可通过电场与磁场叉乘方向流动的剪切影响湍流输运。	corpus:callaghan2025-ch1-zh-sec03
+imaging-bolometers	en	Bolometric diagnostics with imaging capability that are being developed to withstand the demanding environment of burning-plasma experiments.	corpus:callaghan2025-ch1-en-sec05
+imaging-bolometers	zh	具有成像能力的辐射热测量诊断装置，其研发旨在适应燃烧等离子体实验的严苛环境。	corpus:callaghan2025-ch1-zh-sec09
+control-synthesis	en	The model-based design of feedforward and feedback control solutions incorporating the physical dynamics of the controlled system, so that control schemes can be tested in simulation before implementation.	corpus:callaghan2025-ch1-en-sec05
+control-synthesis	zh	将受控系统物理动力学纳入前馈和反馈控制方案的模型化设计过程，使控制方案能够在实际实施之前通过模拟检验。	corpus:callaghan2025-ch1-zh-sec07
+event-pacing	en	A control technique that deliberately triggers edge-localized modes more frequently than their natural occurrence, using pellet injection or rapid plasma displacement to reduce energy loss per event.	corpus:callaghan2025-ch1-en-sec05
+event-pacing	zh	利用弹丸注入或等离子体快速位移，以高于自然发生频率的频率主动触发边缘局域模，从而减小单次事件能量损失的控制方法。	corpus:callaghan2025-ch1-zh-sec04
+# ---- Imported from FITZPATRICK-tearing-book (2026-12-02) ----
+resonant-surface	en	A magnetic surface at which a particular helical perturbation resonates with the equilibrium magnetic field, so that the perturbation can drive shielding currents or magnetic islands. Its safety factor is necessarily rational, but not every rational surface resonates with a given perturbation.	FITZPATRICK-tearing-book
+magnetic-island-chain	en	The chain of magnetic islands produced when a tearing mode makes field lines break and reconnect on a rational surface, centred on that surface and periodic with m poloidal and n toroidal periods; successive islands are separated by separatrices (containing X-points), and the width of an individual island is characterized by W.	FITZPATRICK-tearing-book
+magnetic-field-line	en	A curve whose tangent is everywhere parallel to the local magnetic field; ideal instabilities do not change the topology of the magnetic field and therefore do not require the reconnection of field lines.	FITZPATRICK-tearing-book
+inner-region	en	In the resistive tearing-mode analysis, the thin layer in the immediate vicinity of the rational surface at which the perturbation under study resonates with the equilibrium magnetic field; non-ideal effects are retained in the inner-region equations there, and the inner-region tearing-mode solution is matched to the outer-region solution in the asymptotic limit where both are valid.	FITZPATRICK-tearing-book
+outer-region	en	The region lying outside the thin resistive layer around the rational surface at which the perturbation under study resonates, where the tearing-mode solution is obtained in ideal MHD and then matched to the inner-region solution in their common asymptotic limit.	FITZPATRICK-tearing-book
+growth-rate	en	The coefficient gamma in the exponential growth A(t)=A0·exp(gamma·t) of a linear-mode amplitude, with dimensions of inverse time; for the tearing mode it follows from the dispersion relation obtained by asymptotic matching.	FITZPATRICK-tearing-book
+mode-locking	en	The process by which a rotating magnetic island chain ceases to rotate, becoming stationary in the laboratory frame.	FITZPATRICK-tearing-book
+rotation-braking	en	The slowing of plasma rotation, particularly at a rational surface (in the case treated here, driven by the electromagnetic braking torque from eddy currents induced in a conducting wall and opposed by a viscous restoring torque).	FITZPATRICK-tearing-book
+resonant-surface	zh	与特定螺旋扰动发生共振的磁面；扰动在该处与平衡磁场共振，可诱发屏蔽电流或磁岛。安全因子必为有理数，但并非所有有理面对给定扰动都共振。	FITZPATRICK-tearing-book
+magnetic-island-chain	zh	撕裂模使磁力线在有理面上断开并重联后，所形成的一条以该有理面为中心的磁岛链；在极向有 m 个周期、环向有 n 个周期，相邻磁岛之间以磁分界线（含 X 点）相隔，单个磁岛的岛宽以 W 表征。	FITZPATRICK-tearing-book
+magnetic-field-line	zh	处处与局域磁场相切的曲线；理想不稳定性不改变磁场拓扑，故不需要磁力线重联。	FITZPATRICK-tearing-book
+inner-region	zh	在电阻撕裂模分析中，所研究扰动发生共振的那个有理面近旁的很薄的一层；在该层的内区方程中保留非理想效应，撕裂模的内区解与外区解在两者共同有效的渐近极限中匹配。	FITZPATRICK-tearing-book
+outer-region	zh	在电阻撕裂模分析中，所研究扰动共振面近旁薄电阻层以外的区域；撕裂模解在此按理想磁流体力学求得，再与内区解在两者共同有效的渐近极限中匹配。	FITZPATRICK-tearing-book
+growth-rate	zh	线性模振幅按 A(t)=A₀exp(γt) 增长时的系数 γ，量纲为时间的倒数，不是时间常数；撕裂模的增长率由渐近匹配得到的色散关系给出。	FITZPATRICK-tearing-book
+mode-locking	zh	转动的磁岛链停止转动的过程，即其在实验室系中变为静止的过程。	FITZPATRICK-tearing-book
+rotation-braking	zh	等离子体转动（尤其是有理面处的转动）减速的过程（本书所论情形中由导体壁涡流产生的电磁制动矩驱动，并与黏性恢复力矩相抗衡）。	FITZPATRICK-tearing-book

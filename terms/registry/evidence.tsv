@@ -3249,3 +3249,141 @@ acp-deposition-coefficient	corpus	Rate coefficient for deposition of particulate
 acp-erosion-coefficient	corpus	Rate coefficient for erosion of deposited corrosion products back into the coolant stream	copilot	2026-10-28
 dissolution-precipitation-coefficient	corpus	Rate coefficient for dissolution of the oxide layer and precipitation of dissolved species in coolant loops	copilot	2026-10-28
 acp-filter-model	corpus	Model of coolant purification filter removal of activated corrosion products in source term codes	copilot	2026-10-28
+particle-transport	Campbell2025-NF65-093002-ch1-zh	、MHD不稳定性、功率与粒子输运等。	import_approved_terms	2026-12-02
+charged-particle-drift	Campbell2025-NF65-093002-ch1-zh	出与高能束离子作用、极化漂移以及外部施加力矩的影响有关的、可促成空心杂质密度分布的其他机制。新经典输运常常产生重的高电荷	import_approved_terms	2026-12-02
+heat-transport	Campbell2025-NF65-093002-ch1-zh	子输运的同位素定标可能与热输运的不同。在热输运通道中，氚相对氘表现出较强的有利定标，而粒子输运通道则没有或只有很小的同位	import_approved_terms	2026-12-02
+thermal-plasma	Campbell2025-NF65-093002-ch1-zh	与热电子和热离子碰撞来加热等离子体，还可能与一系列不同尺度上的现象发生显著相互作用，这些尺度从湍流涨落（turbulen	import_approved_terms	2026-12-02
+sawtooth-period	Campbell2025-NF65-093002-ch1-zh	重联过程的时间尺度、影响锯齿周期的因素、对杂质与快粒子再分布的影响等提供了重要细节。该不稳定性仍有一些基本特征尚未被很好	import_approved_terms	2026-12-02
+machine-learning	Campbell2025-NF65-093002-ch1-zh	期计划中，越来越多地利用机器学习（ML）技术整合和分析诊断测量，已显示出应用于燃烧等离子体的巨大潜力；	import_approved_terms	2026-12-02
+plasma-transport	Campbell2025-NF65-093002-ch1-zh	• 在等离子体输运（plasma transport）、磁流体力学（MHD）稳定性、边缘与偏滤器物理以及高能粒子（EP）	import_approved_terms	2026-12-02
+high-performance-computing	Campbell2025-NF65-093002-ch1-zh	力显著进步的支撑，后者以高性能计算（HPC）系统不断提升的计算能力为基础。将实验技术的改进，特别是以高时间和空间分辨率获	import_approved_terms	2026-12-02
+artificial-intelligence	Campbell2025-NF65-093002-ch1-zh	相关性。近年来，由于基于人工智能（AI）的 ML 工具与技术的快速发展，统计方法取得了巨大进展。把两类方法各自优势结合起	import_approved_terms	2026-12-02
+particle-flux	Campbell2025-NF65-093002-ch1-zh	子体运行所伴随的强热流、粒子通量（particle flux）和中子通量（neutron flux）的处理挑战，并支持建	import_approved_terms	2026-12-02
+integrated-data-analysis	Campbell2025-NF65-093002-ch1-zh	克上安装，这推动了可实现集成数据分析的新方法的发展。速度空间层析成像和相空间层析成像已使人们能够确定二维高能粒子速度分布	import_approved_terms	2026-12-02
+burn-through	Campbell2025-NF65-093002-ch1-zh	（breakdown）和烧穿（burn-through）的电场将非常低。采用很低的预充气密度（prefill densi	import_approved_terms	2026-12-02
+plasma-initiation	Campbell2025-NF65-093002-ch1-zh	方面，包括稳健且可重复的等离子体建立（plasma initiation）、运行场景的开发与验证、执行器以及运行场景控制	import_approved_terms	2026-12-02
+fusion-product-diagnostics	Campbell2025-NF65-093002-ch1-zh	### 9.4. 聚变产物诊断	import_approved_terms	2026-12-02
+passive-spectroscopy	Campbell2025-NF65-093002-ch1-zh	被动光谱学（passive spectroscopy）的进展主要涉及两个方面：改进探测系统，以提高灵敏度和准确度；加深对	import_approved_terms	2026-12-02
+velocity-distribution-function	Campbell2025-NF65-093002-ch1-zh	从而在实验上获得高能粒子速度分布函数。此外，GRS 探测器还可诊断逃逸电子分布函数，因为逃逸电子产生的轫致辐射与核反应产	import_approved_terms	2026-12-02
+integrated-operation-scenarios	Campbell2025-NF65-093002-ch1-zh	OL物理[26] 5. 集成运行场景（integrated operation scenarios，IOS）[27] 6	import_approved_terms	2026-12-02
+iter-research-plan	Campbell2025-NF65-093002-ch1-zh	ER的活动是针对先前的 ITER 研究计划（IRP）开展的，但在拟议的基线调整后，大多数结果仍然适用。例如，低活化阶段的	import_approved_terms	2026-12-02
+all-metal-walls	Campbell2025-NF65-093002-ch1-zh	- 采用全金属壁（all-metal walls）的装置范围扩大，其中包括JET-ILW（例如[21]）。该装置专门用于	import_approved_terms	2026-12-02
+rational-surface	Campbell2025-NF65-093002-ch1-zh	条件在边缘台基顶部附近的共振面上得到满足（见[24]第4.1.1.1节）。对高场侧（HFS）等离子体响应的观测（DIII	import_approved_terms	2026-12-02
+fast-ion-loss-detector	Campbell2025-NF65-093002-ch1-zh	致高能粒子输运，其损失由快离子损失探测器（FILD）测量探测到。高能粒子可稳定或失稳 NTM，取决于捕获高能粒子还是通行	import_approved_terms	2026-12-02
+radiators	Campbell2025-NF65-093002-ch1-zh	ITER计划采用的偏滤器辐射杂质（radiators）。ITER不倾向采用N2播撒，以免形成含氚氨（tritiated	import_approved_terms	2026-12-02
+collective-thomson-scattering	Campbell2025-NF65-093002-ch1-zh	射谱仪（NES）及相机、集体汤姆孙散射（CTS）、中性粒子分析仪（NPA）、FILD 以及可能的离子回旋发射（ICE）谱	import_approved_terms	2026-12-02
+saddle-coil	Campbell2025-NF65-093002-ch1-zh	，所有配备真空室内磁扰动鞍形线圈（saddle coil）的常规环径比托卡马克（AUG、DIII-D、EAST、KSTA	import_approved_terms	2026-12-02
+prefill-density	Campbell2025-NF65-093002-ch1-zh	电场将非常低。采用很低的预充气密度（prefill density）运行可使击穿更容易，但代价是逃逸电子（RE）产生的风	import_approved_terms	2026-12-02
+neutral-penetration-length	Campbell2025-NF65-093002-ch1-zh	gyroradius）和中性粒子穿透长度（neutral penetration length），所得结果差异很大，其中	import_approved_terms	2026-12-02
+active-spectroscopy	Campbell2025-NF65-093002-ch1-zh	献[29]第8.4节）。主动光谱技术（active spectroscopy，文献[29]第8.3节），包括电荷交换复合	import_approved_terms	2026-12-02
+lundquist-number	Campbell2025-NF65-093002-ch1-zh	性的制约。例如，要对真实伦德奎斯特数（例如 S > 10^{6}）、即代表 JET 和 ITER 这类大而热的等离子体的	import_approved_terms	2026-12-02
+modified-rutherford-equation	Campbell2025-NF65-093002-ch1-zh	卡马克上被证明非常有效。修正卢瑟福方程（MRE）已被证明是描述 (N)TM 岛演化的有用物理模型，并为实时控制提供了可靠	import_approved_terms	2026-12-02
+heat-load-footprint	Campbell2025-NF65-093002-ch1-zh	到的特征：台基分布演化、偏滤器热负荷足迹（heat load footprint）和磁模谱（magnetic mode	import_approved_terms	2026-12-02
+quasi-coherent-mode	Campbell2025-NF65-093002-ch1-zh	球模边界，额外输运似乎由准相干模（QCM）提供。C-Mod上对该模进行了非常精细的探针测量。多数测量将其定位在台基外侧或	import_approved_terms	2026-12-02
+quasi-stationary-plasma-operation	Campbell2025-NF65-093002-ch1-zh	度能够超过数百秒，并支持准稳态等离子体运行（quasi-stationary plasma operation）；	import_approved_terms	2026-12-02
+quasi-continuous-exhaust	Campbell2025-NF65-093002-ch1-zh	展研究。它与下文讨论的“准连续排灰”（quasi-continuous exhaust，QCE）模式之间的联系也值得关注	import_approved_terms	2026-12-02
+birth-energy	Campbell2025-NF65-093002-ch1-zh	量可观的高能α 粒子，其出生能量（birth energy）为3.5 MeV。这些粒子不仅通过与热电子和热离子碰撞来加热	import_approved_terms	2026-12-02
+feedforward	Campbell2025-NF65-093002-ch1-zh	理动力学能够纳入控制方案前馈（feedforward）和反馈（feedback）部分的控制综合（control synt	import_approved_terms	2026-12-02
+counter-nbi	Campbell2025-NF65-093002-ch1-zh	观测到、但仅限于低密度和反向中性束注入（counter-NBI）条件下的静态 H 模（QH-mode）（分别见[24]第	import_approved_terms	2026-12-02
+tritiated-ammonia	Campbell2025-NF65-093002-ch1-zh	向采用N2播撒，以免形成含氚氨（tritiated ammonia），因为这种物质在气体排放系统和氚处理厂中难以处理。实	import_approved_terms	2026-12-02
+heuristic-drift-model	Campbell2025-NF65-093002-ch1-zh	标。现有装置的实验数据与启发式漂移模型（heuristic drift model）一致。将该定标直接外推至ITER参数	import_approved_terms	2026-12-02
+oxygen-getter	Campbell2025-NF65-093002-ch1-zh	关影响。由于Be是高效的吸氧剂（oxygen getter），ITER最初设想的Be/W构型并未规划该系统，但对于采用全	import_approved_terms	2026-12-02
+gyro-center-drift	Campbell2025-NF65-093002-ch1-zh	P诱导的静态磁岛、新经典回旋中心漂移（gyro-center drift）和湍流输运都可能有所贡献，其相对重要性尚不清楚	import_approved_terms	2026-12-02
+international-tokamak-physics-activity	Campbell2025-NF65-093002-ch1-zh	国际托卡马克物理活动（International Tokamak Physics Activity，ITPA）对其过去二	import_approved_terms	2026-12-02
+extrinsic-impurity	Campbell2025-NF65-093002-ch1-zh	体脱靶进行实时控制，利用外源杂质（extrinsic impurity）注入作为执行器，确保偏滤器稳态热负荷处于可控范围	import_approved_terms	2026-12-02
+density-shoulder	Campbell2025-NF65-093002-ch1-zh	密度分布明显展宽，也称为密度肩部（density shoulder）。这可能导致ITER第一壁上的高热负荷和高粒子负荷，	import_approved_terms	2026-12-02
+tomographic-methods	Campbell2025-NF65-093002-ch1-zh	子（EPs）领域，可利用层析成像方法（tomographic methods）结合多种诊断技术，确定快粒子群体。在聚变反	import_approved_terms	2026-12-02
+ballistic-implantation	Campbell2025-NF65-093002-ch1-zh	穿过不断生长的多孔绒毛层弹道注入（ballistic implantation）W体内；以及模拟裂纹形成（TREX）或熔	import_approved_terms	2026-12-02
+radial-electric-field	Campbell2025-NF65-093002-ch1-zh	NTV 力矩变化可导致径向电场变化，进而通过 E×B 剪切直接影响湍流输运涡旋。等离子体边界也受到外部扰动的显著影响，	import_approved_terms	2026-12-02
+imaging-bolometers	Campbell2025-NF65-093002-ch1-zh	们也开展了广泛研究，改进成像辐射热计（imaging bolometers），使其更好地适应燃烧等离子体环境的要求（文献	import_approved_terms	2026-12-02
+control-synthesis	Campbell2025-NF65-093002-ch1-zh	feedback）部分的控制综合（control synthesis），允许在实施和实验之前通过模拟检验控制方案，并最大	import_approved_terms	2026-12-02
+event-pacing	Campbell2025-NF65-093002-ch1-zh	期附近或略高处对锯齿进行整步（pacing）。这将使崩溃的发生时刻可被提前知晓，从而可用于高效避免 (N)TM。即使存在	import_approved_terms	2026-12-02
+finite-larmor-radius-effect	Campbell2025-NF65-093002-ch1-zh	香蕉宽度、有限轨道宽度和有限拉莫尔半径（FLR）等动理学效应，倾向于减小极化电流对阈值物理的贡献。湍流播种的磁岛主要用二	import_approved_terms	2026-12-02
+fringe-jumps	Campbell2025-NF65-093002-ch1-zh	时间分辨率与偏振测量抵抗条纹跳变（fringe jumps）的能力相结合。因此，该技术有望成为ITER获取电子密度分布的	import_approved_terms	2026-12-02
+xenon	Campbell2025-NF65-093002-ch1-zh	用氪（krypton）或氙（xenon），以应对增加的边缘功率流。鉴于该问题对DEMO的重要性，还在研究强辐射偏滤器模式	import_approved_terms	2026-12-02
+krypton	Campbell2025-NF65-093002-ch1-zh	应研究芯部辐射，例如使用氪（krypton）或氙（xenon），以应对增加的边缘功率流。鉴于该问题对DEMO的重要性，还	import_approved_terms	2026-12-02
+turbulent-fluctuations	Campbell2025-NF65-093002-ch1-zh	显著相互作用，这些尺度从湍流涨落（turbulent fluctuations）的典型微观尺度，延伸至整体磁流体力学（M	import_approved_terms	2026-12-02
+laser-induced-breakdown-spectroscopy	Campbell2025-NF65-093002-ch1-zh	.5.6–7节）。此外，激光诱导击穿光谱（LIBS）和激光诱导解吸光谱（LIDS）在2007年尚处于起步阶段，此后已成为	import_approved_terms	2026-12-02
+laser-induced-fluorescence	Campbell2025-NF65-093002-ch1-zh	第8.5.9–10节）。激光诱导荧光（LIF）用于测量等离子体边缘附近的离子和中性粒子参数，并已提出将其与偏滤器Thom	import_approved_terms	2026-12-02
+laser-induced-desorption-spectroscopy	Campbell2025-NF65-093002-ch1-zh	导击穿光谱（LIBS）和激光诱导解吸光谱（LIDS）在2007年尚处于起步阶段，此后已成为评估PFCs质量和表面成分的重	import_approved_terms	2026-12-02
+thermo-mechanical-limits	Campbell2025-NF65-093002-ch1-zh	负荷定标，并将其与PFC热机械极限（thermo-mechanical limits）进行比较，表明ITER需要高效的E	import_approved_terms	2026-12-02
+melt-layer-motion	Campbell2025-NF65-093002-ch1-zh	用于预测PFC熔化及随后熔融层运动（melt layer motion）的程序包，已通过多种相关模式下的托卡马克实验进行	import_approved_terms	2026-12-02
+burn-dynamics	Campbell2025-NF65-093002-ch1-zh	等装置上的工作着重于模拟燃烧动力学（burn dynamics），以便在ITER运行之前检验已开发的燃烧控制器（burn	import_approved_terms	2026-12-02
+system-on-chip	Campbell2025-NF65-093002-ch1-zh	ECE诊断能力。特别是，片上系统（SoC）技术的集成促进了诊断后端的小型化，并提高了信噪比（文献[29]第8.6.9节）	import_approved_terms	2026-12-02
+toroidal-bevel	Campbell2025-NF65-093002-ch1-zh	验证；ITER最终选择了环向倒角（toroidal bevel），用于保护偏滤器部件的极向迎流边缘（poloidal l	import_approved_terms	2026-12-02
+toroidal-interferometry-polarimetry	Campbell2025-NF65-093002-ch1-zh	等离子体芯部的测量精度。环向干涉测量／偏振测量（toroidal interferometry/polarimetry，	import_approved_terms	2026-12-02
+resistive-wall-tearing-mode	Campbell2025-NF65-093002-ch1-zh	M”（简称 RWM）和“电阻壁撕裂模”。它们的全局本征函数与扭曲/气球本征模十分相似，其修改来自模与外部导体结构的耦合。	import_approved_terms	2026-12-02
+supervisory-control-system	Campbell2025-NF65-093002-ch1-zh	9]第8.9节）。因此，监控系统（supervisory control system）必须确定各控制任务的优先级、相互	import_approved_terms	2026-12-02
+similarity-experiments	Campbell2025-NF65-093002-ch1-zh	III-D合作开展专门的相似性实验（similarity experiments）作出贡献。EAST仅采用射频波加热，实	import_approved_terms	2026-12-02
+relativistic-down-shifted-radiation	Campbell2025-NF65-093002-ch1-zh	ic overlap）和相对论频率下移辐射（relativistic down-shifted radiation）带来	import_approved_terms	2026-12-02
+mineral-insulated-cables	Campbell2025-NF65-093002-ch1-zh	7节）。相关策略包括使用矿物绝缘电缆（mineral-insulated cables），以及集成耐辐射霍尔探针（Hal	import_approved_terms	2026-12-02
+field-pitch	Campbell2025-NF65-093002-ch1-zh	表现为最优扰动相对于共振磁场螺距（field pitch）存在微小但显著的偏离（见[24]第4.1.2.6节）。研究采用	import_approved_terms	2026-12-02
+magnetic-mode-spectra	Campbell2025-NF65-093002-ch1-zh	footprint）和磁模谱（magnetic mode spectra）（见[24]第3.4节）。发展针对未来反应堆	import_approved_terms	2026-12-02
+magnetically-confined-plasma	Campbell2025-NF65-093002-ch1-zh	究的核心动力一直是建立对磁约束等离子体（magnetically confined plasma）行为的必要认识，以便尽	import_approved_terms	2026-12-02
+cottonmouton-effect	Campbell2025-NF65-093002-ch1-zh	落的可靠方法，人们为减轻科顿–穆顿效应（Cotton–Mouton effect）造成的信号污染投入了大量工作（文献[2	import_approved_terms	2026-12-02
+plasma-transients	Campbell2025-NF65-093002-ch1-zh	必要的方法，在稳态运行和等离子体瞬态过程（plasma transients）（尤其是边缘局域模，ELMs）期间控制功率	import_approved_terms	2026-12-02
+dispersion-interferometer	Campbell2025-NF65-093002-ch1-zh	。另一项值得关注的进展是色散干涉仪（dispersion interferometer），它可提供不受机械振动影响的可靠	import_approved_terms	2026-12-02
+harmonic-overlap	Campbell2025-NF65-093002-ch1-zh	燃烧等离子体中的应用面临谐波重叠（harmonic overlap）和相对论频率下移辐射（relativistic do	import_approved_terms	2026-12-02
+edge-harmonic-oscillation	Campbell2025-NF65-093002-ch1-zh	界的剥离分支，相干的低n边缘谐波振荡（EHO）似乎提供了足够的输运，以防止ELM崩塌。重要的是，无论中性束注入（NBI）	import_approved_terms	2026-12-02
+hall-probes	Campbell2025-NF65-093002-ch1-zh	les），以及集成耐辐射霍尔探针（Hall probes），作为磁诊断的补充。总体而言，诊断系统经过精心布局设计，在可行	import_approved_terms	2026-12-02
+non-axisymmetric-perturbation	Campbell2025-NF65-093002-ch1-zh	模等离子体磁场施加微小的非轴对称扰动（non-axisymmetric perturbation），能够完全抑制 ELM	import_approved_terms	2026-12-02
+control-oriented-simulations	Campbell2025-NF65-093002-ch1-zh	和RAPTOR等程序已使面向控制的模拟（control-oriented simulations）成为可能，并能够推导出	import_approved_terms	2026-12-02
+preionization	Campbell2025-NF65-093002-ch1-zh	R计划采用的电子回旋加热预电离（preionization）将缓解这些困难，但由于仍然稀薄的等离子体对注入功率的吸收较低	import_approved_terms	2026-12-02
+frequency-chirping	Campbell2025-NF65-093002-ch1-zh	在鱼骨模中所观测到的快速频率啁啾。	import_approved_terms	2026-12-02
+iter-physics-basis	Campbell2025-NF65-093002-ch1-zh	ITER 物理基础	import_approved_terms	2026-12-02
+progress-in-the-iter-physics-basis	Campbell2025-NF65-093002-ch1-zh	ITER 物理基础进展	import_approved_terms	2026-12-02
+beta-induced-alfven-acoustic-eigenmode	Campbell2025-NF65-093002-ch1-zh	β 诱导阿尔芬-声学本征模	import_approved_terms	2026-12-02
+gamma-ray-spectroscopy	Campbell2025-NF65-093002-ch1-zh	γ 射线光谱	import_approved_terms	2026-12-02
+neutron-emission-spectroscopy	Campbell2025-NF65-093002-ch1-zh	中子发射光谱	import_approved_terms	2026-12-02
+dynamic-error-field-correction	Campbell2025-NF65-093002-ch1-zh	动态误差场校正	import_approved_terms	2026-12-02
+compressional-alfven-eigenmode	Campbell2025-NF65-093002-ch1-zh	压缩性阿尔芬本征模	import_approved_terms	2026-12-02
+national-spherical-tokamak-experiment	Campbell2025-NF65-093002-ch1-zh	国家球形托卡马克实验装置（普林斯顿等离子体物理实验室，美国）	import_approved_terms	2026-12-02
+fast-ion-d-spectroscopy	Campbell2025-NF65-093002-ch1-zh	快离子 Dα 光谱	import_approved_terms	2026-12-02
+imaging-neutral-particle-analyser	Campbell2025-NF65-093002-ch1-zh	成像中性粒子分析器	import_approved_terms	2026-12-02
+japan-torus-60-upgrade	Campbell2025-NF65-093002-ch1-zh	日本环-60 升级装置（量子科学技術研究开发机构，日本那珂）	import_approved_terms	2026-12-02
+ellipticity-induced-alfven-eigenmode	Campbell2025-NF65-093002-ch1-zh	椭圆度诱导阿尔芬本征模	import_approved_terms	2026-12-02
+compact-assembly	Campbell2025-NF65-093002-ch1-zh	紧凑装配式托卡马克（捷克科学院等离子体物理研究所，布拉格）	import_approved_terms	2026-12-02
+axially-symmetric-divertor-experiment	Campbell2025-NF65-093002-ch1-zh	轴对称偏滤器实验装置（马普等离子体物理研究所，德国加兴）	import_approved_terms	2026-12-02
+non-circular-triangularity-induced-alfven-eigenmode	Campbell2025-NF65-093002-ch1-zh	非圆三角度诱导阿尔芬本征模	import_approved_terms	2026-12-02
+energetic-particle-induced-geodesic-acoustic-mode	Campbell2025-NF65-093002-ch1-zh	高能粒子诱导测地声模	import_approved_terms	2026-12-02
+island-width	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+island-half-width	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+reconnected-flux	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+magnetic-diffusivity	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+marginal-stability	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+eigenvalue	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+eigenfunction	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+radial-mode-equation	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+tearing-layer	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+tearing-stability-index	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+poloidal-mode-number	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+toroidal-mode-number	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+current-sheet	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+ion-sound-speed	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+resistive-wall	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+conducting-wall	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+feedback-stabilization	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+tearing-mode-equation	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+rutherford-equation	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+quasi-linear	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+seed-island	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+polarization-current	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+diamagnetic-drift-frequency	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+plasma-viscosity	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+collisionless	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+saturation	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+tokamak-equilibrium	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+boundary-layer	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+wavenumber	internal:pm6179:tearing-mode-dynamics-book-glossary		import_approved_terms	2026-12-02
+resonant-surface	https://doi.org/10.1088/978-0-7503-5367-0	Hence, a nonlinear magnetic island chain is convected by the ion fluid in the vicinity of the resonant surface, because this choice of propagation speed minimizes the ion fluid velocity gradient across the separatrix.（ch1-0239）	import_approved_terms	2026-12-02
+magnetic-island-chain	https://doi.org/10.1088/978-0-7503-5367-0	In essence, a magnetic island chain is a helical pattern in the magnetic field generated by a helical current perturbation that is localized in the vicinity of the rational surface [23].（ch1-0239）	import_approved_terms	2026-12-02
+magnetic-field-line	https://doi.org/10.1088/978-0-7503-5367-0	A so-called ideal plasma instability is one that does not change the topology of the magnetic field (i.e. it does not require the reconnection of magnetic field lines).（ch1-0178）	import_approved_terms	2026-12-02
+inner-region	https://doi.org/10.1088/978-0-7503-5367-0	In chapters 4 and 8, we derived a reduced model that describes the nonlinear response of a tokamak plasma to a tearing perturbation in the inner region, which is situated in the immediate vicinity of the so-called rational magnetic flux surface at which the perturbation resonates with the equilibrium magnetic field (see chapter 3).（ch11-0006）	import_approved_terms	2026-12-02
+outer-region	https://doi.org/10.1088/978-0-7503-5367-0	Asymptotic matching (see section 3.8) between the tearing-mode solution in the outer region and that in the thin resistive layer surrounding the rational surface (see section 3.7), which constitutes the inner region, yields a linear tearing-mode dispersion relation of the form（ch6-0009）	import_approved_terms	2026-12-02
+growth-rate	https://doi.org/10.1088/978-0-7503-5367-0	where γ is the growth rate of the tearing mode, while ωr is the real frequency of the mode in the laboratory frame.（ch6-0009）	import_approved_terms	2026-12-02
+mode-locking	https://doi.org/10.1088/978-0-7503-5367-0	Mode locking is a process by which the rotation of a slowly growing magnetic island chain in a tokamak plasma is braked due to electromagnetic interaction with a rigid electrically conducting wall surrounding the plasma (see sections 3.9 and 3.10), causing the chain to eventually lock (i.e. become stationary in the laboratory frame) to a static error field (see section 7.1) [2-4, 6, 9-14].（ch10-0006）	import_approved_terms	2026-12-02
+rotation-braking	https://doi.org/10.1088/978-0-7503-5367-0	The left-hand side of the previous equation represents the viscous restoring torque that acts to prevent changes in the plasma rotation at the rational surface, while the right-hand side represents the electromagnetic braking torque acting on the plasma in the vicinity of the rational surface due to the eddy current induced in the conducting wall.（ch10-0040）	import_approved_terms	2026-12-02
+magnetic-island	FITZPATRICK-tearing-book	磁分界线以内的已重联区域称为磁岛。	codex	2026-12-08
+magnetic-island-chain	FITZPATRICK-tearing-book	撕裂模产生了一条以有理面为中心的磁岛链，在极向具有m个周期，在环向具有n个周期，并在实验室参考系中以螺旋相速度ω传播。	codex	2026-12-08
+locked-mode	FITZPATRICK-tearing-book	最终使该岛链锁定（即在实验室系中变为静止）。	codex	2026-12-08
+mode-locking	FITZPATRICK-tearing-book	锁模是这样一种过程：缓慢增长的磁岛链的转动受阻，最终使该岛链锁定（即在实验室系中变为静止）。	codex	2026-12-08

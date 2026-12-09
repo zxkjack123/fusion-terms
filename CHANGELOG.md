@@ -17,11 +17,28 @@
 
 ### Added
 
-- （待发布）
+- registry：从 Fitzpatrick《Tearing Mode Dynamics in Tokamak Plasmas》中英对照本的术语表
+  导入 **30** 个撕裂模/磁流体稳定性概念（岛宽、岛半宽、已重联磁通、磁扩散率、临界稳定、
+  本征值/本征函数、径向模方程、撕裂层、撕裂稳定性指数 Δ′、极向/环向模数、电流片、离子声速、
+  电阻壁/导体壁、反馈稳定、撕裂模方程、Rutherford 方程、准线性、种子岛、极化电流、
+  抗磁漂移频率、黏性、无碰撞、饱和、托卡马克平衡、边界层、波数），
+  新增 61 条别名与 29 条证据行；源标识 `FITZPATRICK-tearing-book`（来源 PM #6179）。
+  差分清单留档：`artifacts/terminology_sources/fitzpatrick_tearing_book_diff.tsv`。
+  `阿尔芬速度` 不另立概念——GB/T-4960.9 已有 `alfven-velocity`，只补 `Alfvén speed` 英文别名。
+- `pipeline/validate_registry.py`：源前缀白名单增加 `FITZPATRICK-`（外部书籍术语来源）。
+- registry：以 Campbell 2025《Nucl. Fusion 65 093002》中译本为语料探针反查，落库 **97 个概念**
+  （输运/通量/无量纲数/诊断/方程面族内基础成员缺口）**+ 323 条别名 + 239 条定义**（中英各 97 条，
+  另含撕裂模批次定义）。语料里的错误写法按政策降为 `deprecated` 而非 `alias`，不冒充规范译名。
+  来源标识 `corpus` / `Campbell2025-NF65-093002-ch1-zh`（来源 PM #6184 / #6185）；批次说明
+  `docs/notes/术语入库批次-2026-12-02-T6184-T6185.md`。
+- registry：`rational-surface` 拆为 `有理面` / `共振面`（`resonant-surface`），并补 7 个 P0 概念与
+  5 条别名（来源 PM #6194）。此前一个 id 同时承担两种物理，导出侧无法区分。
 
 ### Changed
 
-- （待发布）
+- `scripts/import_approved_terms.py`：新增审核结论→registry 的导入通道与 `deprecated` 落点，
+  空表/否决一律拦下（+279 行测试覆盖）。
+- `scripts/registry_batch_verify.py`：批次核验增加来源列与证据行一致性检查。
 
 ### Fixed
 

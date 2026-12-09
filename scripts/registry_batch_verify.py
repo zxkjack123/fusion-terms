@@ -129,6 +129,15 @@ DEF_SOURCE_WHITELIST = frozenset(
 )
 DEF_SOURCE_FORBIDDEN = "internal:TODO"
 HTTP_SOURCE_RE = re.compile(r"^https?://")
+#: ``corpus:<slug>`` names the local corpus a definition was written from (the
+#: slug identifies the exact document/chapter, e.g. ``corpus:callaghan2025-ch1-zh-sec08``).
+#: It is *more* traceable than the bare ``corpus`` bucket it refines, so a slugged
+#: form is whitelisted too; an empty or space-bearing slug is not.
+CORPUS_SLUG_RE = re.compile(r"^corpus:[A-Za-z0-9][A-Za-z0-9._-]*$")
+#: Source *prefixes* accepted for locally authored definitions, mirroring
+#: ``pipeline.validate_registry._ALLOWED_SOURCE_PREFIXES``.  Kept deliberately
+#: narrow: a book/standard series is named, not "anything goes".
+DEF_SOURCE_PREFIXES: tuple[str, ...] = ("FITZPATRICK-",)
 
 MIN_EN_CHARS = 40
 MIN_ZH_CHARS = 12
@@ -356,9 +365,18 @@ def _definition_source_violations(
                 f"{cid}: source {source!r} is explicitly forbidden",
             )
         ]
-    if HTTP_SOURCE_RE.match(source) or source in DEF_SOURCE_WHITELIST:
+    if (
+        HTTP_SOURCE_RE.match(source)
+        or source in DEF_SOURCE_WHITELIST
+        or CORPUS_SLUG_RE.match(source)
+        or source.startswith(DEF_SOURCE_PREFIXES)
+    ):
         return []
-    allowed = ", ".join(sorted(DEF_SOURCE_WHITELIST))
+    allowed = (
+        ", ".join(sorted(DEF_SOURCE_WHITELIST))
+        + " / corpus:<slug> / "
+        + " / ".join(f"{p}<…>" for p in DEF_SOURCE_PREFIXES)
+    )
     return [
         Violation(
             "def_source_unknown",

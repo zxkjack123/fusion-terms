@@ -564,7 +564,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 塑脆转变	韧脆转变温度	forbidden	zh	误译ductile(韧≠塑)：正确为 韧脆转变温度
 墙	壁	forbidden	zh	AI误译wall(工程壁≠建筑墙)：正确为 壁
 墙壁	壁	forbidden	zh	AI误译wall(工程壁≠建筑墙壁)：正确为 壁
-墙处理	壁调理	forbidden	zh	AI误译wall(壁≠墙)：正确为 壁调理
+墙处理	壁处理	forbidden	zh	AI误译wall(壁≠墙)：正确为 壁处理
 增强因子	H因子	deprecated	zh	缺修饰(约束)：应为 H因子/约束增强因子
 增殖余量	氚增殖裕度	deprecated	zh	internal:dict-improvements
 增殖毯	产氚包层	forbidden	zh	误译breeding+blanket：正确为 产氚包层
@@ -573,14 +573,14 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 增益弯曲	增益曲线	forbidden	zh	误译curve：正确为 增益曲线
 增量f法	δf方法	deprecated	zh	非标准：应为 δf方法
 壁中子负荷	中子壁负荷	deprecated	zh	internal:dict-improvements
-壁处理	壁调理	deprecated	zh	笼统化：应为 壁调理
 壁泵浦	壁抽气	forbidden	zh	误译pumping(光学义泵浦)：正确为 壁抽气
 壁泵送	壁抽气	forbidden	zh	误译pumping：正确为 壁抽气
-壁清洁	壁调理	forbidden	zh	不规范：正确为 壁调理
-壁调节	壁调理	deprecated	zh	非标准：应为 壁调理
-壁面处理	壁调理	deprecated	zh	非推荐：应为 壁调理
+壁清洁	壁处理	forbidden	zh	不规范：正确为 壁处理
+壁调理	壁处理	deprecated	zh	非推荐：应为 壁处理（甲方技术负责人 2026-11-30 评审意见）
+壁调节	壁处理	deprecated	zh	非标准：应为 壁处理
+壁面处理	壁处理	deprecated	zh	非推荐：应为 壁处理
 壁面泵浦	壁抽气	forbidden	zh	误译pumping(光学义泵浦)：正确为 壁抽气
-壁面调节	壁调理	deprecated	zh	非标准：应为 壁调理
+壁面调节	壁处理	deprecated	zh	非标准：应为 壁处理
 夏弗拉诺夫位移	沙弗拉诺夫位移	deprecated	zh	音译变体：应为 沙弗拉诺夫位移
 夏比撞击	夏比冲击	forbidden	zh	误译impact(冲击≠撞击)：正确为 夏比冲击
 外扭折模	外扭曲模	forbidden	zh	误译kink(扭曲≠扭折)：正确为 外扭曲模

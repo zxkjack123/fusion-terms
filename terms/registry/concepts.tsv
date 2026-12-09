@@ -65,7 +65,7 @@ pedestal	concept	台基	pedestal		active	Steep gradient region at plasma edge in
 scrape-off-layer	concept	刮削层	scrape-off layer	SOL	active	Open magnetic field line region outside separatrix	corpus
 separatrix	concept	分界面	separatrix		active	Last closed flux surface boundary	corpus
 x-point	concept	X点	X-point		active	Null point of poloidal magnetic field	corpus
-magnetic-island	concept	磁岛	magnetic island		active	Island structure from tearing mode reconnection	corpus
+magnetic-island	concept	磁岛	magnetic island		active	Island structure from tearing mode reconnection。本书原文定义为「磁分界线以内的已重联区域称为磁岛」，并称撕裂模产生「一条以有理面为中心的磁岛链，在极向具有 m 个周期，在环向具有 n 个周期」（书面语料，2026-12-08 取）。磁分界线是等 ψ̂ 线，即磁岛的边界，在相应截面表示中经过 X 点；O 点位于磁岛内部。	corpus
 neoclassical-tearing-mode	concept	新经典撕裂模	neoclassical tearing mode	NTM	active	Pressure-driven tearing mode instability	corpus
 sawtooth	concept	锯齿	sawtooth		active	Core MHD relaxation oscillation	corpus
 plasma-density	metric	等离子体密度	plasma density		active	Number density of plasma particles	corpus
@@ -551,7 +551,7 @@ banana-orbit	concept	香蕉轨道	banana orbit		active	Trapped particle orbit in
 ware-pinch	effect	瓦尔箍缩	Ware pinch		active	Neoclassical inward particle pinch driven by toroidal electric field	corpus
 shafranov-shift	metric	沙弗拉诺夫位移	Shafranov shift		active	Outward shift of magnetic axis due to plasma pressure and current	corpus
 plasma-frequency	metric	等离子体频率	plasma frequency		active	Characteristic oscillation frequency of electrons in a plasma	corpus
-locked-mode	concept	锁模	locked mode		active	Non-rotating tearing mode that can trigger disruptions	corpus
+locked-mode	concept	锁模	locked mode		active	撕裂模的转动停止、在实验室系中静止的状态。原 definition 来源标 GB/T-4960.9 且表述为「频率被锁定」，属循环定义；现按本书「锁定即在实验室系中变为静止」改写，GB/T 条目原文待核。	corpus
 error-field	concept	误差场	error field		active	Unintended magnetic field asymmetry from coil misalignment or manufacturing errors	corpus
 plasma-rotation	metric	等离子体旋转	plasma rotation		active	Bulk rotation of plasma in toroidal or poloidal direction	corpus
 anomalous-transport	concept	反常输运	anomalous transport		active	Plasma transport exceeding neoclassical predictions, driven by turbulence	corpus
@@ -714,7 +714,7 @@ dust	concept	粉尘	dust		active	Micron-scale particulates generated from PFC er
 arcing	concept	电弧	arcing		active	Localized arc discharge between plasma and wall surface causing damage	corpus
 melt-damage	concept	熔化损伤	melt damage		active	PFC surface melting from transient high heat loads	corpus
 mixed-material	concept	混合材料	mixed material		active	Co-deposited layers of multiple PFC materials (e.g. Be-W)	corpus
-wall-conditioning	method	壁调理	wall conditioning		active	Surface preparation techniques for impurity control before plasma operation	corpus
+wall-conditioning	method	壁处理	wall conditioning		active	Surface preparation techniques for impurity control before plasma operation	corpus
 glow-discharge-cleaning	method	辉光放电清洗	glow discharge cleaning	GDC	active	Low-pressure gas discharge technique for vessel wall cleaning	corpus
 boronization	method	硼化	boronization		active	Deposition of thin boron film on vessel walls for impurity control	corpus
 tritium-removal	method	氚滞留清除	tritium removal		active	Techniques for removing retained tritium from PFCs	corpus
@@ -3406,3 +3406,143 @@ acp-filter-model	concept	过滤器计算模型	ACP filter model		active	Model of
 # ==== Shielding metrics: HVL / TVL (radiation protection) ====
 half-value-layer	metric	半值层	half-value layer	HVL	active	Thickness of a material that reduces the intensity of the incident radiation to one half; fundamental quantity for shielding thickness sizing	corpus
 tenth-value-layer	metric	十分之一值层	tenth value layer	TVL	active	Thickness of a material that reduces the intensity of the incident radiation to one tenth (90% attenuation); TVL = ln 10 / mu = 3.32 x HVL	corpus
+
+# ---- Imported from corpus (2026-12-02) ----
+particle-transport	concept	粒子输运	particle transport		active		corpus
+charged-particle-drift	concept	粒子漂移	particle drift		active	带电粒子在非均匀磁场或存在外力时的引导中心横越磁力线运动；源语料写作 drifts	corpus
+heat-transport	concept	热输运	heat transport		active		corpus
+thermal-plasma	concept	热等离子体	thermal plasma		active		corpus
+sawtooth-period	metric	锯齿周期	sawtooth period		active		corpus
+machine-learning	method	机器学习	machine learning	ML	active		corpus
+plasma-transport	concept	等离子体输运	plasma transport		active		corpus
+high-performance-computing	method	高性能计算	high-performance computing	HPC	active		corpus
+artificial-intelligence	method	人工智能	artificial intelligence	AI	active		corpus
+particle-flux	metric	粒子通量	particle flux		active		corpus
+integrated-data-analysis	method	集成数据分析	integrated data analysis		active		corpus
+burn-through	concept	烧穿	burn-through		active		corpus
+plasma-initiation	method	等离子体建立	plasma initiation		active		corpus
+fusion-product-diagnostics	diagnostic	聚变产物诊断	fusion product diagnostics		active		corpus
+passive-spectroscopy	diagnostic	被动光谱学	passive spectroscopy		active		corpus
+velocity-distribution-function	concept	速度分布函数	velocity distribution function		active		corpus
+integrated-operation-scenarios	concept	集成运行场景	integrated operation scenarios	IOS	active		corpus
+iter-research-plan	doc	ITER研究计划	ITER Research Plan	IRP	active		corpus
+all-metal-walls	concept	全金属壁	all-metal walls		active		corpus
+rational-surface	concept	有理面	rational surface		active	安全因子为有理数的磁面。「有理磁面」为全书语料 19 次的对齐写法；「共振有理面」仅见于 Campbell2025 译稿 zh/sec04.md:23（括注 rational surface），撕裂模书对齐语料 0 命中，属别项目单处写法而非通例；与共振面（resonant-surface）是两个概念：有理面只要求安全因子为有理数，是否与特定扰动共振取决于扰动模数。全书语料实测 rational surface 332 次、有理面 347 次（中文 2330 块 / 英文 4084 块）。	corpus
+fast-ion-loss-detector	diagnostic	快离子损失探测器	fast-ion loss detector	FILD	active		corpus
+radiators	concept	辐射杂质	radiators		active		corpus
+collective-thomson-scattering	diagnostic	集体汤姆逊散射	collective Thomson scattering	CTS	active		corpus
+saddle-coil	system	鞍形线圈	saddle coil		active		corpus
+prefill-density	metric	预充气密度	prefill density		active		corpus
+neutral-penetration-length	metric	中性粒子穿透长度	neutral penetration length		active		corpus
+active-spectroscopy	diagnostic	主动光谱技术	active spectroscopy		active		corpus
+lundquist-number	metric	伦德奎斯特数	Lundquist number		active		corpus
+modified-rutherford-equation	concept	修正卢瑟福方程	modified Rutherford equation	MRE	active		corpus
+heat-load-footprint	concept	偏滤器热负荷足迹	heat load footprint		active		corpus
+quasi-coherent-mode	concept	准相干模	quasi-coherent mode	QCM	active		corpus
+quasi-stationary-plasma-operation	concept	准稳态等离子体运行	quasi-stationary plasma operation		active		corpus
+quasi-continuous-exhaust	concept	准连续排出	quasi-continuous exhaust	QCE	active		corpus
+birth-energy	metric	初始能量	birth energy		active		corpus
+feedforward	method	前馈	feedforward		active		corpus
+counter-nbi	method	反向中性束注入	counter-NBI		active		corpus
+tritiated-ammonia	material	含氚氨	tritiated ammonia		active		corpus
+heuristic-drift-model	method	启发式漂移模型	heuristic drift model		active		corpus
+oxygen-getter	material	吸氧剂	oxygen getter		active		corpus
+gyro-center-drift	concept	回旋中心漂移	gyro-center drift		active		corpus
+international-tokamak-physics-activity	organization	国际托卡马克物理活动	International Tokamak Physics Activity	ITPA	active		corpus
+extrinsic-impurity	concept	外源杂质	extrinsic impurity		active		corpus
+density-shoulder	concept	密度肩部	density shoulder		active		corpus
+tomographic-methods	method	层析成像方法	tomographic methods		active		corpus
+ballistic-implantation	method	弹道注入	ballistic implantation		active		corpus
+radial-electric-field	metric	径向电场	radial electric field		active		corpus
+imaging-bolometers	diagnostic	成像辐射热计	imaging bolometers		active		corpus
+control-synthesis	method	控制综合	control synthesis		active		corpus
+event-pacing	method	节律控制	pacing		active		corpus
+finite-larmor-radius-effect	effect	有限拉莫尔半径效应	finite Larmor radius	FLR	active		corpus
+fringe-jumps	concept	条纹跳变	fringe jumps		active		corpus
+xenon	material	氙	xenon		active		corpus
+krypton	material	氪	krypton		active		corpus
+turbulent-fluctuations	concept	湍流涨落	turbulent fluctuations		active		corpus
+laser-induced-breakdown-spectroscopy	diagnostic	激光诱导击穿光谱	laser-induced breakdown spectroscopy	LIBS	active	语料（src/sec05_ep_diagnostics.txt:3350-3353）仅说明其用于评价 PFC 质量与表面成分，未展开击穿机制；定义中的机制部分取自术语本身（breakdown spectroscopy），未经语料确认	corpus
+laser-induced-fluorescence	diagnostic	激光诱导荧光	laser-induced fluorescence	LIF	active		corpus
+laser-induced-desorption-spectroscopy	diagnostic	激光诱导解吸光谱	laser-induced desorption spectroscopy	LIDS	active	语料（src/sec05_ep_diagnostics.txt:3350-3353）仅说明其用于评价 PFC 质量与表面成分，未展开解吸机制；定义中的机制部分取自术语本身（desorption spectroscopy），未经语料确认	corpus
+thermo-mechanical-limits	limit	热机械极限	thermo-mechanical limits		active		corpus
+melt-layer-motion	concept	熔融层运动	melt layer motion		active		corpus
+burn-dynamics	concept	燃烧动力学	burn dynamics		active		corpus
+system-on-chip	system	片上系统	system-on-chip	SoC	active		corpus
+toroidal-bevel	concept	环向倒角	toroidal bevel		active		corpus
+toroidal-interferometry-polarimetry	diagnostic	环向干涉测量／偏振测量	toroidal interferometry/polarimetry	TIP	active		corpus
+resistive-wall-tearing-mode	concept	电阻壁撕裂模	resistive wall tearing mode	RWTM	active		corpus
+supervisory-control-system	system	监控系统	supervisory control system		active		corpus
+similarity-experiments	method	相似性实验	similarity experiments		active		corpus
+relativistic-down-shifted-radiation	concept	相对论频率下移辐射	relativistic down-shifted radiation		active		corpus
+mineral-insulated-cables	system	矿物绝缘电缆	mineral-insulated cables		active		corpus
+field-pitch	metric	磁场螺距	field pitch		active		corpus
+magnetic-mode-spectra	concept	磁模谱	magnetic mode spectra		active		corpus
+magnetically-confined-plasma	concept	磁约束等离子体	magnetically confined plasma		active		corpus
+cottonmouton-effect	effect	科顿–穆顿效应	Cotton–Mouton effect		active		corpus
+plasma-transients	concept	等离子体瞬态过程	plasma transients		active		corpus
+dispersion-interferometer	diagnostic	色散干涉仪	dispersion interferometer		active		corpus
+harmonic-overlap	concept	谐波重叠	harmonic overlap		active		corpus
+edge-harmonic-oscillation	concept	边缘谐波振荡	edge harmonic oscillation	EHO	active		corpus
+hall-probes	diagnostic	霍尔探针	Hall probes		active		corpus
+non-axisymmetric-perturbation	concept	非轴对称扰动	non-axisymmetric perturbation		active		corpus
+control-oriented-simulations	method	面向控制的模拟	control-oriented simulations		active		corpus
+preionization	method	预电离	preionization		active		corpus
+frequency-chirping	concept	频率啁啾	frequency chirping		active		corpus
+iter-physics-basis	doc	ITER物理基础	ITER Physics Basis	IPB	active		corpus
+progress-in-the-iter-physics-basis	doc	ITER物理基础进展	Progress in the ITER Physics Basis	PIPB	active		corpus
+beta-induced-alfven-acoustic-eigenmode	concept	β诱导阿尔芬-声学本征模	beta-induced Alfvén-acoustic eigenmode	BAAE	active		corpus
+gamma-ray-spectroscopy	diagnostic	γ射线光谱	gamma-ray spectroscopy	GRS	active		corpus
+neutron-emission-spectroscopy	diagnostic	中子发射光谱	neutron emission spectroscopy	NES	active		corpus
+dynamic-error-field-correction	method	动态误差场校正	dynamic error field correction	DEFC	active		corpus
+compressional-alfven-eigenmode	concept	压缩性阿尔芬本征模	compressional Alfvén eigenmode	CAE	active		corpus
+national-spherical-tokamak-experiment	device	国家球形托卡马克实验装置	National Spherical Tokamak eXperiment	NSTX	active		corpus
+fast-ion-d-spectroscopy	diagnostic	快离子Dα光谱	fast-ion Dα spectroscopy	FIDA	active		corpus
+imaging-neutral-particle-analyser	diagnostic	成像中性粒子分析器	imaging neutral particle analyser	INPA	active		corpus
+japan-torus-60-upgrade	device	日本环-60升级装置	Japan Torus-60 Upgrade	JT-60U	active		corpus
+ellipticity-induced-alfven-eigenmode	concept	椭圆度诱导阿尔芬本征模	ellipticity-induced Alfvén eigenmode	EAE	active		corpus
+compact-assembly	device	紧凑装配式托卡马克	COMPact ASSembly	COMPASS	active		corpus
+axially-symmetric-divertor-experiment	device	轴对称偏滤器实验装置	Axially Symmetric Divertor Experiment	ASDEX	active		corpus
+non-circular-triangularity-induced-alfven-eigenmode	concept	非圆三角形变诱导阿尔芬本征模	non-circular triangularity-induced Alfvén eigenmode	NAE	active		corpus
+energetic-particle-induced-geodesic-acoustic-mode	concept	高能粒子诱导测地声模	energetic particle-induced geodesic acoustic mode	EGAM	active		corpus
+
+# ---- Imported from FITZPATRICK-tearing-book (2026-12-02) ----
+island-width	metric	岛宽	island width		active		FITZPATRICK-tearing-book
+island-half-width	metric	岛半宽	island half-width		active		FITZPATRICK-tearing-book
+reconnected-flux	metric	已重联磁通	reconnected flux		active		FITZPATRICK-tearing-book
+magnetic-diffusivity	metric	磁扩散率	magnetic diffusivity		active		FITZPATRICK-tearing-book
+marginal-stability	concept	临界稳定	marginal stability		active		FITZPATRICK-tearing-book
+eigenvalue	metric	本征值	eigenvalue		active		FITZPATRICK-tearing-book
+eigenfunction	concept	本征函数	eigenfunction		active		FITZPATRICK-tearing-book
+radial-mode-equation	concept	径向模方程	radial mode equation		active		FITZPATRICK-tearing-book
+tearing-layer	concept	撕裂层	tearing layer		active		FITZPATRICK-tearing-book
+tearing-stability-index	metric	撕裂稳定性指数	tearing stability index		active		FITZPATRICK-tearing-book
+poloidal-mode-number	metric	极向模数	poloidal mode number		active		FITZPATRICK-tearing-book
+toroidal-mode-number	metric	环向模数	toroidal mode number		active		FITZPATRICK-tearing-book
+current-sheet	concept	电流片	current sheet		active		FITZPATRICK-tearing-book
+ion-sound-speed	metric	离子声速	ion sound speed		active		FITZPATRICK-tearing-book
+resistive-wall	concept	电阻壁	resistive wall		active		FITZPATRICK-tearing-book
+conducting-wall	concept	导体壁	conducting wall		active		FITZPATRICK-tearing-book
+feedback-stabilization	method	反馈稳定	feedback stabilization		active		FITZPATRICK-tearing-book
+tearing-mode-equation	concept	撕裂模方程	tearing mode equation		active		FITZPATRICK-tearing-book
+rutherford-equation	concept	Rutherford 方程	Rutherford equation		active		FITZPATRICK-tearing-book
+quasi-linear	concept	准线性	quasi-linear		active		FITZPATRICK-tearing-book
+seed-island	concept	种子岛	seed island		active		FITZPATRICK-tearing-book
+polarization-current	concept	极化电流	polarization current		active		FITZPATRICK-tearing-book
+diamagnetic-drift-frequency	metric	抗磁漂移频率	diamagnetic drift frequency		active		FITZPATRICK-tearing-book
+plasma-viscosity	metric	粘性	plasma viscosity		active		FITZPATRICK-tearing-book
+collisionless	concept	无碰撞	collisionless		active		FITZPATRICK-tearing-book
+saturation	concept	饱和	saturation		active		FITZPATRICK-tearing-book
+tokamak-equilibrium	concept	托卡马克平衡	tokamak equilibrium		active		FITZPATRICK-tearing-book
+boundary-layer	concept	边界层	boundary layer		active		FITZPATRICK-tearing-book
+wavenumber	metric	波数	wavenumber		active		FITZPATRICK-tearing-book
+
+# ---- Imported from FITZPATRICK-tearing-book (2026-12-02) ----
+resonant-surface	concept	共振面	resonant surface		active		FITZPATRICK-tearing-book
+magnetic-island-chain	concept	磁岛链	magnetic island chain		active		FITZPATRICK-tearing-book
+magnetic-field-line	concept	磁力线	magnetic field line		active		FITZPATRICK-tearing-book
+inner-region	concept	内区	inner region		active		FITZPATRICK-tearing-book
+outer-region	concept	外区	outer region		active		FITZPATRICK-tearing-book
+growth-rate	metric	增长率	growth rate		active		FITZPATRICK-tearing-book
+mode-locking	concept	模锁定	mode locking		active	本书译文用「锁模」这一个词同时承载 mode locking（过程）与 locked mode（状态）：按英中块对齐，mode locking 的 16 块里 8 块译「锁模」、3 块译「模锁定」；locked mode 的 6 块里 5 块译「锁模」、0 块「模锁定」。两个概念必须分指，故本概念取「模锁定」，「锁模」留给 locked-mode	FITZPATRICK-tearing-book
+rotation-braking	concept	转动制动	rotation braking		active		FITZPATRICK-tearing-book

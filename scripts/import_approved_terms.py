@@ -60,6 +60,20 @@ def _slugify(term: str) -> str:
     return s
 
 
+def _load_existing_definition_keys(defs_path: Path) -> set[tuple[str, str]]:
+    """(concept_id, lang) pairs already defined, so a re-run adds no duplicates."""
+    keys: set[tuple[str, str]] = set()
+    if not defs_path.exists():
+        return keys
+    for line in defs_path.read_text("utf-8").splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        parts = line.split("\t")
+        if len(parts) >= 2:
+            keys.add((parts[0].strip(), parts[1].strip()))
+    return keys
+
+
 def _load_existing_concept_ids(concepts_path: Path) -> set[str]:
     ids: set[str] = set()
     for line in concepts_path.read_text("utf-8").splitlines():
@@ -92,6 +106,12 @@ def _load_diff(diff_path: Path) -> list[dict[str, str]]:
         if line.lstrip().startswith("#"):
             stripped = line.lstrip("# ").strip()
             header_cols = [c.strip() for c in stripped.split("\t")]
+            continue
+        # A leading bare header is the documented TSV shape (see examples in the
+        # module docstring). Accept it too: otherwise every data row is keyed by
+        # col0..colN, ``term`` reads empty, and the row is dropped silently.
+        if not header_cols and "term" in [c.strip() for c in line.split("\t")]:
+            header_cols = [c.strip() for c in line.split("\t")]
             continue
         parts = [c.strip() for c in line.split("\t")]
         row: dict[str, str] = {}
@@ -176,7 +196,11 @@ def main() -> None:
     if args.import_all:
         candidates = diff_rows
     else:
-        candidates = [r for r in diff_rows if r.get("status") == "approved"]
+        # ``alias`` rows attach surface forms to an existing concept; they carry
+        # no definition, so they are importable in default mode too.
+        candidates = [
+            r for r in diff_rows if r.get("status") in ("approved", "alias")
+        ]
 
     if not candidates:
         print("No importable entries found in diff file.")
@@ -195,13 +219,24 @@ def main() -> None:
     new_aliases: list[str] = []
     new_evidence: list[str] = []
     new_definitions: list[str] = []
+    existing_def_keys = _load_existing_definition_keys(definitions_path)
     skipped: list[str] = []
-    stats = {"new_concept": 0, "def_only": 0, "conflict_resolved": 0, "skipped": 0}
+    stats = {
+        "new_concept": 0,
+        "def_only": 0,
+        "conflict_resolved": 0,
+        "alias_only": 0,
+        "skipped": 0,
+    }
     today = date.today().isoformat()
 
     for row in candidates:
         term = row.get("term", "").strip()
         if not term:
+            # Never drop a row silently: an unusable header used to swallow the
+            # whole file while reporting "Skipped: 0".
+            skipped.append(f"  SKIP (no term column): {row}")
+            stats["skipped"] += 1
             continue
 
         status = row.get("status", "")
@@ -239,12 +274,49 @@ def main() -> None:
                 primary_id = matched_ids.split("|")[0].strip()
                 if primary_id in existing_ids:
                     def_lang = _detect_lang(definition)
+                    if (primary_id, def_lang) in existing_def_keys:
+                        skipped.append(
+                            f"  SKIP (definition already present): {primary_id}/{def_lang}"
+                        )
+                        stats["skipped"] += 1
+                        continue
+                    def_source = row.get("source", "").strip() or args.source
                     new_definitions.append(
-                        f"{primary_id}\t{def_lang}\t{definition}\t{args.source}"
+                        f"{primary_id}\t{def_lang}\t{definition}\t{def_source}"
                     )
+                    existing_def_keys.add((primary_id, def_lang))
                     stats["def_only"] += 1
             else:
                 skipped.append(f"  SKIP (exists, no definition or match): {term}")
+                stats["skipped"] += 1
+            continue
+
+        # --- Handle "alias" entries: attach zh alias(es) to an EXISTING concept ---
+        # No concept row, no en alias, no evidence row: the concept already owns
+        # those. Only the extra Chinese surface forms are added, as kind=alias.
+        if status == "alias":
+            target_id = row.get("concept_id", "").strip()
+            if target_id not in existing_ids:
+                skipped.append(f"  SKIP (alias target not found): {term} → {target_id}")
+                stats["skipped"] += 1
+                continue
+            forms = [row.get("zh", "").strip()] + [
+                x.strip()
+                for x in row.get("zh_aliases", "").replace("；", ";").split(";")
+                if x.strip()
+            ]
+            added = 0
+            for form in forms:
+                if not form or form in existing_aliases:
+                    continue
+                new_aliases.append(
+                    f"{form}\t{target_id}\tzh\talias\timported from {args.source}"
+                )
+                existing_aliases.add(form)
+                added += 1
+            stats["alias_only"] += added
+            if not added:
+                skipped.append(f"  SKIP (all alias forms already present): {term}")
                 stats["skipped"] += 1
             continue
 
@@ -253,7 +325,25 @@ def main() -> None:
         en = row.get("en", "").strip() or term
         abbr = row.get("abbr", "").strip()
 
-        concept_id = _slugify(en)
+        # ``concept_id`` may be given explicitly (reviewed candidate id). Falls
+        # back to slugifying the English term.
+        concept_id = row.get("concept_id", "").strip() or _slugify(en)
+        # ``category`` may be given per row (diagnostic / method / metric ...).
+        category = row.get("category", "").strip() or args.category
+        # Extra zh forms that this source uses but that are NOT standard. They
+        # are recorded as ``deprecated`` aliases so checkers can still recognise
+        # them, instead of being silently reverted into the registry as good.
+        zh_deprecated = [
+            x.strip()
+            for x in row.get("zh_deprecated", "").replace("；", ";").split(";")
+            if x.strip()
+        ]
+        # Extra zh forms that are acceptable variants (kind=alias, not deprecated).
+        zh_aliases = [
+            x.strip()
+            for x in row.get("zh_aliases", "").replace("；", ";").split(";")
+            if x.strip()
+        ]
         if not concept_id:
             skipped.append(f"  SKIP (empty slug): {term}")
             stats["skipped"] += 1
@@ -283,7 +373,7 @@ def main() -> None:
         concept_line = "\t".join(
             [
                 concept_id,
-                args.category,
+                category,
                 zh,
                 en,
                 abbr,
@@ -300,17 +390,31 @@ def main() -> None:
             alias_lines_extra.append(
                 f"{zh}\t{concept_id}\tzh\tpreferred\timported from {args.source}"
             )
+        for alt_zh in zh_aliases:
+            alias_lines_extra.append(
+                f"{alt_zh}\t{concept_id}\tzh\talias\t源语料变体（与 {zh} 同义）"
+            )
+        for bad_zh in zh_deprecated:
+            alias_lines_extra.append(
+                f"{bad_zh}\t{concept_id}\tzh\tdeprecated"
+                f"\t源语料写法，非标准：应为 {zh}"
+            )
 
         # evidence.tsv: concept_id, source, quote, added_by, added_at
+        evidence_quote = row.get("evidence_quote", "").strip() or row.get(
+            "evidence", ""
+        ).strip()
         evidence_line = (
-            f"{concept_id}\t{args.evidence_url}\t\timport_approved_terms\t{today}"
+            f"{concept_id}\t{args.evidence_url}\t{evidence_quote}"
+            f"\timport_approved_terms\t{today}"
         )
 
         # definitions.tsv: concept_id, lang, definition, source
         if definition:
             def_lang = _detect_lang(definition)
+            def_source = row.get("source", "").strip() or args.source
             new_definitions.append(
-                f"{concept_id}\t{def_lang}\t{definition}\t{args.source}"
+                f"{concept_id}\t{def_lang}\t{definition}\t{def_source}"
             )
 
         new_concepts.append(concept_line)
@@ -321,12 +425,14 @@ def main() -> None:
         existing_aliases.add(en_lower)
         if zh:
             existing_aliases.add(zh.lower())
+        for extra_zh in zh_aliases + zh_deprecated:
+            existing_aliases.add(extra_zh.lower())
         stats["new_concept"] += 1
 
     print("\nResults:")
     print(f"  New concepts:    {stats['new_concept']}")
     print(f"  Definitions:     {len(new_definitions)} (def-only: {stats['def_only']})")
-    print(f"  New aliases:     {len(new_aliases)}")
+    print(f"  New aliases:     {len(new_aliases)} (alias-only: {stats['alias_only']})")
     print(f"  New evidence:    {len(new_evidence)}")
     print(f"  Conflict resolved: {stats['conflict_resolved']}")
     print(f"  Skipped:         {stats['skipped']}")

@@ -19,7 +19,7 @@ ACRONYM_RE = re.compile(r"\b[A-Z][A-Z0-9]{1,12}\b")
 
 # Allowed provenance values for the concepts.tsv ``source`` column.
 # Use a prefix-based allowlist so that ``GB/T-4960.x`` variants all pass.
-_ALLOWED_SOURCE_PREFIXES = ("corpus", "GB/T-", "ITER-", "IAEA-", "")
+_ALLOWED_SOURCE_PREFIXES = ("corpus", "GB/T-", "ITER-", "IAEA-", "FITZPATRICK-", "")
 
 # Allowed values for the concepts.tsv ``category`` column (T4973 T0.9).
 # Keep in sync with the categories actually used in terms/registry/concepts.tsv.
@@ -166,6 +166,7 @@ def validate_registry(terms_dir: Path) -> None:
 
     alias_to_concept: dict[str, str] = {}
     forbidden_or_deprecated: set[str] = set()
+    alias_pair_kind: dict[tuple[str, str], str] = {}
     concepts_with_preferred: set[str] = set()
 
     for r in aliases_rows:
@@ -238,6 +239,21 @@ def validate_registry(terms_dir: Path) -> None:
                 f"alias {alias!r} maps to multiple concept_ids: {alias_to_concept[alias]!r} and {concept_id!r}",
             )
         alias_to_concept.setdefault(alias, concept_id)
+
+        # O-7 / T-6185: one (alias, concept_id) pair must carry ONE kind. A
+        # batch import once re-attached a string as `alias` while the governing
+        # row still said `forbidden`/`deprecated`, so the checker could no longer
+        # tell whether the string was approved. The ruling row wins; the
+        # permissive duplicate has to go.
+        pair = (alias, concept_id)
+        if pair in alias_pair_kind and alias_pair_kind[pair] != kind:
+            _fail(
+                r.path,
+                r.lineno,
+                f"alias {alias!r} for concept {concept_id!r} declared twice with "
+                f"conflicting kinds: {alias_pair_kind[pair]!r} and {kind!r}",
+            )
+        alias_pair_kind.setdefault(pair, kind)
 
     missing_preferred = sorted(concept_ids - concepts_with_preferred)
     if missing_preferred:
