@@ -33,11 +33,17 @@
   `docs/notes/术语入库批次-2026-12-02-T6184-T6185.md`。
 - registry：`rational-surface` 拆为 `有理面` / `共振面`（`resonant-surface`），并补 7 个 P0 概念与
   5 条别名（来源 PM #6194）。此前一个 id 同时承担两种物理，导出侧无法区分。
+- `scripts/collect_terminology_signals.py`：会话日志与 office 文档的术语信号采集器。只做线索收集、
+  不做候选推荐——输出四件（`术语候选待审.tsv` / `候选明细全量.tsv` / `采集统计.json` / `采集说明.md`），
+  `degraded` 与 `truncated` 是常态而非故障。定时入口每周一 12:00，窗口 8 天。
+- `scripts/promote_approved_candidates.py`：把 `审核结论` 列已填的行转成 `import_approved_terms.py`
+  可吃的批次，空表与全否决一律拦下（不产生空批次）。**不替用户填结论、不自己跑入库**。
+- 两者合计 49 项测试（`tests/test_collect_terminology_signals.py`、`tests/test_promote_approved_candidates.py`）。
 
 ### Changed
 
 - `scripts/import_approved_terms.py`：新增审核结论→registry 的导入通道与 `deprecated` 落点，
-  空表/否决一律拦下（+279 行测试覆盖）。
+  空表/全否决一律拦下（+279 行测试覆盖）。
 - `scripts/registry_batch_verify.py`：批次核验增加来源列与证据行一致性检查。
 
 ### Fixed

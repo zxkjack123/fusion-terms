@@ -53,6 +53,9 @@ artifacts/.review_baseline/
 artifacts/run-*/
 artifacts/review_baselines/
 
+# 术语信号采集器的周期输出（定时任务每周重生成，机器本地态）
+artifacts/terminology_signals/
+
 # Registry exports (multi-consumer)
 artifacts/registry_exports.json
 artifacts/query_expansions.json

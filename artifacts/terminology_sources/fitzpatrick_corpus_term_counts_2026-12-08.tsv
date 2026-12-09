@@ -1,0 +1,47 @@
+# 撕裂模书译文术语用字实测（2026-12-08）
+# 中文侧语料：/home/gw/work/tearing-translate/work/ch*/tr/zh-*.jsonl
+#   40 个分片，按 id 去重取最后非空 zh → 2330 块 / 165389 字
+# 英文侧语料：/home/gw/work/tearing-translate/work/ch*/blocks.jsonl
+#   14 个分片 → 4084 块 / 453015 字
+# 单位：occurrences = 子串（英文为正则）出现次数；blocks = 含该串的块数
+# 复算：python3 artifacts/terminology_sources/count_fitzpatrick_corpus_terms.py
+# 复算：python3 artifacts/terminology_sources/count_fitzpatrick_corpus_terms_en.py
+# 注意：本表口径是「整本书的最终译稿」，与早先只扫 ch1 的 216 块不可混用。
+term	occurrences	blocks	gross_chars
+有理面	347	222	165389
+有理磁面	19	15	165389
+共振面	11	7	165389
+共振磁面	1	1	165389
+共振有理面	0	0	165389
+内区	40	25	165389
+外区	28	22	165389
+磁岛链	208	137	165389
+磁力线	67	47	165389
+增长率	31	22	165389
+模锁定	3	3	165389
+锁模	26	21	165389
+转动制动	23	20	165389
+磁分界面	41	34	165389
+环径比	14	13	165389
+磁岛带	0	0	165389
+磁力线族	0	0	165389
+内层区	0	0	165389
+外层区	0	0	165389
+增速	0	0	165389
+锁模过程	1	1	165389
+旋转制动	0	0	165389
+
+# ---- 英文侧 ----
+term	regex	occurrences	blocks	gross_chars
+rational surface	rational\s+surface	332	212	453015
+resonant surface	resonant\s+surface	11	7	453015
+inner region	inner\s+region	37	23	453015
+outer region	outer\s+region	23	17	453015
+growth rate	growth[-\s]rate	27	19	453015
+mode locking	mode[-\s]locking	18	16	453015
+locked mode	locked[-\s]modes?	6	6	453015
+rotation braking	rotation[-\s]brak	17	14	453015
+magnetic island chain	magnetic\s+island\s+chains?	119	96	453015
+magnetic field line	magnetic\s+field\s+lines?	53	40	453015
+separatrix	separatrix	85	52	453015
+aspect ratio	aspect[-\s]ratio	27	26	453015
