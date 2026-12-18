@@ -262,7 +262,8 @@ neutron-wall-loading	internal:engineering:neutronics			2026-03-16
 dpa	internal:engineering:irradiation-damage			2026-03-16
 transmutation	https://en.wikipedia.org/wiki/Nuclear_transmutation			2026-03-16
 activation-analysis	internal:engineering:neutronics			2026-03-16
-shutdown-dose-rate	internal:engineering:SDDR			2026-03-16
+shutdown-dose-rate	internal:engineering:SDDR	SDDR（停机剂量率）工程用法；2026-12-15 用户裁决中文名	lead	2026-03-16
+shutdown-dose-rate	internal:user-ruling:2026-12-15	SDDR 中文用「停机剂量率」，「停堆剂量率」降为同义别名；口径由用户 2026-12-15 裁决	lead	2026-12-15
 neutron-source	internal:engineering:neutron-source			2026-03-16
 ifmif	https://en.wikipedia.org/wiki/IFMIF			2026-03-16
 dones	internal:engineering:DONES			2026-03-16
@@ -571,6 +572,7 @@ thermal-hydraulics	internal:expansion:batch-16	Cooling system heat transfer anal
 halo-current	internal:expansion:batch-16	Disruption SOL-vessel current	copilot	2026-03-17
 eddy-current	internal:expansion:batch-16	Transient induced currents	copilot	2026-03-17
 port-plug	internal:expansion:batch-16	Vessel port assembly module	copilot	2026-03-17
+port-plug	internal:user-ruling:2026-12-15	正名「窗口插件」；「窗口模块」降别名；「端口插件」不采用；口径由用户 2026-12-15 裁决	lead	2026-12-15
 equatorial-port	internal:expansion:batch-16	Midplane vessel port	copilot	2026-03-17
 cryopump	internal:expansion:batch-16	Cryogenic vacuum pump	copilot	2026-03-17
 blanket-module	internal:expansion:batch-16	Replaceable blanket unit	copilot	2026-03-17
@@ -3387,3 +3389,19 @@ magnetic-island	FITZPATRICK-tearing-book	磁分界线以内的已重联区域称
 magnetic-island-chain	FITZPATRICK-tearing-book	撕裂模产生了一条以有理面为中心的磁岛链，在极向具有m个周期，在环向具有n个周期，并在实验室参考系中以螺旋相速度ω传播。	codex	2026-12-08
 locked-mode	FITZPATRICK-tearing-book	最终使该岛链锁定（即在实验室系中变为静止）。	codex	2026-12-08
 mode-locking	FITZPATRICK-tearing-book	锁模是这样一种过程：缓慢增长的磁岛链的转动受阻，最终使该岛链锁定（即在实验室系中变为静止）。	codex	2026-12-08
+data-card	corpus:term-candidates-report-2026-12-14	A 档 #135「数据卡」/「data card」	lead	2026-12-15
+shield-block	corpus:term-candidates-report-2026-12-14	A 档 #138「屏蔽块」/「shield block」	lead	2026-12-15
+specular-reflecting-surface	corpus:term-candidates-report-2026-12-14	A 档 #146「镜面反射面」/「specular reflecting surface」	lead	2026-12-15
+neutron-emission-tomography	corpus:term-candidates-report-2026-12-14	A 档 #155「聚变中子发射层析」/「neutron emission tomography」	lead	2026-12-15
+sector-truncation-artifact	corpus:term-candidates-report-2026-12-14	A 档 #163「周期模型截断导致的伪影」→ 扇区截断伪影 / sector truncation artifact	lead	2026-12-15
+stochastic-orbit	corpus:term-candidates-report-2026-12-14	A 档 #164「随机轨道」/「stochastic orbit」	lead	2026-12-15
+saturation-areal-density	corpus:pB-Fuel-Cycle/core/params.py	Sigma_B_sat 的物理含义 = 可参与循环的硼膜库存上限，不是热力学饱和值；工程推荐区间 1e21–1e22 B/m²，首选 5e21；不存在跨材料通用硬饱和值	lead	2026-12-14
+calibration-shot	corpus:pB-Fuel-Cycle/core/params.py	标定集 = 2026-10-30 交付的 12 炮（8 盲测 + 4 熟炮），含欧姆、逐炮评价窗	lead	2026-12-14
+nuclide-particle-balance	corpus:pB-Fuel-Cycle/.tmp_p0fix/changes.md	原「另含定标律、三本账闭合与硼平衡三项复算一致。」；"三本账"为账本比喻，指三项对账校验，故定名为 核素收支闭合	lead	2026-12-14
+divertor-configuration	corpus:/home/gw/work/2026-12-14-term-revision-audit/偏滤器构型位形_文献用法调查_20261214.md	5 篇原中文文献（洪文玉2006、季小全2004、孙静2008、沈勇2023、王哲2026）全用「偏滤器位形」；「偏滤器构型」0 篇；GB/T-4960.9 定名亦为 偏滤器位形	lead	2026-12-14
+wet-bypass	corpus:2026-12-09-recheck/术语候选待审.tsv	超设计基准事故里最包络的水载旁路释放情景短期约 4.0 mSv（nucsafety-management 会话）；中文名按 2026-12-10 用户裁定取 湿态旁路	lead	2026-12-18
+integral-dose	corpus:2026-12-09-recheck/术语候选待审.tsv	量纲分离：积分剂量（mSv）与剂量率（mSv/h）严格分开，不得互乘时长（FusionDust 会话）；与 ICRU integral dose（Gy·kg）同名异义	lead	2026-12-18
+latent-failure	corpus:2026-12-09-recheck/术语候选待审.tsv	它是潜伏失效（latent），不是已发生失效（activated）	lead	2026-12-18
+activated-failure	corpus:2026-12-09-recheck/术语候选待审.tsv	它是潜伏失效（latent），不是已发生失效（activated）	lead	2026-12-18
+rprs	corpus:2026-12-09-recheck/术语候选待审.tsv	依据 ITER 初步安全报告（RPrS）v3.0（nucsafety-management 会话）	lead	2026-12-18
+ppi	corpus:2026-12-09-recheck/术语候选待审.tsv	法国的场外专门干预计划（PPI）由设施所在省的省长（préfet de département）制定并批准（nucsafety-management 会话）	lead	2026-12-18

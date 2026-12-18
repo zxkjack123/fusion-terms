@@ -1194,10 +1194,12 @@ transmutation	transmutation	en	preferred	preferred en
 activation analysis	activation-analysis	en	preferred	preferred en (phrase)
 activation-analysis	activation-analysis	en	alias	IME token-only form
 
-停堆剂量率	shutdown-dose-rate	zh	preferred	preferred zh
+停机剂量率	shutdown-dose-rate	zh	preferred	2026-12-15 用户裁决：SDDR 中文用 停机剂量率
+停堆剂量率	shutdown-dose-rate	zh	alias	原 preferred，2026-12-15 用户裁决降为同义别名
 shutdown dose rate	shutdown-dose-rate	en	preferred	preferred en (phrase)
 shutdown-dose-rate	shutdown-dose-rate	en	alias	IME token-only form
 SDDR	shutdown-dose-rate	abbr	preferred	canonical abbr
+SDR	shutdown-dose-rate	abbr	forbidden	缩略缺失：SDDR 为 shutdown dose rate，勿省作 SDR（2026-12-15）
 
 中子源	neutron-source	zh	preferred	preferred zh
 neutron source	neutron-source	en	preferred	preferred en (phrase)
@@ -2284,7 +2286,8 @@ halo current	halo-current	en	preferred
 eddy current	eddy-current	en	preferred
 涡流	eddy-current	zh	preferred
 port plug	port-plug	en	preferred
-窗口模块	port-plug	zh	preferred
+窗口插件	port-plug	zh	preferred	2026-12-15 用户裁决：正名 窗口插件
+窗口模块	port-plug	zh	alias	原 preferred，2026-12-15 用户裁决降为别名
 equatorial port	equatorial-port	en	preferred
 赤道窗口	equatorial-port	zh	preferred
 cryopump	cryopump	en	preferred
@@ -2619,9 +2622,9 @@ prompt loss	prompt-loss	en	preferred
 first-orbit loss	prompt-loss	en	alias
 # ==== Batch 29: Confinement Scaling & Performance Metrics ====
 confinement scaling law	confinement-scaling	en	preferred
-约束标度律	confinement-scaling	zh	preferred
+约束定标律	confinement-scaling	zh	preferred
 scaling law	confinement-scaling	en	alias
-IPB98(y,2)	confinement-scaling	en	alias
+IPB98(y,2)	energy-confinement-time-scaling-law	en	alias	ITER 物理基线 τ_E 定标律实例，归属 τ_E 项而非上位 约束定标律类
 H-factor	h-factor	en	preferred
 H因子	h-factor	zh	preferred
 confinement enhancement factor	h-factor	en	alias
@@ -3193,9 +3196,9 @@ L模式	l-mode	zh	deprecated	非标准：应为 低约束模 或 L-mode
 中央螺线管	central-solenoid	zh	deprecated	非标准：应为 中心螺管
 环形磁场线圈	poloidal-field-coil	zh	forbidden	误译：与纵场线圈混淆，正确为 极向场线圈
 真空容器	vacuum-vessel	zh	deprecated	非标准变体：应为 真空室
-端口塞	port-plug	zh	forbidden	误译plug：正确为 窗口模块
-端口插头	port-plug	zh	forbidden	误译plug：正确为 窗口模块
-端口堵头	port-plug	zh	forbidden	误译plug：正确为 窗口模块
+端口塞	port-plug	zh	forbidden	误译plug：正确为 窗口插件
+端口插头	port-plug	zh	forbidden	误译plug：正确为 窗口插件
+端口堵头	port-plug	zh	forbidden	误译plug：正确为 窗口插件
 测试包层模块	tbm	zh	forbidden	误译test+blanket：正确为 产氚模块
 试验毯模块	tbm	zh	forbidden	误译test+blanket：正确为 产氚模块
 工厂余额	balance-of-plant	zh	forbidden	误译balance：正确为 电站辅助系统
@@ -3481,8 +3484,8 @@ Z收缩	z-pinch	zh	forbidden	误译pinch：正确为 Z箍缩
 Z夹缩	z-pinch	zh	forbidden	误译pinch：正确为 Z箍缩
 Z捏缩	z-pinch	zh	deprecated	非标准：应为 Z箍缩
 # ==== Batch 3A: operation modes & plasma physics ====
-约束缩放律	confinement-scaling	zh	forbidden	误译scaling：正确为 约束标度律
-封闭标度律	confinement-scaling	zh	forbidden	误译confinement：正确为 约束标度律
+约束缩放律	confinement-scaling	zh	forbidden	误译scaling：正确为 约束定标律
+封闭标度律	confinement-scaling	zh	forbidden	误译confinement：正确为 约束定标律
 内部传输屏障	internal-transport-barrier	zh	forbidden	误译transport+barrier：正确为 内输运垒
 内部输运屏障	internal-transport-barrier	zh	forbidden	误译barrier：正确为 内输运垒
 边缘传输屏障	edge-transport-barrier	zh	forbidden	误译transport+barrier：正确为 边缘输运垒
@@ -3600,8 +3603,7 @@ SiC/SiC复合物	sic-sic-composite	zh	deprecated	非标准：应为 碳化硅复
 安全分类	safety-classification	zh	forbidden	误译classification：此语境应为 安全分级
 紧急规划区	emergency-planning-zone	zh	forbidden	误译emergency+planning：正确为 应急计划区
 剂量限制	dose-constraint	zh	forbidden	误译constraint：正确为 剂量约束
-关机剂量率	shutdown-dose-rate	zh	forbidden	误译shutdown：聚变应为 停堆剂量率
-停机剂量率	shutdown-dose-rate	zh	forbidden	误译shutdown：聚变应为 停堆剂量率
+关机剂量率	shutdown-dose-rate	zh	forbidden	误译shutdown：聚变应为 停机剂量率
 法规框架	regulatory-framework	zh	deprecated	非标准：应为 监管框架
 公共接受	public-acceptance	zh	forbidden	误译public：正确为 公众接受度
 公众接受	public-acceptance	zh	deprecated	缺字'度'：应为 公众接受度
@@ -4629,7 +4631,7 @@ Mirnov probe	mirnov-coil	en	alias	probe form
 microwave reflectometry	reflectometry	en	alias	microwave form
 Rogowski线圈	rogowski-coil	zh	alias	mixed form
 光谱分析	spectroscopy	zh	alias	analysis form
-汤姆逊散射	thomson-scattering	zh	alias	preferred zh
+汤姆逊散射	thomson-scattering	zh	preferred	preferred zh（2026-12-10 用户裁定 P4 升 preferred）
 TS	thomson-scattering	abbr	alias	abbreviation
 Thomson scattering diagnostic	thomson-scattering	en	alias	diagnostic form
 # ==== Batch 50b: alias enrichment — effect ====
@@ -7106,8 +7108,10 @@ Greenwald限制	greenwald-density	zh	deprecated	混淆density与limit：应为 �
 约束增强因子	h-factor	zh	alias	confinement enhancement factor 对应 zh
 约束改善因子	h-factor	zh	deprecated	非标准(改善→增强)：应为 H因子/约束增强因子
 增强因子	h-factor	zh	deprecated	缺修饰(约束)：应为 H因子/约束增强因子
-定标律	confinement-scaling	zh	deprecated	非标准：应为 标度律/约束标度律
-标度率	confinement-scaling	zh	forbidden	误译law(律≠率)：正确为 标度律
+定标律	confinement-scaling	zh	alias	通用 scaling law 的简称；GB/T-4960.9 正式专名保留为 能量约束时间定标律
+标度律	confinement-scaling	zh	forbidden	用户裁决：统一使用定标律；正确为 约束定标律（GB/T 正式专名除外）
+标定率	confinement-scaling	zh	forbidden	用户裁决：标定率为错误写法；正确为 约束定标律
+标度率	confinement-scaling	zh	forbidden	用户裁决：标度率为错误写法；正确为 约束定标律
 约束时间	tau-e	zh	deprecated	歧义(缺'能量')：应为 能量约束时间
 # ==== Batch 75: AI mistranslation anti-pattern expansion — MHD instabilities ====
 弯折模	kink-mode	zh	forbidden	误译kink(扭曲≠弯折)：正确为 扭曲模
@@ -7916,6 +7920,8 @@ background	background	en	preferred	imported from IAEA-safety-glossary
 barrier	barrier	en	preferred	imported from IAEA-safety-glossary
 Bayesian statistics	bayesian-statistics	en	preferred	imported from IAEA-safety-glossary
 becquerel (Bq)	becquerel	en	preferred	imported from IAEA-safety-glossary
+贝可勒尔	becquerel	zh	preferred	preferred zh
+贝可	becquerel	zh	alias	GB 3100-1993 规定的简称（2026-12-10 用户裁定 P3）
 bias	bias	en	preferred	imported from IAEA-safety-glossary
 bioassay	bioassay	en	preferred	imported from IAEA-safety-glossary
 biological half-life	biological-half-life	en	preferred	imported from IAEA-safety-glossary
@@ -9007,7 +9013,7 @@ second stability regime	second-stability-regime	en	preferred	imported from GB/T-
 第二稳定性区	second-stability-regime	zh	preferred	imported from GB/T-4960.9
 separatrix points	separatrix-points	en	preferred	imported from GB/T-4960.9
 分界线点	separatrix-points	zh	preferred	imported from GB/T-4960.9
-scaling laws	confinement-scaling	en	preferred	imported from GB/T-4960.9
+scaling laws	confinement-scaling	en	alias	复数形式；en 正写统一为 confinement scaling law
 screw pinch	screw-pinch	en	preferred	imported from GB/T-4960.9
 螺旋箍缩	screw-pinch	zh	preferred	imported from GB/T-4960.9
 single fluid model	single-fluid-model	en	preferred	imported from GB/T-4960.9
@@ -9332,7 +9338,7 @@ mockup	mockup	en	preferred	imported from GB/T-4960.9
 model coil	model-coil	en	preferred	imported from GB/T-4960.9
 模型线圈	model-coil	zh	preferred	imported from GB/T-4960.9
 port plugs	port-plugs	en	preferred	imported from GB/T-4960.9
-端口插件	port-plugs	zh	preferred	imported from GB/T-4960.9
+端口插件	port-plug	zh	forbidden	GB/T-4960.9 原文用语；2026-12-15 用户裁决不采用，正名为 窗口插件/port plug
 remote handling class	remote-handling-class	en	preferred	imported from GB/T-4960.9
 远程操作等级	remote-handling-class	zh	preferred	imported from GB/T-4960.9
 safety system support feature	safety-system-support-feature	en	preferred	imported from GB/T-4960.9
@@ -11471,7 +11477,7 @@ SIL等级	safety-integrity-level	zh	alias	internal:dict-improvements
 磁轴外移	shafranov-shift	zh	deprecated	internal:dict-improvements
 信息熵值	shannon-entropy	zh	deprecated	internal:dict-improvements
 停堆剂量率值	shutdown-dose-rate	zh	deprecated	internal:dict-improvements
-SDR值	shutdown-dose-rate	zh	alias	internal:dict-improvements
+SDDR值	shutdown-dose-rate	zh	alias	internal:dict-improvements（2026-12-15 由 SDR值 更正）
 厂界剂量率	site-boundary-dose	zh	forbidden	internal:dict-improvements
 快离子慢化时间	slowing-down-time	zh	alias	internal:dict-improvements
 热化时间值	slowing-down-time	zh	deprecated	internal:dict-improvements
@@ -11683,8 +11689,8 @@ laser-induced breakdown spectroscopy	laser-induced-breakdown-spectroscopy	en	pre
 laser-induced fluorescence	laser-induced-fluorescence	en	preferred	imported from corpus
 激光诱导荧光	laser-induced-fluorescence	zh	preferred	imported from corpus
 laser-induced desorption spectroscopy	laser-induced-desorption-spectroscopy	en	preferred	imported from corpus
-激光诱导解吸光谱	laser-induced-desorption-spectroscopy	zh	preferred	imported from corpus
-激光诱导脱附光谱	laser-induced-desorption-spectroscopy	zh	alias	源语料变体（与 激光诱导解吸光谱 同义）
+激光诱导解吸光谱	laser-induced-desorption-spectroscopy	zh	deprecated	非标准：2026-12-10 用户裁定 P1 统一到「脱附」，应为 激光诱导脱附光谱
+激光诱导脱附光谱	laser-induced-desorption-spectroscopy	zh	preferred	2026-12-10 用户裁定 P1：首选中文名（原为 alias）
 thermo-mechanical limits	thermo-mechanical-limits	en	preferred	imported from corpus
 热机械极限	thermo-mechanical-limits	zh	preferred	imported from corpus
 melt layer motion	melt-layer-motion	en	preferred	imported from corpus
@@ -11898,3 +11904,49 @@ mode locking	mode-locking	en	preferred	imported from FITZPATRICK-tearing-book
 rotation braking	rotation-braking	en	preferred	imported from FITZPATRICK-tearing-book
 转动制动	rotation-braking	zh	preferred	imported from FITZPATRICK-tearing-book
 有理磁面	rational-surface	zh	alias	语料亦用「有理磁面」（撕裂模书 3 次），与「有理面」同指
+数据卡	data-card	zh	preferred	A 档 #135（2026-12-15 纳入）
+data card	data-card	en	preferred	A 档 #135（2026-12-15 纳入）
+屏蔽块	shield-block	zh	preferred	A 档 #138（2026-12-15 纳入）
+shield block	shield-block	en	preferred	A 档 #138（2026-12-15 纳入）
+镜面反射面	specular-reflecting-surface	zh	preferred	A 档 #146（2026-12-15 纳入）
+specular reflecting surface	specular-reflecting-surface	en	preferred	A 档 #146（2026-12-15 纳入）
+聚变中子发射层析	neutron-emission-tomography	zh	preferred	A 档 #155（2026-12-15 纳入）
+中子发射层析	neutron-emission-tomography	zh	alias	variant
+neutron emission tomography	neutron-emission-tomography	en	preferred	A 档 #155（2026-12-15 纳入）
+扇区截断伪影	sector-truncation-artifact	zh	preferred	A 档 #163（2026-12-15 纳入）
+周期截断伪影	sector-truncation-artifact	zh	alias	语料原表述「周期模型截断导致的伪影」的简写
+sector truncation artifact	sector-truncation-artifact	en	preferred	A 档 #163（2026-12-15 纳入）
+随机轨道	stochastic-orbit	zh	preferred	A 档 #164（2026-12-15 纳入）
+随机轨道运动	stochastic-orbit	zh	alias	variant
+stochastic orbit	stochastic-orbit	en	preferred	A 档 #164（2026-12-15 纳入）
+能量约束时间标度律	energy-confinement-time-scaling-law	zh	forbidden	与 GB/T-4960.9 定名不一致：正写为 能量约束时间定标律（2026-12-14 用户裁决）
+标定炮	calibration-shot	zh	preferred
+calibration shot	calibration-shot	en	preferred
+熟炮	calibration-shot	zh	forbidden	内部俗称，未表达"用于标定"；2026-12-14 用户裁决为禁止说法，正写为 标定炮
+饱和面密度	saturation-areal-density	zh	preferred
+saturation areal density	saturation-areal-density	en	preferred
+Σsat	saturation-areal-density	zh	alias	符号形式；deck 中作 Σsat 出现
+偏滤器构型	divertor-configuration	zh	deprecated	非标准：GB/T-4960.9 定名为 偏滤器位形；机械几何宜用 偏滤器结构(divertor-arrangement)。2026-12-14 中文文献调查：5 篇原中文文献全用 位形，构型 0 篇
+核素收支闭合	nuclide-particle-balance	zh	alias	2026-12-14 初稿用语，改作别名
+nuclide budget closure	nuclide-particle-balance	en	alias	2026-12-14 初稿用语，改作别名
+核素库存闭合	nuclide-particle-balance	zh	alias	同义；侧重库存项
+粒子平衡	nuclide-particle-balance	zh	preferred	中文聚变文献惯例(HL-1 1992/2009、EAST 零维 2023)，与库内 气体平衡/功率平衡 同构；按核素计
+粒子守恒	nuclide-particle-balance	zh	deprecated	甲方用语。对象不明：核素不守恒，且 p+11B→3alpha 净反应核数 2→3；正式文本用 核素收支闭合
+粒子数守恒	nuclide-particle-balance	zh	deprecated	仅适用于连续性方程/数值格式；用于本反应链会错误暗示总核数恒定
+核素守恒闭合	nuclide-particle-balance	zh	deprecated	初稿用语，语义重复(守恒+闭合)；改为 核素收支闭合
+清解	clearance	zh	deprecated	截断缩略：应为 清洁解控（2026-12-10 用户裁定 P5）
+湿态旁路	wet-bypass	zh	preferred	preferred zh
+wet bypass	wet-bypass	en	preferred	preferred en
+水载旁路	wet-bypass	zh	alias	语料写法（ITER 初步安全报告中文正文）
+积分剂量	integral-dose	zh	preferred	preferred zh
+integral dose	integral-dose	en	preferred	preferred en
+潜伏失效	latent-failure	zh	preferred	preferred zh
+latent failure	latent-failure	en	preferred	preferred en
+已发生失效	activated-failure	zh	preferred	preferred zh
+activated failure	activated-failure	en	preferred	preferred en
+初步安全报告	rprs	zh	preferred	preferred zh
+Preliminary Safety Report	rprs	en	preferred	preferred en
+RPrS	rprs	abbr	preferred	canonical abbr
+场外专门干预计划	ppi	zh	preferred	preferred zh
+Particular Intervention Plan	ppi	en	preferred	preferred en
+PPI	ppi	abbr	preferred	canonical abbr

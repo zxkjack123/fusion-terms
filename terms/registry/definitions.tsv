@@ -1931,8 +1931,8 @@ shafranov-shift	en	Δ_Shaf, outward shift of magnetic axis from geometric center
 shafranov-shift	zh	Δ_Shaf，由等离子体压力与电流导致的磁轴相对几何中心的外移。	internal:dict-improvements
 shannon-entropy	en	H = −Σ p_i log p_i, information-theoretic entropy used as MCMC/eigenvalue convergence diagnostic.	internal:dict-improvements
 shannon-entropy	zh	H = −Σ p_i log p_i，信息论熵，用作 MCMC/特征值收敛诊断量。	internal:dict-improvements
-shutdown-dose-rate	en	SDR, gamma dose rate from activated structures after reactor shutdown, in μSv/h or Sv/h.	internal:dict-improvements
-shutdown-dose-rate	zh	SDR，反应堆停堆后由活化结构产生的伽马剂量率，单位 μSv/h 或 Sv/h。	internal:dict-improvements
+shutdown-dose-rate	en	SDDR (shutdown dose rate), gamma dose rate from activated structures after reactor shutdown, in μSv/h or Sv/h.	internal:dict-improvements
+shutdown-dose-rate	zh	SDDR（停机剂量率），反应堆停堆后由活化结构产生的伽马剂量率，单位 μSv/h 或 Sv/h。	internal:dict-improvements
 site-boundary-dose	en	Effective dose to a hypothetical individual at the plant site boundary, in mSv/a; regulatory constraint.	internal:dict-improvements
 site-boundary-dose	zh	在厂址边界假想个人接受的有效剂量，单位 mSv/a；属法规约束。	internal:dict-improvements
 slowing-down-time	en	τ_s, characteristic time for fast ions to thermalize on background plasma electrons.	internal:dict-improvements
@@ -6395,3 +6395,33 @@ outer-region	zh	在电阻撕裂模分析中，所研究扰动共振面近旁薄�
 growth-rate	zh	线性模振幅按 A(t)=A₀exp(γt) 增长时的系数 γ，量纲为时间的倒数，不是时间常数；撕裂模的增长率由渐近匹配得到的色散关系给出。	FITZPATRICK-tearing-book
 mode-locking	zh	转动的磁岛链停止转动的过程，即其在实验室系中变为静止的过程。	FITZPATRICK-tearing-book
 rotation-braking	zh	等离子体转动（尤其是有理面处的转动）减速的过程（本书所论情形中由导体壁涡流产生的电磁制动矩驱动，并与黏性恢复力矩相抗衡）。	FITZPATRICK-tearing-book
+data-card	zh	MCNP 输入文件中以卡名开头的输入单元，用于指定源、计数、材料等，如 SDEF、SI、SP、F 卡。	corpus:term-candidates-report-2026-12-14
+data-card	en	An input unit in an MCNP input file beginning with a card name (SDEF, SI, SP, F, ...) that specifies sources, tallies or materials.	corpus:term-candidates-report-2026-12-14
+shield-block	zh	构成屏蔽体的块状构件，用于衰减中子与伽马射线；与外屏蔽模块（shield block module）不是同一概念。	corpus:term-candidates-report-2026-12-14
+shield-block	en	A block-shaped component of a shield assembly that attenuates neutrons and gamma rays; distinct from a shield block module.	corpus:term-candidates-report-2026-12-14
+specular-reflecting-surface	zh	按镜面反射律描述的理想反射面，反射角等于入射角；与漫反射面相对。	corpus:term-candidates-report-2026-12-14
+specular-reflecting-surface	en	An ideal reflecting surface obeying the law of specular reflection, with angle of reflection equal to angle of incidence; opposed to a diffuse surface.	corpus:term-candidates-report-2026-12-14
+neutron-emission-tomography	zh	由多个视线方向的中子探测数据反演等离子体中子发射二维分布的重建方法。	corpus:term-candidates-report-2026-12-14
+neutron-emission-tomography	en	A tomographic reconstruction of the two-dimensional neutron emissivity profile of a plasma from line-integrated neutron measurements along multiple sightlines.	corpus:term-candidates-report-2026-12-14
+sector-truncation-artifact	zh	在扇区（部分环向或轴向）计算模型中，因截断边界而非物理原因引入的误差或伪影。	corpus:term-candidates-report-2026-12-14
+sector-truncation-artifact	en	An error or artifact introduced by the truncated boundary of a sector (partial toroidal or axial) computational model rather than by physics.	corpus:term-candidates-report-2026-12-14
+stochastic-orbit	zh	磁扰动使原本规则的运动轨道随机化后形成的轨道，用于描述扰动场中的输运。	corpus:term-candidates-report-2026-12-14
+stochastic-orbit	en	An orbit randomized by magnetic perturbations, used to describe transport in perturbed fields.	corpus:term-candidates-report-2026-12-14
+saturation-areal-density	en	Upper bound on the areal density of the wall boron film inventory that can take part in the fuel cycle. This is an engineering inventory capacity, NOT a thermodynamic saturation value, and no hard cross-material value exists. Typical engineering range 1e21-1e22 B/m^2 with 5e21 as first choice; a bare-metal near-surface mixed layer alone would take 1e20-1e21 and must not be combined with the total film inventory.	corpus:pbfc-core-params-py
+saturation-areal-density	zh	可参与燃料循环的硼膜库存面密度上限。属工程质量容量，不是热力学饱和值；不存在跨材料通用硬饱和值。工程推荐区间 1×10^21–1×10^22 B/m²，首选 5×10^21；若只模拟裸金属近表面混合层应取 1×10^20–1×10^21，不可与总膜库存混用。	corpus:pbfc-core-params-py
+calibration-shot	en	A single discharge belonging to the set of shots used to calibrate model parameters, as opposed to the blind-test shots excluded from calibration.	corpus
+calibration-shot	zh	用于标定模型参数的那一组放电炮次中的单炮，与不参与标定的盲测炮相对。	corpus
+nuclide-particle-balance	en	Item-by-item accounting closure of the production, depletion and inventory of each nuclide in the fuel cycle. It does not assert conservation of total particle number: the net p+11B->3alpha reaction changes the nucleus count from 2 to 3.	corpus
+nuclide-particle-balance	zh	燃料循环中对各核素由反应产生、消耗与壁储库库存逐项对账并使其残差闭合的做法；属账目校验，不宣称任何守恒律。	corpus
+wet-bypass	en	Bypass release scenario in which liquid coolant bypasses the normal containment barrier and is released directly; distinct from maintenance bypass and operational bypass (system configurations).	corpus
+wet-bypass	zh	含液态冷却剂的旁路释放情景：冷却剂绕过正常屏障直接释放。与维修旁路、运行旁路（系统配置）不是同一概念。	corpus
+integral-dose	en	Integral absorbed dose: the absorbed dose integrated over mass, ∫D dm, with unit Gy·kg (equivalent to J). Not the same quantity as committed dose or time-integrated dose.	corpus
+integral-dose	zh	吸收剂量对质量的积分 ∫D dm，单位 Gy·kg（等价于 J）；与待积剂量、时间积分剂量不是同一个量。	corpus
+latent-failure	en	A failure that already exists in a component or system but has not yet been triggered into an observable malfunction.	corpus
+latent-failure	zh	已存在于部件或系统中、但尚未被触发显现的失效。	corpus
+activated-failure	en	A failure that has been triggered and has resulted in loss of function.	corpus
+activated-failure	zh	已被触发并导致功能丧失的失效。	corpus
+rprs	en	Preliminary Safety Report (Rapport Préliminaire de Sûreté), an ITER safety analysis report.	corpus
+rprs	zh	初步安全报告（ITER 安全分析报告类文件）。	corpus
+ppi	en	Particular Intervention Plan: the off-site emergency plan for a French nuclear facility, prepared and approved by the prefect of the department.	corpus
+ppi	zh	场外专门干预计划：法国核设施的场外应急预案，由设施所在省省长制定并批准。	corpus

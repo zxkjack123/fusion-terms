@@ -66,6 +66,7 @@ Q反应值	Q值	deprecated	zh	internal:dict-improvements
 REBCO磁带	稀土钡铜氧化物	forbidden	zh	误译tape：正确为 REBCO带材
 REBCO胶带	稀土钡铜氧化物	forbidden	zh	误译tape：正确为 REBCO带材
 RFX改进型	RFX-mod	forbidden	zh	误译mod(装置名应保留 RFX-mod)
+SDR	SDDR	forbidden	abbr	缩略缺失：SDDR 为 shutdown dose rate，勿省作 SDR（2026-12-15）
 SiC/SiC复合物	碳化硅复合材料	deprecated	zh	非标准：应为 碳化硅复合材料
 T retention	tritium retention	deprecated	en	shorthand: use full term
 TAE技术	TAE Technologies	forbidden	zh	误译Technologies(应保留英文)：正确为 TAE Technologies
@@ -265,6 +266,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 偏滤器圆顶	偏滤器穹顶	forbidden	zh	误译dome：正确为 偏滤器穹顶
 偏滤器替代	偏滤器更换	deprecated	zh	非标准(更换≠替代)：应为 偏滤器更换
 偏滤器替换	偏滤器更换	deprecated	zh	非标准：应为 偏滤器更换
+偏滤器构型	偏滤器位形	deprecated	zh	非标准：GB/T-4960.9 定名为 偏滤器位形；机械几何宜用 偏滤器结构(divertor-arrangement)。2026-12-14 中文文献调查：5 篇原中文文献全用 位形，构型 0 篇
 偏滤器泵抽	偏滤器抽气	deprecated	zh	非标准：应为 偏滤器抽气
 偏滤器泵浦	偏滤器抽气	forbidden	zh	误译pumping(光学义泵浦≠抽气)：正确为 偏滤器抽气
 偏滤器泵送	偏滤器抽气	forbidden	zh	误译pumping(抽气≠泵送)：正确为 偏滤器抽气
@@ -276,11 +278,11 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 偏滤器障板	偏滤器挡板	forbidden	zh	误译baffle：正确为 偏滤器挡板
 偏转器	偏滤器	forbidden	zh	误译divert：正确为 偏滤器
 偏转器腿	偏滤器腿	forbidden	zh	误译divertor(偏滤器≠偏转器)：正确为 偏滤器腿
-停堆剂量率值	停堆剂量率	deprecated	zh	internal:dict-improvements
-停机剂量率	停堆剂量率	forbidden	zh	误译shutdown：聚变应为 停堆剂量率
+停堆剂量率值	停机剂量率	deprecated	zh	internal:dict-improvements
 储存能	等离子体储能	forbidden	zh	internal:dict-improvements
 储能值	等离子体储能	deprecated	zh	internal:dict-improvements
 元件寿命	部件寿命	deprecated	zh	internal:dict-improvements
+兆安级球形托卡马克升级版	MAST-U	deprecated	zh	装置名不译：全称直译，判废（2026-12-02 政策裁决）
 先进分流器概念	先进偏滤器概念	forbidden	zh	误译divertor(偏滤器≠分流器)：正确为 先进偏滤器概念
 光子传输	光子输运	forbidden	zh	误译transport(输运≠传输)：正确为 光子输运
 光子吸收剂量	光子剂量	deprecated	zh	internal:dict-improvements
@@ -306,7 +308,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 兰金循环	朗肯循环	forbidden	zh	音译错：正确为 朗肯循环
 共同沉积	共沉积	deprecated	zh	啰嗦：应为 共沉积
 共沉淀	共沉积	forbidden	zh	误译(沉淀≠沉积,化学义)：正确为 共沉积
-关机剂量率	停堆剂量率	forbidden	zh	误译shutdown：聚变应为 停堆剂量率
+关机剂量率	停机剂量率	forbidden	zh	误译shutdown：聚变应为 停机剂量率
 关节吊臂	铰接臂	forbidden	zh	误译articulated：正确为 铰接臂
 关节电阻	接头电阻	forbidden	zh	误译joint：正确为 接头电阻
 关键平衡	临界平衡	forbidden	zh	误译critical：正确为 临界平衡
@@ -364,9 +366,11 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 净输出电功率	净电功率	deprecated	zh	internal:dict-improvements
 准对称恒星器	准对称仿星器	forbidden	zh	恒星器=literal translation, wrong
 准等动态	准等动力	forbidden	zh	误译：正确为 准等动力
+准连续排灰	准连续排出	deprecated	zh	源语料写法，非标准：应为 准连续排出
 减活化	低活化	forbidden	zh	非标准译法：正确为 低活化
 减速时间	滑脱时间	forbidden	zh	误译slowing-down：正确为 滑脱时间
 凯马克斯	KMAX	forbidden	zh	AI transliteration of device token
+出生能量	初始能量	deprecated	zh	源语料写法，非标准：应为 初始能量
 分布刚度	剖面刚性	forbidden	zh	误译profile：正确为 剖面刚性
 分流器	偏滤器	forbidden	zh	误译divert：正确为 偏滤器
 分流器抽气	偏滤器抽气	forbidden	zh	误译divertor(偏滤器≠分流器)：正确为 偏滤器抽气
@@ -631,7 +635,6 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 完全非电感运行	完全非感应运行	forbidden	zh	误译inductive：正确为 完全非感应运行
 宏观截面值	宏观截面	deprecated	zh	internal:dict-improvements
 定期维护	计划维护	forbidden	zh	误译scheduled(计划≠定期)：正确为 计划维护
-定标律	约束标度律	deprecated	zh	非标准：应为 标度律/约束标度律
 实际时间控制	实时控制	forbidden	zh	误译real-time：正确为 实时控制
 容器内LOCA	真空室内失冷事故	forbidden	zh	误译vessel：正确为 真空室内失冷事故
 容器外LOCA	真空室外失冷事故	forbidden	zh	误译vessel：正确为 真空室外失冷事故
@@ -652,7 +655,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 封闭	磁约束	forbidden	zh	误译confinement：正确为 约束
 封闭分流器	封闭偏滤器	forbidden	zh	误译divertor：正确为 封闭偏滤器
 封闭时间	能量约束时间	forbidden	zh	误译confinement(约束≠封闭)：正确为 能量约束时间
-封闭标度律	约束标度律	forbidden	zh	误译confinement：正确为 约束标度律
+封闭标度律	约束定标律	forbidden	zh	误译confinement：正确为 约束定标律
 射线损伤	辐照损伤	deprecated	zh	非标准：应为 辐照损伤
 少数派加热	少数粒子加热	forbidden	zh	误译minority：正确为 少数粒子加热
 少量加热	少数粒子加热	forbidden	zh	误译minority：正确为 少数粒子加热
@@ -790,8 +793,8 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 打击板	偏滤器靶板	forbidden	zh	非标准：聚变应为 靶板/偏滤器靶板
 托克马克	托卡马克	forbidden	zh	音译变体：正确为 托卡马克
 托克马科	托卡马克	forbidden	zh	音译变体：正确为 托卡马克
-托姆逊散射	Thomson scattering	forbidden	zh	音译错：正确为 汤姆逊散射
-托马斯散射	Thomson scattering	forbidden	zh	音译错：正确为 汤姆逊散射
+托姆逊散射	汤姆逊散射	forbidden	zh	音译错：正确为 汤姆逊散射
+托马斯散射	汤姆逊散射	forbidden	zh	音译错：正确为 汤姆逊散射
 扣留	燃料滞留	forbidden	zh	误译retention：正确为 滞留
 执照	许可证	forbidden	zh	误译licensing：正确为 许可证
 扩张节	膨胀节	forbidden	zh	误译expansion(膨胀≠扩张)：正确为 膨胀节
@@ -860,6 +863,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 数据驱动调控	数据驱动控制	forbidden	zh	误译control：正确为 数据驱动控制
 整体Alfvén本征模	全局Alfvén本征模	forbidden	zh	误译global(全局≠整体)：正确为 全局Alfvén本征模
 整体投运	综合调试	forbidden	zh	误译commissioning：正确为 综合调试
+整步	节律控制	deprecated	zh	源语料写法，非标准：应为 节律控制
 斑点传输	团块输运	forbidden	zh	误译blob+transport：正确为 团块输运
 断裂强度	断裂韧性	forbidden	zh	误译toughness(韧性≠强度)：正确为 断裂韧性
 断裂韧度	断裂韧性	deprecated	zh	非推荐：应为 断裂韧性
@@ -917,6 +921,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 有效的剂量	有效剂量	forbidden	zh	语法错：正确为 有效剂量
 有限元素方法	有限元方法	forbidden	zh	误译element(元≠元素)：正确为 有限元方法
 有限容积法	有限体积法	deprecated	zh	非标准(体积≠容积)：应为 有限体积法
+有限拉莫尔半径	有限拉莫尔半径效应	deprecated	zh	源语料写法，非标准：应为 有限拉莫尔半径效应
 朗金循环	朗肯循环	forbidden	zh	音译错：正确为 朗肯循环
 本底压力	本底气压	deprecated	zh	internal:dict-improvements
 机器学习中断预测	机器学习破裂预测	forbidden	zh	误译disruption：正确为 机器学习破裂预测
@@ -953,7 +958,9 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 柔软X射线	软X射线	forbidden	zh	误译soft(物理义)：正确为 软X射线
 查比冲击	夏比冲击	forbidden	zh	译名错(Charpy=夏比≠查比)：正确为 夏比冲击
 标准化成本	平准化成本	forbidden	zh	误译levelized：正确为 平准化成本
-标度率	约束标度律	forbidden	zh	误译law(律≠率)：正确为 标度律
+标定率	约束定标律	forbidden	zh	用户裁决：标定率为错误写法；正确为 约束定标律
+标度律	约束定标律	forbidden	zh	用户裁决：统一使用定标律；正确为 约束定标律（GB/T 正式专名除外）
+标度率	约束定标律	forbidden	zh	用户裁决：标度率为错误写法；正确为 约束定标律
 核加热	核热	deprecated	zh	啰嗦：应为 核热
 核反应函数	核响应函数	forbidden	zh	误译response≠reaction：正确为 核响应函数
 核发热	核热	deprecated	zh	internal:dict-improvements
@@ -961,6 +968,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 核废料	放射性废物	deprecated	zh	应使用"放射性废物"或具体分类
 核数据图书馆	核数据库	forbidden	zh	误译library：正确为 核数据库
 核素产额	核素存量	deprecated	zh	误译inventory(存量≠产额)：正确为 核素存量
+核素守恒闭合	粒子平衡	deprecated	zh	初稿用语，语义重复(守恒+闭合)；改为 核素收支闭合
 核裂变产率	裂变产额	forbidden	zh	误译yield(产额≠产率)：正确为 裂变产额
 核转变	嬗变	forbidden	zh	非标准：正确为 嬗变
 格拉德-沙弗拉诺夫方程	Grad-Shafranov方程	forbidden	zh	误音译人名：正确保留 Grad-Shafranov方程
@@ -1105,8 +1113,8 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 水泡	起泡	forbidden	zh	误译blistering：正确为 起泡
 水脱氚系统	水除氚系统	deprecated	zh	非标准变体：应为 水除氚系统
 汇聚比	收敛比	forbidden	zh	误译convergence：正确为 收敛比
-汤姆森散射	Thomson scattering	deprecated	zh	音译变体：应为 汤姆逊散射
-汤普逊散射	Thomson scattering	forbidden	zh	音译错(Thompson≠Thomson)：正确为 汤姆逊散射
+汤姆森散射	汤姆逊散射	deprecated	zh	音译变体：应为 汤姆逊散射
+汤普逊散射	汤姆逊散射	forbidden	zh	音译错(Thompson≠Thomson)：正确为 汤姆逊散射
 沉淀	沉积	forbidden	zh	误混化学义：正确为 沉积
 沙弗拉诺夫偏移	沙弗拉诺夫位移	forbidden	zh	误译shift：正确为 沙弗拉诺夫位移
 沾湿面积	湿润面积	forbidden	zh	误译wetted(湿润≠沾湿)：正确为 湿润面积
@@ -1174,6 +1182,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 混合物质	混合材料	forbidden	zh	误译material(材料≠物质)：正确为 混合材料
 清洗气	吹扫气	forbidden	zh	误译purge：正确为 吹扫气
 清点	计数统计	forbidden	zh	误译tallying：正确为 计数统计
+清解	清洁解控	deprecated	zh	截断缩略：应为 清洁解控（2026-12-10 用户裁定 P5）
 清除指数	清洁解控指数	forbidden	zh	误译clearance：正确为 清洁解控指数
 渗入	渗透	deprecated	zh	非标准：应为 渗透
 渗透降低系数	渗透降低因子	deprecated	zh	internal:dict-improvements
@@ -1207,6 +1216,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 激光等离子交互	激光等离子体相互作用	forbidden	zh	缺字+非标准：正确为 激光等离子体相互作用
 激光等离子体交互作用	激光等离子体相互作用	forbidden	zh	误译interaction：正确为 激光等离子体相互作用
 激光能量余额	激光能量平衡	forbidden	zh	误用财务义balance：正确为 激光能量平衡
+激光诱导解吸光谱	激光诱导脱附光谱	deprecated	zh	非标准：2026-12-10 用户裁定 P1 统一到「脱附」，应为 激光诱导脱附光谱
 激光驱动融合	激光驱动聚变	forbidden	zh	误译fusion：正确为 激光驱动聚变
 激活产物	活化产物	forbidden	zh	误译activation：核物理应为 活化产物
 激活作用	活化	forbidden	zh	AI误译activation(活化≠激活作用,生物义)：正确为 活化
@@ -1297,6 +1307,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 熔坑	熔化层	forbidden	zh	误译(pit≠layer)：正确为 熔化层
 熔池	熔化层	deprecated	zh	非标准(pool≠layer)：应为 熔化层
 熔融损伤	熔化损伤	deprecated	zh	非推荐：应为 熔化损伤
+熟炮	标定炮	forbidden	zh	内部俗称，未表达"用于标定"；2026-12-14 用户裁决为禁止说法，正写为 标定炮
 燃尽率	燃烧份额	forbidden	zh	误译：正确为 燃烧份额
 燃料保留	燃料滞留	forbidden	zh	误译retention：正确为 燃料滞留
 燃料周期	燃料循环	forbidden	zh	误译cycle(循环≠周期)：正确为 燃料循环
@@ -1506,6 +1517,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 离子温度值	离子温度	deprecated	zh	internal:dict-improvements
 离子温度梯度模式	离子温度梯度模	deprecated	zh	非标准：应为 离子温度梯度模
 离子环回共振加热	离子回旋共振加热	forbidden	zh	误译cyclotron：正确为 离子回旋共振加热
+离子集体汤姆孙散射	集体汤姆逊散射	deprecated	zh	源语料写法，非标准：应为 集体汤姆逊散射
 离靶	等离子体脱靶	deprecated	zh	非标准：应为 脱靶
 私密通量域	私有磁通区	forbidden	zh	误译：正确为 私有磁通区
 私通量区	私有磁通区	forbidden	zh	误译flux：正确为 私有磁通区
@@ -1529,9 +1541,10 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 穿透	渗透	forbidden	zh	误译permeation(渗透≠穿透)：正确为 渗透
 竖直位移事件	垂直位移事件	deprecated	zh	非标准：应为 垂直位移事件
 竖直稳定性	垂直稳定性	forbidden	zh	误译vertical(垂直≠竖直)：正确为 垂直稳定性
-端口堵头	窗口模块	forbidden	zh	误译plug：正确为 窗口模块
-端口塞	窗口模块	forbidden	zh	误译plug：正确为 窗口模块
-端口插头	窗口模块	forbidden	zh	误译plug：正确为 窗口模块
+端口堵头	窗口插件	forbidden	zh	误译plug：正确为 窗口插件
+端口塞	窗口插件	forbidden	zh	误译plug：正确为 窗口插件
+端口插件	窗口插件	forbidden	zh	GB/T-4960.9 原文用语；2026-12-15 用户裁决不采用，正名为 窗口插件/port plug
+端口插头	窗口插件	forbidden	zh	误译plug：正确为 窗口插件
 第N种	第N台堆	forbidden	zh	误译：正确为 第N台堆
 第一同类	首台堆	forbidden	zh	误译：正确为 首台堆
 第一墙	第一壁	forbidden	zh	AI误译wall(壁≠墙)：正确为 第一壁
@@ -1604,10 +1617,12 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 粒子内胞法	粒子网格法	forbidden	zh	误译in-cell：正确为 粒子网格法
 粒子反射率	粒子反射系数	forbidden	zh	误译coefficient(系数≠率)：正确为 粒子反射系数
 粒子反弹系数	粒子反射系数	forbidden	zh	误译reflection(反射≠反弹)：正确为 粒子反射系数
+粒子守恒	粒子平衡	deprecated	zh	甲方用语。对象不明：核素不守恒，且 p+11B→3alpha 净反应核数 2→3；正式文本用 核素收支闭合
 粒子封闭时间	粒子约束时间	forbidden	zh	误译confinement：正确为 粒子约束时间
 粒子挤压	粒子箍缩	forbidden	zh	误译pinch(箍缩≠挤压)：正确为 粒子箍缩
 粒子捏缩	粒子箍缩	forbidden	zh	误译pinch(箍缩≠捏缩)：正确为 粒子箍缩
 粒子收缩	粒子箍缩	forbidden	zh	误译pinch(箍缩≠收缩)：正确为 粒子箍缩
+粒子数守恒	粒子平衡	deprecated	zh	仅适用于连续性方程/数值格式；用于本反应链会错误暗示总核数恒定
 粒子池法	粒子网格法	forbidden	zh	误译：正确为 粒子网格法
 粒子限制时间	粒子约束时间	forbidden	zh	误译confinement：正确为 粒子约束时间
 粗侵蚀	总侵蚀	forbidden	zh	误译gross(总≠粗)：正确为 总侵蚀
@@ -1636,7 +1651,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 约束屏障	包容屏障	forbidden	zh	误译confinement：安全语境应为 包容屏障
 约束改善因子	H因子	deprecated	zh	非标准(改善→增强)：应为 H因子/约束增强因子
 约束时间	能量约束时间	deprecated	zh	歧义(缺'能量')：应为 能量约束时间
-约束缩放律	约束标度律	forbidden	zh	误译scaling：正确为 约束标度律
+约束缩放律	约束定标律	forbidden	zh	误译scaling：正确为 约束定标律
 级联伤害	级联损伤	forbidden	zh	误译damage：正确为 级联损伤
 级联破坏	级联损伤	forbidden	zh	误译damage(损伤≠破坏)：正确为 级联损伤
 纯侵蚀	净侵蚀	forbidden	zh	误译net(净≠纯)：正确为 净侵蚀
@@ -1710,6 +1725,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 能量封闭时间	能量约束时间	forbidden	zh	误译confinement：正确为 能量约束时间
 能量弥散谱	能谱分析	forbidden	zh	误译dispersive(色散≠弥散)：正确为 能谱分析
 能量粒子	高能粒子	forbidden	zh	误译energetic：正确为 高能粒子
+能量约束时间标度律	能量约束时间定标律	forbidden	zh	与 GB/T-4960.9 定名不一致：正写为 能量约束时间定标律（2026-12-14 用户裁决）
 能量色散谱	能谱分析	deprecated	zh	非标准(能谱≠能量色散谱)：应为 能谱分析
 能量限制时间	能量约束时间	forbidden	zh	误译confinement：正确为 能量约束时间
 脆性化	脆化	forbidden	zh	误译embrittlement(脆化≠脆性化)：正确为 脆化
@@ -1872,6 +1888,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 转移学习	迁移学习	forbidden	zh	AI误译transfer(迁移≠转移)：正确为 迁移学习
 软X光	软X射线	deprecated	zh	非标准(X射线≠X光)：应为 软X射线
 软X线	软X射线	deprecated	zh	非标准(X射线≠X线)：应为 软X射线
+轴对称偏滤器实验装置升级版	ASDEX Upgrade	deprecated	zh	装置名不译：全称直译，判废（2026-12-02 政策裁决）
 轻氢	氕	deprecated	zh	非标准：应为 氕
 辅助功率	厂用电	forbidden	zh	误译：正确为 厂用电
 辅助回路	二回路	forbidden	zh	误译secondary：正确为 二回路
@@ -1921,6 +1938,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 边缘定域模	边缘局域模	deprecated	zh	非标准：应为 边缘局域模
 边缘局部化模式	边缘局域模	forbidden	zh	误译：正确为 边缘局域模
 边缘局部模	边缘局域模	forbidden	zh	误译：正确为 边缘局域模
+边缘谐振荡	边缘谐波振荡	deprecated	zh	源语料写法，非标准：应为 边缘谐波振荡
 边缘输运屏障	边缘输运垒	forbidden	zh	误译barrier：正确为 边缘输运垒
 过夜资本成本	隔夜建设成本	forbidden	zh	误译overnight：正确为 隔夜建设成本
 运动Stark效应	运动斯塔克效应	deprecated	zh	非标准：应为 运动斯塔克效应
@@ -2011,6 +2029,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 铰链臂	铰接臂	forbidden	zh	误译articulated：正确为 铰接臂
 锁定模	锁模	forbidden	zh	误译locked：正确为 锁模
 锁定模式	锁模	forbidden	zh	误译：聚变应为 锁模
+锁模不稳定性	锁模	deprecated	zh	撕裂模书语料 0 次，未见用例；且「不稳定性」与「锁定后的状态」是否同义未证，暂缓获准
 锁模式	锁模	deprecated	zh	非标准：应为 锁模
 锂墙	锂壁	forbidden	zh	误译wall：正确为 锂壁
 锂涂层	锂化	deprecated	zh	非标准(coating→涂覆≠涂层)：应为 锂化
@@ -2074,6 +2093,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 隔夜成本值	隔夜成本	deprecated	zh	internal:dict-improvements
 隔热材料	绝缘材料	forbidden	zh	误译insulation：正确为 绝缘材料
 集体剂量值	集体剂量	deprecated	zh	internal:dict-improvements
+集体汤姆孙散射	集体汤姆逊散射	deprecated	zh	源语料写法，非标准：应为 集体汤姆逊散射
 集合剂量	集体剂量	forbidden	zh	误译collective(集体≠集合)：正确为 集体剂量
 集成模型	集成建模	forbidden	zh	误译modeling(动词义)：正确为 集成建模
 集成调试	综合调试	deprecated	zh	非标准：应为 综合调试
@@ -2084,8 +2104,10 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 静电封闭	静电约束	forbidden	zh	误译confinement：正确为 静电约束
 静电限制	静电约束	forbidden	zh	误译confinement：正确为 静电约束
 非中子聚变	无中子聚变	forbidden	zh	误译aneutronic：正确为 无中子聚变
+非圆三角度诱导阿尔芬本征模	非圆三角形变诱导阿尔芬本征模	deprecated	zh	源语料写法，非标准：应为 非圆三角形变诱导阿尔芬本征模
 非热等离子体	非热平衡等离子体	deprecated	zh	漏'平衡'：应为 非热平衡等离子体
 非电感运行	非感应运行	forbidden	zh	误译inductive：正确为 非感应运行
+非相干汤姆孙散射	汤姆逊散射	deprecated	zh	源语料写法，用字非标准（汤姆孙→汤姆逊）
 非线性联接	非线性耦合	forbidden	zh	误译coupling：正确为 非线性耦合
 非线性联结	非线性耦合	forbidden	zh	误译coupling：正确为 非线性耦合
 面对等离子体材料	面向等离子体材料	forbidden	zh	误译facing：正确为 面向等离子体材料
@@ -2101,6 +2123,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 韧脆转换温度	韧脆转变温度	deprecated	zh	非标准(转变≠转换)：应为 韧脆转变温度
 韧脆过渡温度	韧脆转变温度	deprecated	zh	internal:dict-improvements
 韩国之星	KSTAR	forbidden	zh	误译(装置名应保留 KSTAR)
+韩国超导托卡马克先进研究装置	KSTAR	deprecated	zh	装置名不译：全称直译，判废（2026-12-02 政策裁决）
 预备安全分析报告	初步安全分析报告	forbidden	zh	误译preliminary：正确为 初步安全分析报告
 预定维护	计划维护	forbidden	zh	误译scheduled：正确为 计划维护
 预护套	预鞘	forbidden	zh	误译sheath：正确为 预鞘

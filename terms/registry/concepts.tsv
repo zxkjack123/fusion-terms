@@ -6,7 +6,7 @@ iter	device		ITER	ITER	active	International Thermonuclear Experimental Reactor	c
 east	device		EAST	EAST	active	Experimental Advanced Superconducting Tokamak	corpus
 tokamak	concept	托卡马克	tokamak		active	Core device concept	corpus
 neutral-beam-injection	method		neutral beam injection	NBI	active	Heating/current drive method (concept-level name is a phrase)	corpus
-thomson-scattering	diagnostic		Thomson scattering		active	Diagnostic method (concept-level name is a phrase)	corpus
+thomson-scattering	diagnostic	汤姆逊散射	Thomson scattering		active	Diagnostic method (concept-level name is a phrase)	corpus
 tritium-retention	metric	氚滞留	tritium retention		active	Key safety/material metric	corpus
 q95	metric		q95		active	Safety factor at 95% poloidal flux	corpus
 beta-n	metric		beta_N		active	Normalized beta (ASCII preferred here; can alias to β_N)	corpus
@@ -286,7 +286,7 @@ neutron-wall-loading	metric	中子壁负荷	neutron wall loading		active	Neutron
 dpa	metric	离位损伤	displacement per atom	dpa	active	Irradiation damage metric for structural materials	corpus
 transmutation	concept	嬗变	transmutation		active	Nuclear transformation of elements under irradiation	corpus
 activation-analysis	method	活化分析	activation analysis		active	Calculation/measurement of induced radioactivity	corpus
-shutdown-dose-rate	metric	停堆剂量率	shutdown dose rate	SDDR	active	Contact/distance dose rate after reactor shutdown	corpus
+shutdown-dose-rate	metric	停机剂量率	shutdown dose rate	SDDR	active	Contact/distance dose rate after reactor shutdown；2026-12-15 用户裁决 preferred_zh=停机剂量率	corpus
 neutron-source	device	中子源	neutron source		active	14 MeV neutron source for fusion materials testing	corpus
 ifmif	device	国际聚变材料辐照装置	IFMIF	IFMIF	active	International Fusion Materials Irradiation Facility	corpus
 dones	device	DONES中子源装置	DONES		active	DEMO-Oriented Neutron Source (IFMIF successor in EU)	corpus
@@ -622,7 +622,7 @@ neutronics	concept	中子学	neutronics		active	Study of neutron transport, shie
 thermal-hydraulics	concept	热工水力	thermal hydraulics		active	Analysis of heat transfer and fluid flow in fusion cooling systems	corpus
 halo-current	concept	晕电流	halo current		active	Current flowing through SOL and vessel structures during disruptions	corpus
 eddy-current	concept	涡流	eddy current		active	Induced current in conducting structures from transient magnetic field changes	corpus
-port-plug	system	窗口模块	port plug		active	Integrated assembly inserted into vacuum vessel port for diagnostics or heating	corpus
+port-plug	system	窗口插件	port plug		active	Integrated assembly inserted into vacuum vessel port for diagnostics or heating；2026-12-15 用户裁决 preferred_zh=窗口插件	corpus
 equatorial-port	system	赤道窗口	equatorial port		active	Vacuum vessel port at the midplane for major system access	corpus
 cryopump	device	低温泵	cryopump		active	Vacuum pump using cryogenic surfaces to capture gas molecules	corpus
 blanket-module	system	包层模块	blanket module		active	Replaceable blanket unit for tritium breeding and neutron shielding	corpus
@@ -761,7 +761,7 @@ diamagnetic-drift	concept	抗磁漂移	diamagnetic drift		active	Fluid drift dri
 orbit-loss	concept	轨道损失	orbit loss		active	Fast ion loss due to large orbit width exceeding confinement	corpus
 prompt-loss	concept	瞬时损失	prompt loss		active	Fast ion loss on first orbit after birth	corpus
 # ==== Batch 29: Confinement Scaling & Performance Metrics ====
-confinement-scaling	concept	约束标度律	confinement scaling law		active	Empirical scaling law for energy confinement time	corpus
+confinement-scaling	concept	约束定标律	confinement scaling law		active	Empirical scaling law for energy confinement time	corpus
 h-factor	metric	H因子	H-factor		active	Confinement quality factor tau_E / tau_scaling	corpus
 troyon-limit	metric	Troyon极限	Troyon limit		active	MHD stability limit on normalized beta_N	corpus
 greenwald-fraction	metric	Greenwald份额	Greenwald fraction		active	Ratio of line-averaged density to Greenwald density	corpus
@@ -2893,7 +2893,7 @@ iter-units-of-account	nuclear-fusion	ITER记账单位	ITER units of account	IUA	
 international-tokamak-reactor	nuclear-fusion	国际托卡马克反应堆	International Tokamak Reactor	INTOR	active		GB/T-4960.9
 mockup	nuclear-fusion	样块	mockup		active		GB/T-4960.9
 model-coil	nuclear-fusion	模型线圈	model coil		active		GB/T-4960.9
-port-plugs	nuclear-fusion	端口插件	port plugs		active		GB/T-4960.9
+port-plugs	nuclear-fusion	端口插件	port plugs		deprecated	2026-12-15 用户裁决：并入 port-plug，正名 窗口插件/port plug；GB/T-4960.9 原文仍作 端口插件	GB/T-4960.9
 remote-handling-class	nuclear-fusion	远程操作等级	remote handling class		active		GB/T-4960.9
 safety-system-support-feature	nuclear-fusion	安全系统支撑设施	safety system support feature		active		GB/T-4960.9
 scheduled-down-time	nuclear-fusion	计划内停堆时间	scheduled down time		active		GB/T-4960.9
@@ -3464,7 +3464,7 @@ krypton	material	氪	krypton		active		corpus
 turbulent-fluctuations	concept	湍流涨落	turbulent fluctuations		active		corpus
 laser-induced-breakdown-spectroscopy	diagnostic	激光诱导击穿光谱	laser-induced breakdown spectroscopy	LIBS	active	语料（src/sec05_ep_diagnostics.txt:3350-3353）仅说明其用于评价 PFC 质量与表面成分，未展开击穿机制；定义中的机制部分取自术语本身（breakdown spectroscopy），未经语料确认	corpus
 laser-induced-fluorescence	diagnostic	激光诱导荧光	laser-induced fluorescence	LIF	active		corpus
-laser-induced-desorption-spectroscopy	diagnostic	激光诱导解吸光谱	laser-induced desorption spectroscopy	LIDS	active	语料（src/sec05_ep_diagnostics.txt:3350-3353）仅说明其用于评价 PFC 质量与表面成分，未展开解吸机制；定义中的机制部分取自术语本身（desorption spectroscopy），未经语料确认	corpus
+laser-induced-desorption-spectroscopy	diagnostic	激光诱导脱附光谱	laser-induced desorption spectroscopy	LIDS	active	语料（src/sec05_ep_diagnostics.txt:3350-3353）仅说明其用于评价 PFC 质量与表面成分，未展开解吸机制；定义中的机制部分取自术语本身（desorption spectroscopy），未经语料确认	corpus
 thermo-mechanical-limits	limit	热机械极限	thermo-mechanical limits		active		corpus
 melt-layer-motion	concept	熔融层运动	melt layer motion		active		corpus
 burn-dynamics	concept	燃烧动力学	burn dynamics		active		corpus
@@ -3546,3 +3546,18 @@ outer-region	concept	外区	outer region		active		FITZPATRICK-tearing-book
 growth-rate	metric	增长率	growth rate		active		FITZPATRICK-tearing-book
 mode-locking	concept	模锁定	mode locking		active	本书译文用「锁模」这一个词同时承载 mode locking（过程）与 locked mode（状态）：按英中块对齐，mode locking 的 16 块里 8 块译「锁模」、3 块译「模锁定」；locked mode 的 6 块里 5 块译「锁模」、0 块「模锁定」。两个概念必须分指，故本概念取「模锁定」，「锁模」留给 locked-mode	FITZPATRICK-tearing-book
 rotation-braking	concept	转动制动	rotation braking		active		FITZPATRICK-tearing-book
+data-card	concept	数据卡	data card		active	MCNP 输入文件的卡类（SDEF/SI/SP/F 等）；A 档 #135，2026-12-15 纳入	corpus
+shield-block	device	屏蔽块	shield block		active	屏蔽体构件；与 shield-block-module（ITER 外屏蔽模块）非同一概念；A 档 #138，2026-12-15 纳入	corpus
+specular-reflecting-surface	concept	镜面反射面	specular reflecting surface		active	按镜面反射律描述的理想反射面，与漫反射面相对；A 档 #146，2026-12-15 纳入	corpus
+neutron-emission-tomography	diagnostic	聚变中子发射层析	neutron emission tomography		active	由多道中子探测反演等离子体中子发射二维分布；与 NES（中子发射谱学）不同；A 档 #155，2026-12-15 纳入	corpus
+sector-truncation-artifact	effect	扇区截断伪影	sector truncation artifact		active	扇区模型轴向/环向截断引入的伪影；语料原表述「周期模型截断导致的伪影」；A 档 #163，2026-12-15 纳入	corpus
+stochastic-orbit	concept	随机轨道	stochastic orbit		active	磁扰动引起的随机化轨道；与 stochastic-analysis/stochastic-effect（辐射防护随机效应）无关；A 档 #164，2026-12-15 纳入	corpus
+saturation-areal-density	metric	饱和面密度	saturation areal density	Σsat	active	可参与循环的硼膜库存上限（非热力学饱和值，无跨材料硬饱和值）；工程首选 5e21 B/m²，区间 1e21-1e22。见 core/params.py:370-391	pB-Fuel-Cycle
+calibration-shot	concept	标定炮	calibration shot		active	用于标定模型参数的那一组放电炮次中的单炮；与盲测炮相对。不应称「熟炮」——该称法未表达"用于标定"这一功能	pB-Fuel-Cycle
+nuclide-particle-balance	concept	粒子平衡	nuclide particle balance		active	燃料循环中对各核素产生/消耗/库存的收支对账（原"三本账闭合"）。不宣称守恒律：p+11B→3alpha 净反应核数 2→3。注意与输运语境 particle balance（Gamma 连续性方程）同名异义，本词按核素计。2026-12-14 用户裁决定名	pB-Fuel-Cycle
+wet-bypass	concept	湿态旁路	wet bypass		active	含液态冷却剂的旁路释放情景：冷却剂绕过正常屏障直接释放；与维护旁路/运行旁路（系统配置）非同一概念。语料亦见「水载旁路」写法	corpus
+integral-dose	metric	积分剂量	integral dose		active	吸收剂量对质量的积分 ∫D dm，单位 Gy·kg（等价 J）；与待积剂量 committed dose 及时间积分剂量（mSv）不是同一个量。语料 FusionDust 用「积分剂量（mSv）」指时间积分剂量，属同名异义	corpus
+latent-failure	concept	潜伏失效	latent failure		active	已存在于部件或系统中、但尚未被触发显现的失效；与 activated failure（已发生失效）相对	corpus
+activated-failure	concept	已发生失效	activated failure		active	已被触发并导致功能丧失的失效；与 latent failure（潜伏失效）相对	corpus
+rprs	doc	初步安全报告	Preliminary Safety Report	RPrS	active	ITER 安全分析报告类文件（Rapport Préliminaire de Sûreté）	corpus
+ppi	doc	场外专门干预计划	Particular Intervention Plan	PPI	active	法国核设施场外应急预案，由设施所在省省长制定并批准	corpus

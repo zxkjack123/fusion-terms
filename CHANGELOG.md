@@ -17,6 +17,14 @@
 
 ### Added
 
+- registry：2026-12-10 待裁定清单（P1–P5、N1/N3/N6）落库——P1 统一到「脱附」（`激光诱导脱附光谱` 升 preferred，
+  `allowlist_zh.txt` 同步）；P3 补 `贝可` 别名（GB 3100-1993 规范简称）；P4 `thomson-scattering` 补 `preferred_zh=汤姆逊散射`；
+  P5 `清解 → 清洁解控` 进替换表；新增 6 概念：`wet-bypass`、`integral-dose`、`latent-failure`、`activated-failure`、
+  `rprs`、`ppi`（含中英定义与证据行，证据 `added_by=lead`、`added_at=2026-12-18`）；N2/N4/N5 否决记入
+  `docs/notes/术语候选否决记录-2026-12-18.md`。#T-6653
+- registry：2026-12-15 裁决批次——SDDR 中文正名「停机剂量率」、`port-plug` 正名「窗口插件」、A 档 6 条
+  （`data-card` / `shield-block` / `specular-reflecting-surface` / `neutron-emission-tomography` /
+  `sector-truncation-artifact` / `stochastic-orbit`）与 pB-Fuel-Cycle 3 条入库。
 - `fusion-term-lint`：新增确定性术语检查 CLI（`scripts/fusion_term_lint.py` + `pipeline/term_lint.py`）。
   只读 `terms/registry/aliases.tsv` 与 `artifacts/terminology_substitutions.tsv`，可选 `--profile`
   （`terms/profiles/<name>.yaml`）与 `--audience internal|external`，输出 `fusion-term-lint/v1`

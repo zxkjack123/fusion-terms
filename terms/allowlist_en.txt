@@ -2914,3 +2914,13 @@ mode-locking
 locked-mode
 rotation-braking
 aspect-ratio
+port-plug
+data-card
+shield-block
+specular-reflecting-surface
+neutron-emission-tomography
+sector-truncation-artifact
+stochastic-orbit
+calibration-shot
+saturation-areal-density
+nuclide-particle-balance
