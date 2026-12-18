@@ -17,6 +17,13 @@
 
 ### Added
 
+- `fusion-term-lint`：新增确定性术语检查 CLI（`scripts/fusion_term_lint.py` + `pipeline/term_lint.py`）。
+  只读 `terms/registry/aliases.tsv` 与 `artifacts/terminology_substitutions.tsv`，可选 `--profile`
+  （`terms/profiles/<name>.yaml`）与 `--audience internal|external`，输出 `fusion-term-lint/v1`
+  结构化 JSON findings（term/rule/suggestion/concept_id/source/scope/severity/line/column/snippet）。
+  误报防护四项：行内代码、围栏代码块、文件名 token、registry 已知好词的长串遮蔽（`ITER 记账单位`
+  不会因 `记账` 报警）。新增 `terms/profiles/pB-Fuel-Cycle.yaml`（覆盖 记账/等离子体守恒/氢坍缩）与
+  `tests/fixtures/term_lint/` 三份样本、`tests/test_fusion_term_lint.py`（25 条）（来源 PM #6653）。
 - registry：从 Fitzpatrick《Tearing Mode Dynamics in Tokamak Plasmas》中英对照本的术语表
   导入 **30** 个撕裂模/磁流体稳定性概念（岛宽、岛半宽、已重联磁通、磁扩散率、临界稳定、
   本征值/本征函数、径向模方程、撕裂层、撕裂稳定性指数 Δ′、极向/环向模数、电流片、离子声速、

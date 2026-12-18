@@ -1,0 +1,19 @@
+# pB-Fuel-Cycle 项目级术语覆盖（工程管理语域）
+# 只覆盖本项目的写法；不改全局 registry。词条来源：2026-12-18 用户在该项目
+# 审阅中指出（见 PM #6653）。
+name: pB-Fuel-Cycle
+description: pB-Fuel-Cycle 报告正文的禁用写法与建议用词
+
+terms:
+  - term: 记账
+    suggestion: 计数统计
+    kind: forbidden
+    severity: {internal: info, external: error}
+  - term: 等离子体守恒
+    suggestion: 粒子数守恒
+    kind: forbidden
+    severity: {internal: info, external: error}
+  - term: 氢坍缩
+    suggestion: 氢原子坍缩
+    kind: forbidden
+    severity: {internal: info, external: error}

@@ -1,0 +1,373 @@
+"""Deterministic terminology lint driven by the fusion-terms registry.
+
+Reads (read-only) ``terms/registry/aliases.tsv``,
+``artifacts/terminology_substitutions.tsv`` and an optional profile file under
+``terms/profiles/<name>.yaml``, then reports occurrences of deprecated /
+forbidden / profile-specific wording in Markdown or plain text.
+
+Design notes
+------------
+* Deterministic: no network, no randomness, stable ordering (file, line, column).
+* Advisory: the caller decides what to do with the findings.
+* False-positive guards:
+    - inline code spans (``...``) are masked;
+    - lines inside fenced code blocks are skipped;
+    - file-name tokens (``foo.md``) are masked;
+    - ``terms/registry`` GOOD entries (preferred / alias) shield their own
+      occurrences, longest first, so ``ITER记账单位`` never fires ``记账``;
+    - a bad term that is a substring of a longer GOOD term occurring at the
+      same position is not reported.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+
+DEFAULT_REGISTRY = "terms/registry"
+DEFAULT_SUBSTITUTIONS = "artifacts/terminology_substitutions.tsv"
+DEFAULT_PROFILES_DIR = "terms/profiles"
+
+TEXT_SUFFIXES = {".md", ".markdown", ".txt", ".rst"}
+
+# ``foo.md`` / ``bar.tar.gz`` style tokens: masked before matching so that a
+# file name never produces a terminology finding.
+_FILENAME_TOKEN = re.compile(
+    r"[^\s，。；：、（）()「」\"'`]+\."
+    r"(?:md|markdown|txt|rst|py|json|ya?ml|toml|csv|tsv|docx?|pptx?|xlsx?|pdf)\b",
+    re.IGNORECASE,
+)
+
+_INLINE_CODE = re.compile(r"`[^`]*`")
+_FENCE = re.compile(r"^\s*(```|~~~)")
+
+# Default severities by entry kind; a profile entry may override per audience.
+_DEFAULT_SEVERITY = {
+    "forbidden": "error",
+    "deprecated": "warning",
+}
+
+
+@dataclass(frozen=True)
+class BadTerm:
+    term: str
+    kind: str
+    suggestion: str
+    concept_id: str | None = None
+    source: str | None = None
+    scope: str = "global"
+    severity_by_audience: dict[str, str] = field(default_factory=dict)
+
+    def severity(self, audience: str) -> str:
+        if audience in self.severity_by_audience:
+            return self.severity_by_audience[audience]
+        return _DEFAULT_SEVERITY.get(self.kind, "warning")
+
+
+@dataclass
+class Registry:
+    bad: list[BadTerm] = field(default_factory=list)
+    protected: set[str] = field(default_factory=set)
+
+
+def _iter_tsv(path: Path) -> list[tuple[int, list[str]]]:
+    rows: list[tuple[int, list[str]]] = []
+    if not path.exists():
+        return rows
+    for lineno, line in enumerate(path.read_text("utf-8").splitlines(), start=1):
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        rows.append((lineno, [c.strip() for c in line.split("\t")]))
+    return rows
+
+
+def load_substitutions(root: Path, path: str = DEFAULT_SUBSTITUTIONS) -> list[BadTerm]:
+    """Rows of the generated substitution table (``alias preferred status lang note``)."""
+    out: list[BadTerm] = []
+    p = root / path
+    for lineno, f in _iter_tsv(p):
+        if len(f) < 3:
+            continue
+        alias, preferred, status = f[0], f[1], f[2]
+        if status not in _DEFAULT_SEVERITY:
+            continue
+        out.append(
+            BadTerm(
+                term=alias,
+                kind=status,
+                suggestion=preferred,
+                concept_id=None,
+                source=f"{path}:{lineno}",
+                scope="global",
+            )
+        )
+    return out
+
+
+def load_registry(root: Path, registry_dir: str = DEFAULT_REGISTRY) -> Registry:
+    """Build the bad-term index and the protected (good-term) set."""
+    reg = Registry()
+    aliases_path = root / registry_dir / "aliases.tsv"
+    concepts_path = root / registry_dir / "concepts.tsv"
+
+    concepts: dict[str, tuple[str, str]] = {}
+    for _lineno, f in _iter_tsv(concepts_path):
+        if len(f) < 4:
+            continue
+        concepts[f[0]] = (f[2], f[3])
+
+    bad: list[BadTerm] = []
+    protected: set[str] = set()
+
+    for _lineno, f in _iter_tsv(aliases_path):
+        if len(f) < 4:
+            continue
+        alias, concept_id, _lang, kind = f[0], f[1], f[2], f[3]
+        comment = f[4] if len(f) > 4 else ""
+        if kind in _DEFAULT_SEVERITY:
+            pref_zh, pref_en = concepts.get(concept_id, ("", ""))
+            suggestion = _suggestion_from_comment(comment, pref_zh, pref_en)
+            bad.append(
+                BadTerm(
+                    term=alias,
+                    kind=kind,
+                    suggestion=suggestion,
+                    concept_id=concept_id,
+                    source=f"{registry_dir}/aliases.tsv:{_lineno}",
+                    scope="global",
+                )
+            )
+        elif kind in ("preferred", "alias"):
+            protected.add(alias)
+
+    for pref_zh, pref_en in concepts.values():
+        for token in (pref_zh, pref_en):
+            if token:
+                protected.add(token)
+
+    # Protected strings that are themselves bad terms would cancel each other;
+    # drop them so a bad term always stays reportable.
+    bad_terms = {b.term for b in bad}
+    protected -= bad_terms
+
+    reg.bad = bad
+    reg.protected = protected
+    return reg
+
+
+def _suggestion_from_comment(comment: str, pref_zh: str, pref_en: str) -> str:
+    """Prefer the explicit ``正确为 X`` / ``应为 X`` hint, else the concept name."""
+    for marker in ("正确为", "应为"):
+        idx = comment.find(marker)
+        if idx >= 0:
+            tail = comment[idx + len(marker):].strip()
+            # ``正确为 清理`` / ``正确为「清理」`` -> first whitespace-delimited chunk
+            tail = tail.split("(")[0].split("（")[0].strip()
+            tail = tail.strip("「」\"'。.;；")
+            if tail:
+                return tail.split("，")[0].split(",")[0].strip()
+    return pref_zh or pref_en or ""
+
+
+def load_profile(root: Path, name: str, profiles_dir: str = DEFAULT_PROFILES_DIR) -> list[BadTerm]:
+    """Load ``terms/profiles/<name>.yaml``. Missing file -> empty list."""
+    p = root / profiles_dir / f"{name}.yaml"
+    if not p.exists():
+        return []
+    import yaml  # local import: only needed when a profile is requested
+
+    data = yaml.safe_load(p.read_text("utf-8")) or {}
+    out: list[BadTerm] = []
+    for entry in data.get("terms") or []:
+        term = (entry.get("term") or "").strip()
+        if not term:
+            continue
+        severity = entry.get("severity") or {}
+        if not isinstance(severity, dict):
+            severity = {}
+        out.append(
+            BadTerm(
+                term=term,
+                kind=str(entry.get("kind") or "forbidden"),
+                suggestion=str(entry.get("suggestion") or ""),
+                concept_id=None,
+                source=f"profile:{name}",
+                scope=f"profile:{name}",
+                severity_by_audience={str(k): str(v) for k, v in severity.items()},
+            )
+        )
+    return out
+
+
+def mask_line(line: str) -> str:
+    """Replace spans that must not be matched with spaces (keeps columns)."""
+    masked = _INLINE_CODE.sub(lambda m: " " * len(m.group(0)), line)
+    masked = _FILENAME_TOKEN.sub(lambda m: " " * len(m.group(0)), masked)
+    return masked
+
+
+def _protected_spans(masked: str, protected: set[str]) -> list[tuple[int, int]]:
+    """Spans of known-good terms, in *original* line coordinates.
+
+    Matching happens on a whitespace-stripped compact string so that
+    ``ITER 记账单位`` (space inserted by CJK/Latin typography) still shields
+    the ``记账`` inside it; the span is then mapped back to the original
+    column offsets.
+    """
+    keep = [i for i, ch in enumerate(masked) if not ch.isspace()]
+    compact = "".join(masked[i] for i in keep)
+    spans: list[tuple[int, int]] = []
+    for good in protected:
+        needle = good.replace(" ", "")
+        if len(needle) < 2:
+            continue
+        start = 0
+        while True:
+            idx = compact.find(needle, start)
+            if idx < 0:
+                break
+            spans.append((keep[idx], keep[idx + len(needle) - 1] + 1))
+            start = idx + 1
+    return spans
+
+
+def _iter_text_files(targets: list[Path]) -> list[Path]:
+    files: list[Path] = []
+    for t in targets:
+        if t.is_file():
+            files.append(t)
+        elif t.is_dir():
+            for p in sorted(t.rglob("*")):
+                if p.is_file() and p.suffix.lower() in TEXT_SUFFIXES:
+                    if any(part.startswith(".") for part in p.parts):
+                        continue
+                    files.append(p)
+    return sorted(dict.fromkeys(files))
+
+
+def lint_text(
+    text: str,
+    *,
+    bad: list[BadTerm],
+    protected: set[str],
+    file: str,
+    audience: str,
+    profile: str | None,
+) -> list[dict]:
+    findings: list[dict] = []
+    in_fence = False
+    for lineno, line in enumerate(text.splitlines(), start=1):
+        if _FENCE.match(line):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+        masked = mask_line(line)
+        spans = _protected_spans(masked, protected)
+        for entry in bad:
+            term = entry.term
+            if not term:
+                continue
+            start = 0
+            while True:
+                idx = masked.find(term, start)
+                if idx < 0:
+                    break
+                end = idx + len(term)
+                if _covered(idx, end, spans):
+                    start = idx + 1
+                    continue
+                findings.append(
+                    {
+                        "term": term,
+                        "rule": f"{entry.kind}",
+                        "suggestion": entry.suggestion,
+                        "concept_id": entry.concept_id,
+                        "source": entry.source,
+                        "scope": entry.scope,
+                        "profile": profile,
+                        "audience": audience,
+                        "file": file,
+                        "line": lineno,
+                        "column": idx + 1,
+                        "snippet": line.strip()[:200],
+                        "severity": entry.severity(audience),
+                    }
+                )
+                start = end
+    # One finding per (term, position): a global registry entry wins over the
+    # same term contributed by a profile (keep the more precise provenance).
+    dedup: dict[tuple, dict] = {}
+    for f in findings:
+        key = (f["file"], f["line"], f["column"], f["term"])
+        prev = dedup.get(key)
+        if prev is None or (prev["concept_id"] is None and f["concept_id"] is not None):
+            dedup[key] = f
+    out = list(dedup.values())
+    out.sort(key=lambda f: (f["file"], f["line"], f["column"], f["term"]))
+    return out
+
+
+def _covered(start: int, end: int, spans: list[tuple[int, int]]) -> bool:
+    return any(s <= start and end <= e and (e - s) > (end - start) for s, e in spans)
+
+
+def lint_paths(
+    root: Path,
+    paths: list[Path],
+    *,
+    profile: str | None = None,
+    audience: str = "internal",
+    registry_dir: str = DEFAULT_REGISTRY,
+    substitutions: str = DEFAULT_SUBSTITUTIONS,
+    profiles_dir: str = DEFAULT_PROFILES_DIR,
+    include_substitutions: bool = True,
+) -> list[dict]:
+    reg = load_registry(root, registry_dir)
+    bad = list(reg.bad)
+    if include_substitutions:
+        seen = {b.term for b in bad}
+        for b in load_substitutions(root, substitutions):
+            if b.term not in seen:
+                bad.append(b)
+    protected = set(reg.protected)
+
+    if profile:
+        prof_bad = load_profile(root, profile, profiles_dir)
+        bad.extend(prof_bad)
+        protected |= {p.suggestion for p in prof_bad if p.suggestion}
+        protected |= {b.suggestion for b in prof_bad if b.suggestion}
+
+    findings: list[dict] = []
+    for p in _iter_text_files(paths):
+        rel = _display_path(root, p)
+        findings.extend(
+            lint_text(
+                p.read_text("utf-8", errors="replace"),
+                bad=bad,
+                protected=protected,
+                file=rel,
+                audience=audience,
+                profile=profile,
+            )
+        )
+    return findings
+
+
+def _display_path(root: Path, p: Path) -> str:
+    try:
+        return str(p.resolve().relative_to(root.resolve()))
+    except ValueError:
+        return str(p)
+
+
+def to_json(findings: list[dict], *, meta: dict | None = None) -> str:
+    payload = {
+        "contract": "fusion-term-lint/v1",
+        "meta": meta or {},
+        "count": len(findings),
+        "findings": findings,
+    }
+    return json.dumps(payload, ensure_ascii=False, indent=1)
