@@ -223,10 +223,77 @@ def test_lint_text_requires_type() -> None:
     )
     assert len(found) == 1
     assert found[0]["line"] == 1
-    assert found[0]["severity"] == "error"
+    # 2-char CJK term: reported, but downgraded to warning (context-free match)
+    assert found[0]["severity"] == "warning"
     assert found[0]["scope"] == "global"
 
 
 def test_inline_code_is_masked() -> None:
     masked = mask_line("`记账` 在这里只是示例")
     assert "记账" not in masked
+
+
+# ---- 2026-12-18: English matching is case-insensitive --------------------
+
+def test_english_matching_is_case_insensitive() -> None:
+    from pipeline.term_lint import BadTerm
+
+    bad = [
+        BadTerm(
+            term="tokomak",
+            kind="forbidden",
+            suggestion="托卡马克",
+            concept_id="tokamak",
+            source="terms/registry/aliases.tsv:2040",
+            lang="en",
+        )
+    ]
+    found = lint_text(
+        "Tokomak is a common misspelling.\n",
+        bad=bad,
+        protected=set(),
+        file="x.md",
+        audience="internal",
+        profile=None,
+    )
+    assert len(found) == 1, "sentence-initial capital must still hit"
+    assert found[0]["term"] == "tokomak"
+
+
+def test_english_hit_is_real_in_registry() -> None:
+    data = _json("--format", "json", str(FIXTURES / "engineering_legit.md"))
+    assert data["findings"] == []  # no ASCII bad term in the fixture
+    proc = _run("--format", "json")
+    assert proc.returncode in (0, 1)
+
+
+# ---- 2026-12-18: short CJK terms are downgraded, long ones stay errors ----
+
+def test_short_cjk_downgraded_but_long_stays_error() -> None:
+    from pipeline.term_lint import BadTerm
+
+    short = BadTerm(
+        term="扰动",
+        kind="forbidden",
+        suggestion="破裂",
+        concept_id="disruption",
+        source="terms/registry/aliases.tsv:3134",
+    )
+    long = BadTerm(
+        term="端口插件",
+        kind="forbidden",
+        suggestion="窗口插件",
+        concept_id="port-plug",
+        source="terms/registry/aliases.tsv:1",
+    )
+    found = lint_text(
+        "这是普通物理扰动。端口插件在这里。\n",
+        bad=[short, long],
+        protected=set(),
+        file="x.md",
+        audience="external",
+        profile=None,
+    )
+    by_term = {f["term"]: f for f in found}
+    assert by_term["扰动"]["severity"] == "warning"
+    assert by_term["端口插件"]["severity"] == "error"

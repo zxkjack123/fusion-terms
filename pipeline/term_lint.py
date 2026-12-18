@@ -58,11 +58,17 @@ class BadTerm:
     concept_id: str | None = None
     source: str | None = None
     scope: str = "global"
+    lang: str = "zh"
     severity_by_audience: dict[str, str] = field(default_factory=dict)
 
     def severity(self, audience: str) -> str:
         if audience in self.severity_by_audience:
             return self.severity_by_audience[audience]
+        # Short CJK words (<= 2 chars) have no context and collide with ordinary
+        # prose (扰动 is normal physics wording; only *disruption* is meant).
+        # They stay reportable but are downgraded to a warning.
+        if self.kind == "forbidden" and _is_short_cjk(self.term):
+            return "warning"
         return _DEFAULT_SEVERITY.get(self.kind, "warning")
 
 
@@ -70,6 +76,13 @@ class BadTerm:
 class Registry:
     bad: list[BadTerm] = field(default_factory=list)
     protected: set[str] = field(default_factory=set)
+
+
+def _is_short_cjk(term: str) -> bool:
+    """True for terms of <= 2 CJK characters (no ASCII letters/digits)."""
+    if not term or len(term) > 2:
+        return False
+    return all("\u4e00" <= ch <= "\u9fff" for ch in term)
 
 
 def _iter_tsv(path: Path) -> list[tuple[int, list[str]]]:
@@ -101,6 +114,7 @@ def load_substitutions(root: Path, path: str = DEFAULT_SUBSTITUTIONS) -> list[Ba
                 concept_id=None,
                 source=f"{path}:{lineno}",
                 scope="global",
+                lang=f[3] if len(f) > 3 else "zh",
             )
         )
     return out
@@ -124,7 +138,7 @@ def load_registry(root: Path, registry_dir: str = DEFAULT_REGISTRY) -> Registry:
     for _lineno, f in _iter_tsv(aliases_path):
         if len(f) < 4:
             continue
-        alias, concept_id, _lang, kind = f[0], f[1], f[2], f[3]
+        alias, concept_id, lang, kind = f[0], f[1], f[2], f[3]
         comment = f[4] if len(f) > 4 else ""
         if kind in _DEFAULT_SEVERITY:
             pref_zh, pref_en = concepts.get(concept_id, ("", ""))
@@ -137,6 +151,7 @@ def load_registry(root: Path, registry_dir: str = DEFAULT_REGISTRY) -> Registry:
                     concept_id=concept_id,
                     source=f"{registry_dir}/aliases.tsv:{_lineno}",
                     scope="global",
+                    lang=lang,
                 )
             )
         elif kind in ("preferred", "alias"):
@@ -219,16 +234,21 @@ def _protected_spans(masked: str, protected: set[str]) -> list[tuple[int, int]]:
     keep = [i for i, ch in enumerate(masked) if not ch.isspace()]
     compact = "".join(masked[i] for i in keep)
     spans: list[tuple[int, int]] = []
+    compact_lower = compact.lower()
     for good in protected:
         needle = good.replace(" ", "")
         if len(needle) < 2:
             continue
+        if _ascii_only(needle):
+            hay, ndl = compact_lower, needle.lower()
+        else:
+            hay, ndl = compact, needle
         start = 0
         while True:
-            idx = compact.find(needle, start)
+            idx = hay.find(ndl, start)
             if idx < 0:
                 break
-            spans.append((keep[idx], keep[idx + len(needle) - 1] + 1))
+            spans.append((keep[idx], keep[idx + len(ndl) - 1] + 1))
             start = idx + 1
     return spans
 
@@ -270,9 +290,11 @@ def lint_text(
             term = entry.term
             if not term:
                 continue
+            haystack = masked.lower() if _ascii_only(term) else masked
+            needle = term.lower() if _ascii_only(term) else term
             start = 0
             while True:
-                idx = masked.find(term, start)
+                idx = haystack.find(needle, start)
                 if idx < 0:
                     break
                 end = idx + len(term)
@@ -308,6 +330,10 @@ def lint_text(
     out = list(dedup.values())
     out.sort(key=lambda f: (f["file"], f["line"], f["column"], f["term"]))
     return out
+
+
+def _ascii_only(term: str) -> bool:
+    return all(ord(ch) < 128 for ch in term)
 
 
 def _covered(start: int, end: int, spans: list[tuple[int, int]]) -> bool:
