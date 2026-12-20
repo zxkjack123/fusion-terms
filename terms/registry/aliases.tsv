@@ -11950,3 +11950,8 @@ RPrS	rprs	abbr	preferred	canonical abbr
 场外专门干预计划	ppi	zh	preferred	preferred zh
 Particular Intervention Plan	ppi	en	preferred	preferred en
 PPI	ppi	abbr	preferred	canonical abbr
+截面图	cross-section-view	zh	preferred	preferred zh
+切片	cross-section-view	zh	forbidden	非标准：几何图应称 截面图
+切片图	cross-section-view	zh	forbidden	非标准：几何图应称 截面图
+cross-sectional view	cross-section-view	en	preferred	preferred en (phrase)
+剖视图	cross-section-view	zh	alias	机械制图同义（cut-away view）

@@ -3561,3 +3561,4 @@ latent-failure	concept	潜伏失效	latent failure		active	已存在于部件或
 activated-failure	concept	已发生失效	activated failure		active	已被触发并导致功能丧失的失效；与 latent failure（潜伏失效）相对	corpus
 rprs	doc	初步安全报告	Preliminary Safety Report	RPrS	active	ITER 安全分析报告类文件（Rapport Préliminaire de Sûreté）	corpus
 ppi	doc	场外专门干预计划	Particular Intervention Plan	PPI	active	法国核设施场外应急预案，由设施所在省省长制定并批准	corpus
+cross-section-view	concept	截面图	cross-sectional view		active	工程制图/后处理图：平面截取几何体所得的二维视图；不指核反应截面（cross-section）；2026-12-20 用户指正「切片」非标准说法	corpus

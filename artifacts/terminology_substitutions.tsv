@@ -383,6 +383,8 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 分离控制	脱靶控制	forbidden	zh	误译detachment：正确为 脱靶控制
 分离线	分界面	forbidden	zh	误译separatrix：正确为 分界面
 分离面密度	分界面密度	forbidden	zh	dict-improvements
+切片	截面图	forbidden	zh	非标准：几何图应称 截面图
+切片图	截面图	forbidden	zh	非标准：几何图应称 截面图
 初级回路	一回路	forbidden	zh	误译primary：正确为 一回路
 初装氚量	氚启动存量	deprecated	zh	internal:dict-improvements
 刮削层宽	SOL宽度	deprecated	zh	缺规范性：应为 SOL宽度

@@ -17,6 +17,7 @@
 
 ### Added
 
+- registry：2026-12-20 新增概念 `cross-section-view`（截面图 / cross-sectional view）——几何模型输出的平面截面视图，不指核反应截面；`切片`、`切片图` 入 forbidden 替换（建议→截面图），`剖视图` 记 alias；evidence 记 2026-12-20 用户指正（几何图不称「切片」；x-y 截面 z 值须与 BEST 数据提取楼层一致）。重新导出 `artifacts/terminology_substitutions.tsv` 与 `artifacts/translation_dict.json`。
 - registry：2026-12-10 待裁定清单（P1–P5、N1/N3/N6）落库——P1 统一到「脱附」（`激光诱导脱附光谱` 升 preferred，
   `allowlist_zh.txt` 同步）；P3 补 `贝可` 别名（GB 3100-1993 规范简称）；P4 `thomson-scattering` 补 `preferred_zh=汤姆逊散射`；
   P5 `清解 → 清洁解控` 进替换表；新增 6 概念：`wet-bypass`、`integral-dose`、`latent-failure`、`activated-failure`、

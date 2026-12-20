@@ -1419,6 +1419,7 @@
     "cross-section": "截面",
     "cross-section library": "截面库",
     "cross-section-library": "截面库",
+    "cross-sectional view": "截面图",
     "crud": "腐蚀产物沉积层",
     "crush load": "压碎载荷",
     "crush strength": "压碎载荷",
@@ -6429,10 +6430,10 @@
     }
   },
   "metadata": {
-    "generated_at": "2026-12-18",
-    "pairs_en2zh": 4829,
+    "generated_at": "2026-12-20",
+    "pairs_en2zh": 4830,
     "pairs_en2zh_short": 399,
-    "pairs_zh2en": 3620
+    "pairs_zh2en": 3622
   },
   "schema_version": 2,
   "zh2en": {
@@ -7461,6 +7462,7 @@
     "前级泵": "Roughing Pump",
     "前缘": "leading edge",
     "前馈": "feedforward",
+    "剖视图": "cross-sectional view",
     "剖面刚度": "profile stiffness",
     "剖面刚性": "profile stiffness",
     "剥离-气球模": "peeling-ballooning mode",
@@ -8103,6 +8105,7 @@
     "成形场线圈": "field shaping coil",
     "截止阀": "isolation valve",
     "截面": "cross section",
+    "截面图": "cross-sectional view",
     "截面处理": "cross section processing",
     "截面库": "cross-section library",
     "截面数据库": "cross-section library",

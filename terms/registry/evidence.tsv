@@ -3405,3 +3405,4 @@ latent-failure	corpus:2026-12-09-recheck/术语候选待审.tsv	它是潜伏失�
 activated-failure	corpus:2026-12-09-recheck/术语候选待审.tsv	它是潜伏失效（latent），不是已发生失效（activated）	lead	2026-12-18
 rprs	corpus:2026-12-09-recheck/术语候选待审.tsv	依据 ITER 初步安全报告（RPrS）v3.0（nucsafety-management 会话）	lead	2026-12-18
 ppi	corpus:2026-12-09-recheck/术语候选待审.tsv	法国的场外专门干预计划（PPI）由设施所在省的省长（préfet de département）制定并批准（nucsafety-management 会话）	lead	2026-12-18
+cross-section-view	internal:user-ruling:2026-12-20	2026-12-20 用户：几何图不叫「切片」，应称「截面图」；x-y 截面 z 值须与 BEST 数据提取楼层一致（L3=1150, L2=375, L1=0, B1=-350, B2=-1095）	lead	2026-12-20

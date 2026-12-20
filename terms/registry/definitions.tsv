@@ -6425,3 +6425,5 @@ rprs	en	Preliminary Safety Report (Rapport Préliminaire de Sûreté), an ITER s
 rprs	zh	初步安全报告（ITER 安全分析报告类文件）。	corpus
 ppi	en	Particular Intervention Plan: the off-site emergency plan for a French nuclear facility, prepared and approved by the prefect of the department.	corpus
 ppi	zh	场外专门干预计划：法国核设施的场外应急预案，由设施所在省省长制定并批准。	corpus
+cross-section-view	zh	以平面截取三维几何体后得到的二维截面视图。在几何模型输出中，特指坐标平面（如 x-y、y-z、x-z）上的材料或栅元分布图；不指核反应截面。	corpus
+cross-section-view	en	A two-dimensional view obtained by cutting a three-dimensional geometry with a plane; in geometry-model output, a plot of material or cell distribution on a coordinate plane (x-y, y-z, x-z). Not the nuclear reaction cross section.	corpus
