@@ -3562,3 +3562,21 @@ activated-failure	concept	已发生失效	activated failure		active	已被触发
 rprs	doc	初步安全报告	Preliminary Safety Report	RPrS	active	ITER 安全分析报告类文件（Rapport Préliminaire de Sûreté）	corpus
 ppi	doc	场外专门干预计划	Particular Intervention Plan	PPI	active	法国核设施场外应急预案，由设施所在省省长制定并批准	corpus
 cross-section-view	concept	截面图	cross-sectional view		active	工程制图/后处理图：平面截取几何体所得的二维视图；不指核反应截面（cross-section）；2026-12-20 用户指正「切片」非标准说法	corpus
+axuv	diagnostic	绝对极紫外光电二极管	absolute extreme ultraviolet photodiode	AXUV	active	宽能谱硅光电二极管阵列（Absolute eXtreme UltraViolet），测总辐射功率 P_rad；与辐射计（bolometer）互补，不是同一诊断。	corpus
+hcn-interferometer	diagnostic	HCN 激光干涉仪	HCN laser interferometer	HCN	active	氢氰酸（hydrogen cyanide）远红外激光干涉仪，测线积分电子密度；EXL-50U 现役为双道。	corpus
+gitr	code	GITR 杂质输运程序	GITR		active	Global Impurity Transport Code（ORNL），kinetic 杂质输运/溅射/再沉积模拟。	corpus
+heat	code	HEAT 热通量工程分析工具包	Heat flux Engineering Analysis Toolkit	HEAT	active	热通量工程分析工具包（Heat flux Engineering Analysis Toolkit），由磁力线追踪给出面向等离子体部件的热负荷。	corpus
+ascot5	code	ASCOT5 粒子轨道追踪程序	ASCOT5		active	高能粒子轨道跟随程序（Aalto/VTT），pBurn 耦合框架的边界/快粒子模块。	corpus
+rustbca	code	RustBCA 二元碰撞近似溅射程序	RustBCA		active	基于二元碰撞近似（BCA）的离子-材料相互作用程序（溅射、反射、注入）。	corpus
+xolotl	code	Xolotl 等离子体-材料相互作用程序	Xolotl		active	连续介质动力学程序，模拟亚表面 H/He/B 滞留、扩散与演化。	corpus
+freegs	code	FreeGS 自由边界平衡求解器	FreeGS		active	自由边界 Grad-Shafranov 求解器（Python），pBurn 的平衡/几何提供器候选。	corpus
+torax	code	TORAX 托卡马克芯部输运模拟器	TORAX		active	Google DeepMind 的可微分托卡马克芯部输运模拟器，用于对照与脉冲设计。	corpus
+ehl-2	device	和龙二号装置	EHL-2		active	ENN 下一代球形托卡马克（设计期），p-B 路线 EXL-50U 的后续装置。	corpus
+diborane	material	乙硼烷	diborane	B2H6	active	含硼混合气（30% B2H6 + 70% H2）的活性组分，用于硼富集加料；RGA 质荷比 26 为其碎片峰。	corpus
+nuclear-reaction-analysis	method	核反应分析	nuclear reaction analysis	NRA	active	离子束分析技术，用于测壁样品 H/B 面密度与深度剖面。	corpus
+diamagnetic-stored-energy	metric	抗磁储能	diamagnetic stored energy	W_dia	active	抗磁环/抗磁通量测得的等离子体总储能（含热能与快离子垂直能量），不等于 TS 电子热能；负值/零点漂移属诊断问题。	corpus
+estimated-loss-power	metric	损失功率	estimated loss power	PL	active	损失功率：JET/ITPA 0D 数据库 PL = P_OH + P_NBI + P_ICRH − dW/dt（不扣辐射）；EXL-50U 供方口径为扣 P_rad 的装置口径。勿与辐射功率 P_rad 混用。	corpus
+separatrix-power	metric	过圈功率	separatrix power	P_sep	active	过最外闭合磁面的功率：P_sep = P_heat − dW/dt − P_rad（扣芯部辐射）；与 P_loss 差一项 P_rad。	corpus
+taudia	metric	抗磁能量约束时间	diamagnetic energy confinement time	TAUDIA	active	EXL-50U 的 TAUDIA = W_dia / PL（PL 为该装置口径）；与 τ_E 不是同一算式。	corpus
+pburn	code	pBurn 氢硼燃料循环多物理耦合仿真平台	pBurn		active	本项目主程序：0D 氢硼（H/B/He）燃料循环 + 芯部/边界/壁面多物理耦合框架。	corpus
+line-integrated-density	metric	线积分电子密度	line-integrated electron density		active	沿诊断视线积分的电子密度（单位 m^-2），ne L；HCN 干涉仪直接测量量。	corpus

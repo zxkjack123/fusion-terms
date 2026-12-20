@@ -6427,3 +6427,39 @@ ppi	en	Particular Intervention Plan: the off-site emergency plan for a French nu
 ppi	zh	场外专门干预计划：法国核设施的场外应急预案，由设施所在省省长制定并批准。	corpus
 cross-section-view	zh	以平面截取三维几何体后得到的二维截面视图。在几何模型输出中，特指坐标平面（如 x-y、y-z、x-z）上的材料或栅元分布图；不指核反应截面。	corpus
 cross-section-view	en	A two-dimensional view obtained by cutting a three-dimensional geometry with a plane; in geometry-model output, a plot of material or cell distribution on a coordinate plane (x-y, y-z, x-z). Not the nuclear reaction cross section.	corpus
+axuv	zh	绝对极紫外（Absolute eXtreme UltraViolet）硅光电二极管阵列，宽能谱测量等离子体总辐射功率及其时空分布；与辐射计（bolometer）互补。	corpus
+axuv	en	Absolute extreme ultraviolet (AXUV) silicon photodiode array, measuring total radiated power and its spatial distribution over a wide photon energy range; complementary to bolometry.	corpus
+hcn-interferometer	zh	氢氰酸（HCN）远红外激光干涉仪，测量线积分电子密度（ne L）。	corpus
+hcn-interferometer	en	Hydrogen cyanide (HCN) far-infrared laser interferometer measuring line-integrated electron density (ne L).	corpus
+gitr	zh	Global Impurity Transport Code（ORNL），基于 trace-impurity 近似模拟等离子体诱导侵蚀、杂质输运、溅射与再沉积的动理学程序。	corpus
+gitr	en	Global Impurity Transport Code (ORNL), a kinetic code simulating plasma-induced erosion, impurity transport, sputtering and redeposition.	corpus
+heat	zh	热通量工程分析工具包（Heat flux Engineering Analysis Toolkit），由磁力线追踪给出面向等离子体部件的热负荷分布。	corpus
+heat	en	Heat flux Engineering Analysis Toolkit, predicting heat flux and surface temperature on plasma-facing components from magnetic field line tracing.	corpus
+ascot5	zh	ASCOT5 高能粒子轨道跟随程序（Aalto/VTT），用于快粒子轨道模拟。	corpus
+ascot5	en	ASCOT5, a high-performance orbit-following code for fusion plasmas (Aalto University / VTT).	corpus
+rustbca	zh	基于二元碰撞近似（BCA）的离子-材料相互作用程序，模拟溅射、反射与注入。	corpus
+rustbca	en	Binary collision approximation code for ion-material interactions: sputtering, reflection, and implantation.	corpus
+xolotl	zh	连续介质动力学程序，模拟亚表面 H/He/B 的滞留、扩散与演化。	corpus
+xolotl	en	Continuum simulation code for subsurface hydrogen/helium/boron retention, diffusion, and evolution.	corpus
+freegs	zh	自由边界 Grad-Shafranov 求解器（Python），计算托卡马克等离子体平衡。	corpus
+freegs	en	Free-boundary Grad-Shafranov solver (Python) for tokamak plasma equilibria.	corpus
+torax	zh	可微分托卡马克芯部输运模拟器（Google DeepMind），用于快速前向建模与脉冲设计。	corpus
+torax	en	Differentiable tokamak core transport simulator (Google DeepMind) for fast forward modeling and pulse design.	corpus
+ehl-2	zh	新奥（ENN）下一代球形托卡马克（设计期），p-B 路线上 EXL-50U 的后续装置，中文名和龙二号。	corpus
+ehl-2	en	EHL-2, ENN next-generation spherical tokamak in design, successor to EXL-50U on the p-B pathway.	corpus
+diborane	zh	乙硼烷（B2H6），含硼混合气（30% B2H6 + 70% H2）的活性组分，用于硼富集加料。	corpus
+diborane	en	Diborane (B2H6), the active component of the boron-enriched gas mixture (30% B2H6 + 70% H2).	corpus
+nuclear-reaction-analysis	zh	离子束分析技术，通过探测核反应出射粒子测壁样品中 H/B 的面密度与深度剖面。	corpus
+nuclear-reaction-analysis	en	Ion-beam analysis technique measuring areal density and depth profiles of H/B in wall samples via nuclear reaction products.	corpus
+diamagnetic-stored-energy	zh	由抗磁环/抗磁通量测得的等离子体总储能，含热能与快离子垂直能量；不等于 TS 电子热能，负值/零点漂移属诊断问题。	corpus
+diamagnetic-stored-energy	en	Plasma stored energy measured by a diamagnetic loop/diamagnetic flux, including thermal and fast-ion perpendicular energy; not the TS electron thermal energy.	corpus
+estimated-loss-power	zh	损失功率：JET/ITPA 0D 数据库 PL = P_OH + P_NBI + P_ICRH − dW/dt（不扣辐射）；EXL-50U 供方口径为扣 P_rad 的装置口径。不得当作辐射功率 P_rad。	corpus
+estimated-loss-power	en	Estimated loss power: JET/ITPA 0D database definition PL = P_OH + P_NBI + P_ICRH − dW/dt (no radiation subtraction); the EXL-50U provider definition subtracts P_rad. Not the radiated power P_rad.	corpus
+separatrix-power	zh	过最外闭合磁面的功率：P_sep = P_heat − dW/dt − P_rad（扣芯部辐射）；与 P_loss 差一项 P_rad。	corpus
+separatrix-power	en	Power crossing the separatrix: P_sep = P_heat − dW/dt − P_rad (core radiation subtracted); differs from P_loss by P_rad.	corpus
+taudia	zh	EXL-50U 数据列名，TAUDIA = W_dia / PL（PL 为该装置口径）；与 τ_E 不是同一算式。	corpus
+taudia	en	EXL-50U data column, TAUDIA = W_dia / PL (device-specific PL definition); not the same formula as tau_E.	corpus
+pburn	zh	本项目主程序：0D 氢硼（H/B/He）三通道燃料循环 + 芯部/边界/壁面多物理耦合框架。	corpus
+pburn	en	pBurn: 0D H/B/He fuel-cycle code with a core-edge-wall multi-physics coupling framework.	corpus
+line-integrated-density	zh	沿诊断视线积分的电子密度（单位 m^-2，ne L）；HCN 干涉仪直接测量量。	corpus
+line-integrated-density	en	Electron density integrated along the diagnostic line of sight (unit m^-2, ne L); the direct measurement of an HCN interferometer.	corpus

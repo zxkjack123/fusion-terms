@@ -266,6 +266,7 @@
     "Focused Energy": "聚焦能源公司",
     "Fokker-Planck equation": "Fokker-Planck方程",
     "Forward-Weighted CADIS": "前向加权一致性伴随驱动重要性抽样",
+    "FreeGS": "FreeGS 自由边界平衡求解器",
     "Frenkel defect pair": "Frenkel缺陷对",
     "Frenkel pair": "Frenkel缺陷对",
     "Fuel Cycle System": "燃料循环系统",
@@ -314,6 +315,7 @@
     "H-mode power threshold": "H模功率阈值",
     "HB11": "HB11能源公司",
     "HB11 Energy": "HB11能源公司",
+    "HCN laser interferometer": "HCN 激光干涉仪",
     "HELENA": "HELENA平衡求解程序",
     "HELIAS stellarator": "HELIAS仿星器",
     "HEPA filter": "高效空气过滤器",
@@ -633,6 +635,7 @@
     "Roots pump": "罗茨泵",
     "Rotating EXperiment for Ions and Electrons": "REXIE装置",
     "Russian roulette": "俄罗斯轮盘赌",
+    "RustBCA": "RustBCA 二元碰撞近似溅射程序",
     "Rutherford equation": "Rutherford 方程",
     "S(alpha,beta)": "S(α,β)",
     "S(α,β)": "S(α,β)",
@@ -703,6 +706,7 @@
     "TGYRO": "TGYRO输运求解程序",
     "TH analysis": "热工水力分析",
     "TIG welding": "TIG焊",
+    "TORAX": "TORAX 托卡马克芯部输运模拟器",
     "TRANSP": "TRANSP托卡马克输运分析程序",
     "TRIPOLI": "TRIPOLI蒙特卡罗粒子输运程序",
     "TSC": "TSC托卡马克仿真程序",
@@ -759,6 +763,7 @@
     "XML format": "XML格式",
     "XPR": "X点辐射体",
     "Xcimer Energy": "Xcimer能源公司",
+    "Xolotl": "Xolotl 等离子体-材料相互作用程序",
     "YAML format": "YAML格式",
     "Yin-Yang coil": "阴阳线圈",
     "Young's modulus": "杨氏模量",
@@ -776,6 +781,7 @@
     "abnormal event": "非正常事件",
     "abnormal operating conditions": "异常运行工况",
     "abnormal operation": "异常运行",
+    "absolute extreme ultraviolet photodiode": "绝对极紫外光电二极管",
     "absorbed dose": "吸收剂量",
     "absorbed fraction": "吸收份额",
     "absorption": "吸收",
@@ -1591,11 +1597,14 @@
     "diamagnetic drift": "抗磁漂移",
     "diamagnetic drift frequency": "抗磁漂移频率",
     "diamagnetic effect": "逆磁效应",
+    "diamagnetic energy confinement time": "抗磁能量约束时间",
     "diamagnetic flux signal": "反磁通信号",
     "diamagnetic loop": "抗磁环",
     "diamagnetic plasma": "逆磁等离子体",
+    "diamagnetic stored energy": "抗磁储能",
     "diamond window": "金刚石窗口",
     "diamond-window": "金刚石窗口",
+    "diborane": "乙硼烷",
     "dielectric wall accelerator": "介质壁加速器",
     "dielectric-wall-accelerator": "介质壁加速器",
     "diffusion": "扩散",
@@ -1942,6 +1951,7 @@
     "eruption cloud": "喷发云",
     "eruption, volcanic": "火山喷发",
     "essential services": "基本服务",
+    "estimated loss power": "损失功率",
     "eu-demo": "欧洲聚变示范堆",
     "evacuation": "撤离",
     "evaluated nuclear data": "评价核数据",
@@ -2792,6 +2802,7 @@
     "limiter system": "限制器系统",
     "line radiation": "线辐射",
     "line tying": "力线束缚",
+    "line-integrated electron density": "线积分电子密度",
     "linear energy transfer": "线性能量传递",
     "linear pinch": "直线箍缩",
     "linear–no threshold (LNT) hypothesis": "线性无阈假设",
@@ -3259,6 +3270,7 @@
     "nuclear non-proliferation": "防扩散特性",
     "nuclear or radiological emergency": "核或辐射应急",
     "nuclear quality assurance": "核质量保证",
+    "nuclear reaction analysis": "核反应分析",
     "nuclear response function": "核响应函数",
     "nuclear safety margin": "核安全裕度",
     "nuclear security": "核安保",
@@ -3348,6 +3360,7 @@
     "p-11B": "质子-硼聚变",
     "p-B": "质子-硼聚变",
     "p-B11": "质子-硼聚变",
+    "pBurn": "pBurn 氢硼燃料循环多物理耦合仿真平台",
     "pacing": "节律控制",
     "package": "货包",
     "package manager": "包管理器",
@@ -4153,6 +4166,7 @@
     "separatrix density": "分界面密度",
     "separatrix electron density": "分界面密度",
     "separatrix points": "分界线点",
+    "separatrix power": "过圈功率",
     "septum": "隔板",
     "serialization": "序列化",
     "service baseline inspection": "役前检查",
@@ -4880,6 +4894,10 @@
       "concept_id": "area-radiation-monitor",
       "zh": "区域辐射监测仪"
     },
+    "ASCOT5": {
+      "concept_id": "ascot5",
+      "zh": "ASCOT5 粒子轨道追踪程序"
+    },
     "ASIPP": {
       "concept_id": "asipp",
       "zh": "等离子体物理研究所"
@@ -4892,6 +4910,10 @@
       "concept_id": "asdex-upgrade",
       "zh": "ASDEX升级装置"
     },
+    "AXUV": {
+      "concept_id": "axuv",
+      "zh": "绝对极紫外光电二极管"
+    },
     "B-rep": {
       "concept_id": "b-rep",
       "zh": "边界表示"
@@ -4899,6 +4921,10 @@
     "B2": {
       "concept_id": "b2",
       "zh": "B2多流体边界等离子体程序"
+    },
+    "B2H6": {
+      "concept_id": "diborane",
+      "zh": "乙硼烷"
     },
     "BAE": {
       "concept_id": "bae",
@@ -5208,6 +5234,10 @@
       "concept_id": "energy-dispersive-spectroscopy",
       "zh": "能谱分析"
     },
+    "EHL-2": {
+      "concept_id": "ehl-2",
+      "zh": "和龙二号装置"
+    },
     "ELM": {
       "concept_id": "edge-localized-mode",
       "zh": "边缘局域模"
@@ -5348,6 +5378,10 @@
       "concept_id": "gas-dynamic-trap",
       "zh": "气体动力学阱"
     },
+    "GITR": {
+      "concept_id": "gitr",
+      "zh": "GITR 杂质输运程序"
+    },
     "GTAW": {
       "concept_id": "tungsten-inert-gas-welding",
       "zh": "TIG焊"
@@ -5384,6 +5418,10 @@
       "concept_id": "hcll",
       "zh": "氦冷锂铅包层"
     },
+    "HCN": {
+      "concept_id": "hcn-interferometer",
+      "zh": "HCN 激光干涉仪"
+    },
     "HCPB": {
       "concept_id": "hcpb",
       "zh": "氦冷球床包层"
@@ -5395,6 +5433,10 @@
     "HDF5": {
       "concept_id": "hdf5",
       "zh": "HDF5分层数据格式"
+    },
+    "HEAT": {
+      "concept_id": "heat",
+      "zh": "HEAT 热通量工程分析工具包"
     },
     "HELIAS": {
       "concept_id": "helias",
@@ -5776,6 +5818,10 @@
       "concept_id": "nuclear-quality-assurance",
       "zh": "核质量保证"
     },
+    "NRA": {
+      "concept_id": "nuclear-reaction-analysis",
+      "zh": "核反应分析"
+    },
     "NT": {
       "concept_id": "negative-triangularity",
       "zh": "负三角形变"
@@ -5860,6 +5906,10 @@
       "concept_id": "post-irradiation-examination",
       "zh": "辐照后检验"
     },
+    "PL": {
+      "concept_id": "estimated-loss-power",
+      "zh": "损失功率"
+    },
     "PLC": {
       "concept_id": "programmable-logic-controller",
       "zh": "可编程逻辑控制器"
@@ -5911,6 +5961,14 @@
     "PWI": {
       "concept_id": "plasma-surface-interaction",
       "zh": "等离子体表面相互作用"
+    },
+    "P_S": {
+      "concept_id": "separatrix-power",
+      "zh": "过圈功率"
+    },
+    "P_sep": {
+      "concept_id": "separatrix-power",
+      "zh": "过圈功率"
     },
     "Pnet": {
       "concept_id": "net-electric-power",
@@ -6192,6 +6250,10 @@
       "concept_id": "toroidal-alfven-eigenmode",
       "zh": "环向阿尔芬本征模"
     },
+    "TAUDIA": {
+      "concept_id": "taudia",
+      "zh": "抗磁能量约束时间"
+    },
     "TBC": {
       "concept_id": "thermal-barrier-coating",
       "zh": "热障涂层"
@@ -6388,6 +6450,14 @@
       "concept_id": "wham",
       "zh": "WHAM"
     },
+    "W_dia": {
+      "concept_id": "diamagnetic-stored-energy",
+      "zh": "抗磁储能"
+    },
+    "Wdia": {
+      "concept_id": "diamagnetic-stored-energy",
+      "zh": "抗磁储能"
+    },
     "XML": {
       "concept_id": "xml-format",
       "zh": "XML格式"
@@ -6427,13 +6497,17 @@
     "scCO2": {
       "concept_id": "supercritical-co2",
       "zh": "超临界二氧化碳"
+    },
+    "wdia": {
+      "concept_id": "diamagnetic-stored-energy",
+      "zh": "抗磁储能"
     }
   },
   "metadata": {
     "generated_at": "2026-12-20",
-    "pairs_en2zh": 4830,
-    "pairs_en2zh_short": 399,
-    "pairs_zh2en": 3622
+    "pairs_en2zh": 4844,
+    "pairs_en2zh_short": 414,
+    "pairs_zh2en": 3661
   },
   "schema_version": 2,
   "zh2en": {
@@ -6452,13 +6526,17 @@
     "AM": "additive manufacturing",
     "API": "API",
     "ARM": "area radiation monitor",
+    "ASCOT5": "ASCOT5",
+    "ASCOT5 粒子轨道追踪程序": "ASCOT5",
     "ASIPP": "Institute of Plasma Physics CAS",
     "AT": "advanced tokamak",
     "AUG": "ASDEX Upgrade",
+    "AXUV": "absolute extreme ultraviolet photodiode",
     "Alfvén连续体": "Alfvén continuum",
     "Alfvén连续谱": "Alfvén continuum",
     "Amdahl定律": "Amdahl's law",
     "B-rep": "boundary representation",
+    "B2H6": "diborane",
     "BAE": "beta-induced Alfvén eigenmode",
     "BC": "boundary condition",
     "BDBE": "Beyond Design Basis Event",
@@ -6565,6 +6643,7 @@
     "EDS": "energy-dispersive spectroscopy",
     "EDX": "energy-dispersive spectroscopy",
     "EF线圈": "equilibrium field coil",
+    "EHL-2": "EHL-2",
     "ELM": "edge localized mode",
     "ELMs": "edge localized mode",
     "ELM侵蚀": "ELM-induced erosion",
@@ -6615,12 +6694,15 @@
     "FW-CADIS": "FW-CADIS",
     "Fluent代码": "Fluent",
     "Fokker-Planck方程": "Fokker-Planck equation",
+    "FreeGS 自由边界平衡求解器": "FreeGS",
     "Frenkel缺陷对": "Frenkel pair",
     "GA": "General Atomics",
     "GAE": "global Alfvén eigenmode",
     "GAM": "geodesic acoustic mode",
     "GDC": "glow discharge cleaning",
     "GDT": "gas dynamic trap",
+    "GITR": "GITR",
+    "GITR 杂质输运程序": "GITR",
     "GK模拟": "gyrokinetic simulation",
     "GPU加速": "GPU offloading",
     "GPU卸载": "GPU offloading",
@@ -6639,9 +6721,13 @@
     "HCD": "helicon current drive",
     "HCF": "high-cycle fatigue",
     "HCLL": "helium-cooled lithium-lead",
+    "HCN": "HCN laser interferometer",
+    "HCN 激光干涉仪": "HCN laser interferometer",
     "HCPB": "helium-cooled pebble bed",
     "HCSB": "helium-cooled ceramic breeder",
     "HDF5": "HDF5",
+    "HEAT": "Heat flux Engineering Analysis Toolkit",
+    "HEAT 热通量工程分析工具包": "Heat flux Engineering Analysis Toolkit",
     "HELIAS": "HELIAS",
     "HEPA": "HEPA filter",
     "HFT": "hot functional testing",
@@ -6777,6 +6863,7 @@
     "NJOY": "NJOY",
     "NOAK": "nth-of-a-kind",
     "NQA": "Nuclear Quality Assurance",
+    "NRA": "nuclear reaction analysis",
     "NT": "negative triangularity",
     "NTM": "neoclassical tearing mode",
     "NTV": "neoclassical toroidal viscosity",
@@ -6809,6 +6896,7 @@
     "PF电源": "Poloidal Field Power Supply",
     "PIC": "particle-in-cell",
     "PIE": "post-irradiation examination",
+    "PL": "estimated loss power",
     "PLC": "Programmable Logic Controller",
     "PMI": "plasma-surface interaction",
     "PPCD": "pulsed poloidal current drive",
@@ -6820,6 +6908,8 @@
     "PSAR": "Preliminary Safety Analysis Report",
     "PSI": "plasma-surface interaction",
     "PWI": "plasma-surface interaction",
+    "P_S": "separatrix power",
+    "P_sep": "separatrix power",
     "Pb-15.7Li": "lithium-lead",
     "Pfirsch-Schlüter区": "Pfirsch-Schlüter regime",
     "Pfirsch-Schlüter电流": "Pfirsch-Schlüter current",
@@ -6868,6 +6958,7 @@
     "Re数": "Reynolds number",
     "Richtmyer-Meshkov不稳定性": "Richtmyer-Meshkov instability",
     "Rogowski线圈": "Rogowski coil",
+    "RustBCA 二元碰撞近似溅射程序": "RustBCA",
     "Rutherford 方程": "Rutherford equation",
     "S(α,β)": "S(alpha,beta)",
     "SA": "Severe Accident",
@@ -6919,6 +7010,7 @@
     "T": "tritium",
     "TAA": "tritium accounting area",
     "TAE": "toroidal Alfvén eigenmode",
+    "TAUDIA": "diamagnetic energy confinement time",
     "TBC": "thermal barrier coating",
     "TBM": "test blanket module",
     "TBR": "tritium breeding ratio",
@@ -6937,6 +7029,7 @@
     "TLD": "thermoluminescent dosimeter",
     "TMA": "thermo-mechanical analysis",
     "TMP": "turbomolecular pump",
+    "TORAX 托卡马克芯部输运模拟器": "TORAX",
     "TPB": "tritium permeation barrier",
     "TPR": "tritium production rate",
     "TQ": "thermal quench",
@@ -6975,10 +7068,13 @@
     "WCPB": "water-cooled pebble bed",
     "WDS": "water detritiation system",
     "WHAM": "Wisconsin HTS Axisymmetric Mirror",
+    "W_dia": "diamagnetic stored energy",
     "Ware箍缩": "Ware pinch",
+    "Wdia": "diamagnetic stored energy",
     "XML": "XML format",
     "XML格式": "XML format",
     "XRD": "X-ray diffraction",
+    "Xolotl 等离子体-材料相互作用程序": "Xolotl",
     "X射线晶体谱仪": "X-Ray Crystal Spectrometer",
     "X射线衍射": "X-ray diffraction",
     "X点": "X-point",
@@ -6998,6 +7094,7 @@
     "p-11B": "proton-boron fusion",
     "p-B": "proton-boron fusion",
     "p-B11": "proton-boron fusion",
+    "pBurn 氢硼燃料循环多物理耦合仿真平台": "pBurn",
     "pinch参量": "pinch parameter",
     "plasma β": "plasma beta",
     "q∥": "parallel heat flux",
@@ -7006,6 +7103,7 @@
     "scCO2": "supercritical CO2",
     "wR": "radiation weighting factor",
     "wT因子": "tissue weighting factor",
+    "wdia": "diamagnetic stored energy",
     "Σsat": "saturation areal density",
     "α 功率": "alpha-power",
     "α 通道效应": "alpha channel effect",
@@ -7128,6 +7226,7 @@
     "主动光谱技术": "active spectroscopy",
     "主动冷却部件": "actively cooled component",
     "主动冷却部件结构": "actively cooled component",
+    "乙硼烷": "diborane",
     "事件树": "Event Tree",
     "事件树分析": "Event Tree",
     "事故排风系统": "emergency exhaust system",
@@ -7680,6 +7779,8 @@
     "吹扫气": "purge gas",
     "周围剂量当量": "ambient dose equivalent",
     "周期截断伪影": "sector truncation artifact",
+    "和龙二号": "EHL-2",
+    "和龙二号装置": "EHL-2",
     "品质因子": "quality factor",
     "品质因数": "figure of merit",
     "哈特曼数": "Hartmann number",
@@ -8148,11 +8249,13 @@
     "技术状态管理": "configuration management",
     "技术经济分析": "techno-economic analysis",
     "技术经济评估": "techno-economic analysis",
+    "抗磁储能": "diamagnetic stored energy",
     "抗磁漂移": "diamagnetic drift",
     "抗磁漂移速度": "diamagnetic drift",
     "抗磁漂移频率": "diamagnetic drift frequency",
     "抗磁环": "diamagnetic loop",
     "抗磁环诊断": "diamagnetic loop",
+    "抗磁能量约束时间": "diamagnetic energy confinement time",
     "抗震分析": "Seismic Analysis",
     "抗震鉴定": "Seismic Qualification",
     "护甲材料": "armor material",
@@ -8174,6 +8277,7 @@
     "捕食-被捕食振荡": "predator-prey oscillation",
     "捕食-被食振荡": "predator-prey oscillation",
     "损伤": "damage",
+    "损失功率": "estimated loss power",
     "损失锥": "loss cone",
     "损失锥不稳定性": "loss cone instability",
     "换热器": "heat exchanger",
@@ -8385,6 +8489,7 @@
     "校验": "verification",
     "样块": "mockup",
     "核产热": "nuclear heating rate",
+    "核反应分析": "nuclear reaction analysis",
     "核响应函数": "nuclear response function",
     "核响应函数谱": "nuclear response function",
     "核嬗变": "transmutation",
@@ -8549,6 +8654,7 @@
     "氢同位素置换": "hydrogen isotope exchange",
     "氢安全": "hydrogen safety",
     "氢捕获": "hydrogen trapping",
+    "氢氰酸激光干涉仪": "HCN laser interferometer",
     "氢滞留": "hydrogen retention",
     "氢硼聚变": "proton-boron fusion",
     "氢脆": "hydrogen embrittlement",
@@ -8852,6 +8958,8 @@
     "物理溅射": "physical sputtering",
     "物理溅射产额": "sputtering yield",
     "特征线法": "method of characteristics",
+    "玄龙-50U": "EXL-50U",
+    "玄龙50U": "EXL-50U",
     "环向倒角": "toroidal bevel",
     "环向场纹波": "toroidal field ripple",
     "环向场线圈": "toroidal field coil",
@@ -9352,6 +9460,8 @@
     "线圈绕组面": "winding surface",
     "线性IFMIF原型加速器": "Linear IFMIF Prototype Accelerator",
     "线性能量传递": "linear energy transfer",
+    "线积分密度": "line-integrated electron density",
+    "线积分电子密度": "line-integrated electron density",
     "线程": "thread",
     "线能量转移": "linear energy transfer",
     "线谱辐射": "line radiation",
@@ -9370,6 +9480,8 @@
     "绕组包": "winding pack",
     "绕组包体": "winding pack",
     "绕组面": "winding surface",
+    "绝对极紫外光电二极管": "absolute extreme ultraviolet photodiode",
+    "绝对极紫外探测器": "absolute extreme ultraviolet photodiode",
     "绝热不变量": "adiabatic invariant",
     "绝热压缩": "adiabatic compression",
     "绝热压缩加热": "adiabatic compression heating",
@@ -9741,6 +9853,7 @@
     "边缘输运垒": "edge transport barrier",
     "迁移学习": "Transfer Learning",
     "过冷沸腾": "subcooled boiling",
+    "过圈功率": "separatrix power",
     "过滤器计算模型": "ACP filter model",
     "运动斯塔克效应": "motional Stark effect",
     "运行参数": "operating parameter",

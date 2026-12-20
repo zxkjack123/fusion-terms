@@ -3406,3 +3406,22 @@ activated-failure	corpus:2026-12-09-recheck/术语候选待审.tsv	它是潜伏�
 rprs	corpus:2026-12-09-recheck/术语候选待审.tsv	依据 ITER 初步安全报告（RPrS）v3.0（nucsafety-management 会话）	lead	2026-12-18
 ppi	corpus:2026-12-09-recheck/术语候选待审.tsv	法国的场外专门干预计划（PPI）由设施所在省的省长（préfet de département）制定并批准（nucsafety-management 会话）	lead	2026-12-18
 cross-section-view	internal:user-ruling:2026-12-20	2026-12-20 用户：几何图不叫「切片」，应称「截面图」；x-y 截面 z 值须与 BEST 数据提取楼层一致（L3=1150, L2=375, L1=0, B1=-350, B2=-1095）	lead	2026-12-20
+axuv	corpus:2026-12-20-enn-terms/EXL50U_data_deliveries_registry.md	AXUV 32 道；多道 AXUV 总辐射功率数据（D8 property2 axuvptotal）	lead	2026-12-20
+hcn-interferometer	corpus:2026-12-20-enn-terms/EXL50U_communication_ledger.md	每炮三个 csv 文件...补充了多道 HCN，TS 和总辐射功率数据（袁颖 2026-12-19 微信）	lead	2026-12-20
+gitr	corpus:2026-12-20-enn-terms/合同_修订意见稿.md	外部开源组件：SOLPS-ITER（含 EIRENE）、BOUT++、GITR、RustBCA、Xolotl、OpenFOAM、HEAT	lead	2026-12-20
+heat	corpus:2026-12-20-enn-terms/合同_修订意见稿.md	外部开源组件：SOLPS-ITER（含 EIRENE）、BOUT++、GITR、RustBCA、Xolotl、OpenFOAM、HEAT	lead	2026-12-20
+ascot5	corpus:2026-12-20-enn-terms/立项技术评审/content_outline.md	8 代码多物理耦合框架（SOLPS-ITER / GITR / RustBCA / Xolotl / HEAT / BOUT++ / ASCOT5 / OpenFOAM）	lead	2026-12-20
+rustbca	corpus:2026-12-20-enn-terms/合同_修订意见稿.md	外部开源组件：SOLPS-ITER（含 EIRENE）、BOUT++、GITR、RustBCA、Xolotl、OpenFOAM、HEAT	lead	2026-12-20
+xolotl	corpus:2026-12-20-enn-terms/合同_修订意见稿.md	外部开源组件：SOLPS-ITER（含 EIRENE）、BOUT++、GITR、RustBCA、Xolotl、OpenFOAM、HEAT	lead	2026-12-20
+freegs	corpus:2026-12-20-enn-terms/立项技术评审/答辩专家意见答复.md	平衡接入：候选开源 FreeGS / 实验 EFIT gEQDSK	lead	2026-12-20
+torax	corpus:2026-12-20-enn-terms/TRICYS_physics_verification_report_en.md	TORAX↔pBurn 对照口径对齐（PM #4241）；TORAX 为 Google DeepMind 可微分输运程序	lead	2026-12-20
+ehl-2	corpus:2026-12-20-enn-terms/和龙二号痛点与合作方向_20261125.md	和龙二号（EHL-2）的痛点与合作方向	lead	2026-12-20
+diborane	corpus:2026-12-20-enn-terms/氢硼燃料循环项目数据需求单_20261116.md	B2H6 (30%B2H6+70%H2) 混气加料	lead	2026-12-20
+nuclear-reaction-analysis	corpus:2026-12-20-enn-terms/exl50u_experimental_measurement_requirements_enn_draft.md	热脱附谱（TDS）、核反应分析（NRA）、弹性反冲探测（ERDA）、二次离子质谱（SIMS）	lead	2026-12-20
+diamagnetic-stored-energy	corpus:2026-12-20-enn-terms/EXL50U_D8_P1e_wdia_PL_literature_note_20261220.md	W_dia 是抗磁环测得的总储能（含热等离子体储能与快离子的垂直能量）	lead	2026-12-20
+estimated-loss-power	corpus:2026-12-20-enn-terms/EXL50U_D8_P1e_wdia_PL_literature_note_20261220.md	JET/ITPA 0D 数据库：PL 是 Estimated Loss Power，PL = P_OH + P_NBI + P_ICRH − dW/dt（不扣辐射）	lead	2026-12-20
+separatrix-power	corpus:2026-12-20-enn-terms/EXL50U_D8_P1e_wdia_PL_literature_note_20261220.md	扣芯部辐射后得到过圈功率 P_sep / P_loss^cond	lead	2026-12-20
+taudia	corpus:2026-12-20-enn-terms/EXL50U_RZ_PL_convention_note_20261219.md	TAUDIA = W_dia / PL	lead	2026-12-20
+pburn	corpus:2026-12-20-enn-terms/立项技术评审/答辩专家意见答复.md	项目：氢硼燃料循环多物理耦合仿真平台（pBurn）	lead	2026-12-20
+line-integrated-density	corpus:2026-12-20-enn-terms/氢硼燃料循环项目数据需求单_20261116.md	线积分密度（HCN，单弦 R=705 mm）	lead	2026-12-20
+exl-50u	corpus:2026-12-20-enn-terms/立项技术评审/答辩专家意见答复.md	玄龙-50U 装置实验数据相互校核	lead	2026-12-20

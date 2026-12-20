@@ -11955,3 +11955,60 @@ PPI	ppi	abbr	preferred	canonical abbr
 切片图	cross-section-view	zh	forbidden	非标准：几何图应称 截面图
 cross-sectional view	cross-section-view	en	preferred	preferred en (phrase)
 剖视图	cross-section-view	zh	alias	机械制图同义（cut-away view）
+AXUV	axuv	abbr	preferred	canonical abbr
+绝对极紫外光电二极管	axuv	zh	preferred	preferred zh
+absolute extreme ultraviolet photodiode	axuv	en	preferred	preferred en
+绝对极紫外探测器	axuv	zh	alias	diagnostic form
+HCN	hcn-interferometer	abbr	preferred	canonical abbr
+HCN 激光干涉仪	hcn-interferometer	zh	preferred	preferred zh
+HCN laser interferometer	hcn-interferometer	en	preferred	preferred en
+氢氰酸激光干涉仪	hcn-interferometer	zh	alias	full name
+GITR	gitr	abbr	preferred	canonical abbr
+GITR 杂质输运程序	gitr	zh	preferred	preferred zh
+GITR	gitr	en	preferred	preferred en
+HEAT	heat	abbr	preferred	canonical abbr
+HEAT 热通量工程分析工具包	heat	zh	preferred	preferred zh
+HEAT	heat	en	preferred	preferred en
+ASCOT5	ascot5	abbr	preferred	canonical abbr
+ASCOT5 粒子轨道追踪程序	ascot5	zh	preferred	preferred zh
+ASCOT5	ascot5	en	preferred	preferred en
+RustBCA	rustbca	en	preferred	preferred en
+RustBCA 二元碰撞近似溅射程序	rustbca	zh	preferred	preferred zh
+Xolotl	xolotl	en	preferred	preferred en
+Xolotl 等离子体-材料相互作用程序	xolotl	zh	preferred	preferred zh
+FreeGS	freegs	en	preferred	preferred en
+FreeGS 自由边界平衡求解器	freegs	zh	preferred	preferred zh
+TORAX	torax	en	preferred	preferred en
+TORAX 托卡马克芯部输运模拟器	torax	zh	preferred	preferred zh
+EHL-2	ehl-2	abbr	preferred	canonical abbr
+和龙二号装置	ehl-2	zh	preferred	preferred zh
+EHL-2	ehl-2	en	preferred	preferred en
+和龙二号	ehl-2	zh	alias	short zh
+B2H6	diborane	abbr	preferred	canonical abbr
+乙硼烷	diborane	zh	preferred	preferred zh
+diborane	diborane	en	preferred	preferred en
+NRA	nuclear-reaction-analysis	abbr	preferred	canonical abbr
+核反应分析	nuclear-reaction-analysis	zh	preferred	preferred zh
+nuclear reaction analysis	nuclear-reaction-analysis	en	preferred	preferred en
+W_dia	diamagnetic-stored-energy	abbr	preferred	symbol/short form
+Wdia	diamagnetic-stored-energy	abbr	alias	no-underscore variant
+wdia	diamagnetic-stored-energy	abbr	alias	column-name form
+抗磁储能	diamagnetic-stored-energy	zh	preferred	preferred zh
+diamagnetic stored energy	diamagnetic-stored-energy	en	preferred	preferred en
+PL	estimated-loss-power	abbr	preferred	canonical abbr
+损失功率	estimated-loss-power	zh	preferred	preferred zh
+estimated loss power	estimated-loss-power	en	preferred	preferred en
+P_sep	separatrix-power	abbr	preferred	canonical abbr
+P_S	separatrix-power	abbr	alias	variant symbol
+过圈功率	separatrix-power	zh	preferred	preferred zh
+separatrix power	separatrix-power	en	preferred	preferred en
+TAUDIA	taudia	abbr	preferred	canonical abbr
+抗磁能量约束时间	taudia	zh	preferred	preferred zh
+diamagnetic energy confinement time	taudia	en	preferred	preferred en
+pBurn	pburn	en	preferred	preferred en
+pBurn 氢硼燃料循环多物理耦合仿真平台	pburn	zh	preferred	preferred zh
+线积分电子密度	line-integrated-density	zh	preferred	preferred zh
+line-integrated electron density	line-integrated-density	en	preferred	preferred en
+线积分密度	line-integrated-density	zh	alias	short form
+玄龙-50U	exl-50u	zh	alias	装置中文名
+玄龙50U	exl-50u	zh	alias	装置中文名无连字符
