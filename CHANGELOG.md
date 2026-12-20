@@ -65,6 +65,7 @@
 
 ### Fixed
 
+- registry：`plasma-radiation` 的 zh 定义中「符合辐射」改为「复合辐射」（GB/T 4960.9—2013 2.1.228 原文错字；同标准 2.1.250 为「复合辐射 recombination radiation」）；`符合辐射` 进入 `recombination-radiation` 的 forbidden，防再误用。#T-6764
 - registry：`low-field-side` 的 preferred_zh 由「低能磁场区」改为「低场侧」（GB/T 定名保留为 alias，补 LFS）；`bremsstrahlung` 正字改为「轫致辐射」（原「韧致辐射 forbidden」行改「韧致辐射 deprecated」），定义与 allowlist 同步。#T-6764
 - `fusion-term-lint`：英文坏词改为大小写不敏感匹配（46/54 条英文坏词首字母小写，句首大写原本漏报）；
   ≤2 字中文坏词不再给 error、降为 warning（无上下文，如「扰动」在一般物理语境属正常用词）。

@@ -1547,6 +1547,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 端口塞	窗口插件	forbidden	zh	误译plug：正确为 窗口插件
 端口插件	窗口插件	forbidden	zh	GB/T-4960.9 原文用语；2026-12-15 用户裁决不采用，正名为 窗口插件/port plug
 端口插头	窗口插件	forbidden	zh	误译plug：正确为 窗口插件
+符合辐射	复合辐射	forbidden	zh	误字（GB/T 4960.9—2013 2.1.228 原文误作「符合辐射」）：正确为 复合辐射
 第N种	第N台堆	forbidden	zh	误译：正确为 第N台堆
 第一同类	首台堆	forbidden	zh	误译：正确为 首台堆
 第一墙	第一壁	forbidden	zh	AI误译wall(壁≠墙)：正确为 第一壁

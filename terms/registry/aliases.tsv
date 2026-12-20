@@ -2817,6 +2817,7 @@ line radiation	line-radiation	en	preferred
 线辐射	line-radiation	zh	preferred
 recombination radiation	recombination-radiation	en	preferred
 复合辐射	recombination-radiation	zh	preferred
+符合辐射	recombination-radiation	zh	forbidden	误字（GB/T 4960.9—2013 2.1.228 原文误作「符合辐射」）：正确为 复合辐射
 charge-exchange loss	charge-exchange-loss	en	preferred
 电荷交换损失	charge-exchange-loss	zh	preferred
 CX loss	charge-exchange-loss	en	alias

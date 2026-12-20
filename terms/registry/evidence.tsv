@@ -3427,3 +3427,5 @@ line-integrated-density	corpus:2026-12-20-enn-terms/氢硼燃料循环项目数�
 exl-50u	corpus:2026-12-20-enn-terms/立项技术评审/答辩专家意见答复.md	玄龙-50U 装置实验数据相互校核	lead	2026-12-20
 bremsstrahlung	internal:user-ruling:2026-12-20	2026-12-20 用户：正确的是轫致辐射（韧致辐射为误写）；修 preferred_zh 与 forbidden/deprecated 行	lead	2026-12-20
 low-field-side	internal:user-ruling:2026-12-20	2026-12-20 用户裁定：preferred_zh 取 低场侧（GB/T 4960.9—2013 2.1.165 定名 低能磁场区，亦称为低场区，保留为 alias）	lead	2026-12-20
+plasma-radiation	internal:user-ruling:2026-12-21	2026-12-21 用户确认按推荐更正：GB/T 4960.9—2013 2.1.228 等离子体辐射定义原文误作「符合辐射」（同标准 2.1.250 为「复合辐射 recombination radiation」）；定义改「复合辐射」，错字入 recombination-radiation forbidden	lead	2026-12-21
+recombination-radiation	internal:user-ruling:2026-12-21	2026-12-21 用户确认：GB/T 4960.9—2013 2.1.228 原文「符合辐射」为错字，应为「复合辐射」；添加 符合辐射 zh forbidden	lead	2026-12-21
