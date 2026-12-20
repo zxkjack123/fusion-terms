@@ -3425,3 +3425,5 @@ taudia	corpus:2026-12-20-enn-terms/EXL50U_RZ_PL_convention_note_20261219.md	TAUD
 pburn	corpus:2026-12-20-enn-terms/立项技术评审/答辩专家意见答复.md	项目：氢硼燃料循环多物理耦合仿真平台（pBurn）	lead	2026-12-20
 line-integrated-density	corpus:2026-12-20-enn-terms/氢硼燃料循环项目数据需求单_20261116.md	线积分密度（HCN，单弦 R=705 mm）	lead	2026-12-20
 exl-50u	corpus:2026-12-20-enn-terms/立项技术评审/答辩专家意见答复.md	玄龙-50U 装置实验数据相互校核	lead	2026-12-20
+bremsstrahlung	internal:user-ruling:2026-12-20	2026-12-20 用户：正确的是轫致辐射（韧致辐射为误写）；修 preferred_zh 与 forbidden/deprecated 行	lead	2026-12-20
+low-field-side	internal:user-ruling:2026-12-20	2026-12-20 用户裁定：preferred_zh 取 低场侧（GB/T 4960.9—2013 2.1.165 定名 低能磁场区，亦称为低场区，保留为 alias）	lead	2026-12-20

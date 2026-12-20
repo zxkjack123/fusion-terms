@@ -208,7 +208,7 @@ fusion-cross-section	metric	聚变截面	fusion cross section		active	Reaction p
 fusion-reactivity	metric	聚变反应率	fusion reactivity		active	Rate coefficient <σv> for fusion reactions	corpus
 alpha-particle	concept	α粒子	alpha particle		active	He-4 nucleus; primary product of p-B11 reaction (3α)	corpus
 alpha-channeling	concept	α粒子能量导引	alpha channeling		active	Wave-mediated extraction of alpha particle energy to heat fuel	corpus
-bremsstrahlung	concept	韧致辐射	bremsstrahlung		active	Radiation loss from electron deceleration; dominant loss in p-B11	corpus
+bremsstrahlung	concept	轫致辐射	bremsstrahlung		active	Radiation loss from electron deceleration; dominant loss in p-B11	corpus
 synchrotron-radiation	concept	同步辐射	synchrotron radiation		active	Radiation from relativistic electrons in magnetic fields	corpus
 radiation-loss	metric	辐射损失	radiation loss		active	Power lost via bremsstrahlung, synchrotron, and line radiation	corpus
 power-balance	concept	功率平衡	power balance		active	Balance of heating, fusion power, and loss channels	corpus
@@ -2675,7 +2675,7 @@ line-tying	nuclear-fusion	力线束缚	line tying		active		GB/T-4960.9
 loss-cone	nuclear-fusion	损失锥	loss cone		active		GB/T-4960.9
 loss-cone-instability	nuclear-fusion	损失锥不稳定性	loss cone instability		active		GB/T-4960.9
 low-beta-plasma	nuclear-fusion	低比压等离子体	low-beta plasma		active		GB/T-4960.9
-low-field-side	nuclear-fusion	低能磁场区	low field side		active		GB/T-4960.9
+low-field-side	nuclear-fusion	低场侧	low field side		active	GB/T 4960.9—2013 2.1.165「低能磁场区 low field side」；亦称为低场区（2026-12-20 用户裁定 preferred_zh 取 低场侧）	GB/T-4960.9
 low-temperature-plasma	nuclear-fusion	低温等离子体	low temperature plasma		active		GB/T-4960.9
 macroinstability-macroscopic-instability	nuclear-fusion	宏观不稳定性	macroinstability; macroscopic instability		active		GB/T-4960.9
 magnetic-mach-number	nuclear-fusion	磁马赫数	magnetic Mach number		active		GB/T-4960.9

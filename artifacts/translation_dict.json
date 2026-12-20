@@ -1075,7 +1075,7 @@
     "breeding material": "增殖材料",
     "breeding zone": "增殖区",
     "breeding-blanket": "产氚包层",
-    "bremsstrahlung": "韧致辐射",
+    "bremsstrahlung": "轫致辐射",
     "buckling": "屈曲",
     "buffer": "缓冲储存",
     "build system": "构建系统",
@@ -2881,7 +2881,7 @@
     "low cycle fatigue": "低周疲劳",
     "low dispersible radioactive material": "低弥散放射性物质",
     "low enriched uranium (LEU)": "低浓缩铀",
-    "low field side": "低能磁场区",
+    "low field side": "低场侧",
     "low level waste": "低放废物",
     "low linear energy transfer (LET) radiation": "低传能线密度辐射",
     "low specific activity (LSA) material": "低比活度物质",
@@ -5642,6 +5642,10 @@
       "concept_id": "linear-energy-transfer",
       "zh": "线性能量传递"
     },
+    "LFS": {
+      "concept_id": "low-field-side",
+      "zh": "低场侧"
+    },
     "LHCD": {
       "concept_id": "lower-hybrid-current-drive",
       "zh": "低杂波电流驱动"
@@ -6506,8 +6510,8 @@
   "metadata": {
     "generated_at": "2026-12-20",
     "pairs_en2zh": 4844,
-    "pairs_en2zh_short": 414,
-    "pairs_zh2en": 3661
+    "pairs_en2zh_short": 415,
+    "pairs_zh2en": 3664
   },
   "schema_version": 2,
   "zh2en": {
@@ -6806,6 +6810,7 @@
     "LCFS": "separatrix",
     "LCOE": "levelized cost",
     "LET": "linear energy transfer",
+    "LFS": "low field side",
     "LHCD": "lower hybrid current drive",
     "LHD": "Large Helical Device",
     "LHH": "lower hybrid heating",
@@ -7284,6 +7289,8 @@
     "位移阈能": "displacement energy",
     "位错": "dislocation",
     "低周疲劳": "low-cycle fatigue",
+    "低场侧": "low field side",
+    "低场区": "low field side",
     "低放废物": "low-level waste",
     "低杂波": "lower hybrid wave",
     "低杂波加热": "lower hybrid heating",
@@ -9776,6 +9783,7 @@
     "超设计基准事故": "beyond-design-basis accidents",
     "超阿尔芬速度": "super Alfvenic velocity",
     "轨道损失": "orbit loss",
+    "轫致辐射": "bremsstrahlung",
     "转动制动": "rotation braking",
     "转运容器": "cask system",
     "转运屏蔽容器": "Component Transfer Cask",
@@ -10114,7 +10122,6 @@
     "鞘层": "Debye sheath",
     "韧脆转变温度": "ductile-to-brittle transition temperature",
     "韧脆转变温度偏移": "DBTT shift",
-    "韧致辐射": "bremsstrahlung",
     "韩国DEMO": "K-DEMO",
     "预充气密度": "prefill density",
     "预电离": "preionization",

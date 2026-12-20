@@ -904,9 +904,9 @@ alpha channeling	alpha-channeling	en	preferred	preferred en (phrase)
 alpha-channeling	alpha-channeling	en	alias	IME token-only form
 阿尔法通道效应	alpha-channeling	zh	alias	zh variant
 
-韧致辐射	bremsstrahlung	zh	preferred	preferred zh
+轫致辐射	bremsstrahlung	zh	preferred	preferred zh（2026-12-20 用户裁定：正确字为 轫）
 bremsstrahlung	bremsstrahlung	en	preferred	preferred en
-轫致辐射	bremsstrahlung	zh	forbidden	误用字：轫→韧，正确为 韧致辐射
+韧致辐射	bremsstrahlung	zh	deprecated	误用字：韧→轫，正确为 轫致辐射
 
 同步辐射	synchrotron-radiation	zh	preferred	preferred zh
 synchrotron radiation	synchrotron-radiation	en	preferred	preferred en (phrase)
@@ -3177,8 +3177,8 @@ L模式	l-mode	zh	deprecated	非标准：应为 低约束模 或 L-mode
 锁定模式	locked-mode	zh	forbidden	误译：聚变应为 锁模
 撞击点	strike-point	zh	deprecated	非标准变体：应为 打击点
 分离线	separatrix	zh	forbidden	误译separatrix：正确为 分界面
-制动辐射	bremsstrahlung	zh	deprecated	非标准变体：应为 韧致辐射
-轫致制动辐射	bremsstrahlung	zh	forbidden	误译：正确为 韧致辐射
+制动辐射	bremsstrahlung	zh	deprecated	非标准变体：应为 轫致辐射
+轫致制动辐射	bremsstrahlung	zh	forbidden	误译：正确为 轫致辐射
 旋转管	gyrotron	zh	forbidden	误译gyro：正确为 回旋管
 陀螺管	gyrotron	zh	forbidden	误译gyro：正确为 回旋管
 阿尔文波	alfven-wave	zh	deprecated	非标准音译：应为 阿尔芬波
@@ -8879,7 +8879,10 @@ loss cone instability	loss-cone-instability	en	preferred	imported from GB/T-4960
 low-beta plasma	low-beta-plasma	en	preferred	imported from GB/T-4960.9
 低比压等离子体	low-beta-plasma	zh	preferred	imported from GB/T-4960.9
 low field side	low-field-side	en	preferred	imported from GB/T-4960.9
-低能磁场区	low-field-side	zh	preferred	imported from GB/T-4960.9
+低场侧	low-field-side	zh	preferred	preferred zh（2026-12-20 用户裁定）
+低能磁场区	low-field-side	zh	alias	GB/T 4960.9—2013 2.1.165 定名
+低场区	low-field-side	zh	alias	GB/T 4960.9—2013 2.1.165「亦称为低场区」
+LFS	low-field-side	abbr	alias	abbreviation（与 HFS 对称；HFS 为 preferred）
 low temperature plasma	low-temperature-plasma	en	preferred	imported from GB/T-4960.9
 低温等离子体	low-temperature-plasma	zh	preferred	imported from GB/T-4960.9
 macroinstability; macroscopic instability	macroinstability-macroscopic-instability	en	preferred	imported from GB/T-4960.9

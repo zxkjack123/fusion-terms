@@ -392,7 +392,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 刮离层	刮削层	forbidden	zh	误译：正确为 刮削层
 刮除层	刮削层	forbidden	zh	误译：正确为 刮削层
 制冷回路	冷却回路	forbidden	zh	制冷=refrigeration
-制动辐射	韧致辐射	deprecated	zh	非标准变体：应为 韧致辐射
+制动辐射	轫致辐射	deprecated	zh	非标准变体：应为 轫致辐射
 制造准备度	制造就绪度	deprecated	zh	internal:dict-improvements
 剂量上限	剂量限值	forbidden	zh	误译limit(限值≠上限)：正确为 剂量限值
 剂量吸收	吸收剂量	forbidden	zh	internal:dict-improvements
@@ -1880,8 +1880,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 跨场输运	垂直输运	deprecated	zh	非标准：应为 垂直输运 / 横向输运
 路过粒子	通行粒子	forbidden	zh	误译passing：正确为 通行粒子
 轨道丢失	轨道损失	forbidden	zh	误译loss：正确为 轨道损失
-轫致制动辐射	韧致辐射	forbidden	zh	误译：正确为 韧致辐射
-轫致辐射	韧致辐射	forbidden	zh	误用字：轫→韧，正确为 韧致辐射
+轫致制动辐射	轫致辐射	forbidden	zh	误译：正确为 轫致辐射
 转动不稳定性	旋转不稳定性	deprecated	zh	非标准：应为 旋转不稳定性
 转动磁场	旋转磁场	deprecated	zh	非标准：应为 旋转磁场
 转化	嬗变	forbidden	zh	误译transmutation：核物理应为 嬗变
@@ -2124,6 +2123,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 韧脆转变温度位移	韧脆转变温度偏移	deprecated	zh	internal:dict-improvements
 韧脆转换温度	韧脆转变温度	deprecated	zh	非标准(转变≠转换)：应为 韧脆转变温度
 韧脆过渡温度	韧脆转变温度	deprecated	zh	internal:dict-improvements
+韧致辐射	轫致辐射	deprecated	zh	误用字：韧→轫，正确为 轫致辐射
 韩国之星	KSTAR	forbidden	zh	误译(装置名应保留 KSTAR)
 韩国超导托卡马克先进研究装置	KSTAR	deprecated	zh	装置名不译：全称直译，判废（2026-12-02 政策裁决）
 预备安全分析报告	初步安全分析报告	forbidden	zh	误译preliminary：正确为 初步安全分析报告
