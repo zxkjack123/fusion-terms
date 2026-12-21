@@ -3429,3 +3429,29 @@ bremsstrahlung	internal:user-ruling:2026-12-20	2026-12-20 用户：正确的是�
 low-field-side	internal:user-ruling:2026-12-20	2026-12-20 用户裁定：preferred_zh 取 低场侧（GB/T 4960.9—2013 2.1.165 定名 低能磁场区，亦称为低场区，保留为 alias）	lead	2026-12-20
 plasma-radiation	internal:user-ruling:2026-12-21	2026-12-21 用户确认按推荐更正：GB/T 4960.9—2013 2.1.228 等离子体辐射定义原文误作「符合辐射」（同标准 2.1.250 为「复合辐射 recombination radiation」）；定义改「复合辐射」，错字入 recombination-radiation forbidden	lead	2026-12-21
 recombination-radiation	internal:user-ruling:2026-12-21	2026-12-21 用户确认：GB/T 4960.9—2013 2.1.228 原文「符合辐射」为错字，应为「复合辐射」；添加 符合辐射 zh forbidden	lead	2026-12-21
+poloidal-flux	internal:survey:2026-12-21	第3期候选调研报告 §1 #1；2026-12-21 用户批准第一批入库	lead	2026-12-21
+toroidal-flux	internal:survey:2026-12-21	第3期候选调研报告 §1 #2；2026-12-21 用户批准第一批入库	lead	2026-12-21
+intermittency	internal:survey:2026-12-21	第3期候选调研报告 §1 #3；2026-12-21 用户批准第一批入库	lead	2026-12-21
+elm-pacing	internal:survey:2026-12-21	第3期候选调研报告 §1 #4；2026-12-21 用户批准第一批入库	lead	2026-12-21
+detachment-window	internal:survey:2026-12-21	第3期候选调研报告 §1 #5；2026-12-21 用户批准第一批入库	lead	2026-12-21
+radiative-mantle	internal:survey:2026-12-21	第3期候选调研报告 §1 #6；2026-12-21 用户批准第一批入库	lead	2026-12-21
+interchange-mode	internal:survey:2026-12-21	第3期候选调研报告 §1 #7；2026-12-21 用户批准第一批入库	lead	2026-12-21
+ideal-kink-mode	internal:survey:2026-12-21	第3期候选调研报告 §1 #8；2026-12-21 用户批准第一批入库	lead	2026-12-21
+resistive-kink-mode	internal:survey:2026-12-21	第3期候选调研报告 §1 #9；2026-12-21 用户批准第一批入库	lead	2026-12-21
+polarization-drift	internal:survey:2026-12-21	第3期候选调研报告 §1 #10；2026-12-21 用户批准第一批入库	lead	2026-12-21
+classical-transport	internal:survey:2026-12-21	第3期候选调研报告 §1 #11；2026-12-21 用户批准第一批入库	lead	2026-12-21
+neoclassical-conductivity	internal:survey:2026-12-21	第3期候选调研报告 §1 #12；2026-12-21 用户批准第一批入库	lead	2026-12-21
+pitch-angle	internal:survey:2026-12-21	第3期候选调研报告 §1 #13；2026-12-21 用户批准第一批入库	lead	2026-12-21
+pitch-angle-scattering	internal:survey:2026-12-21	第3期候选调研报告 §1 #14；2026-12-21 用户批准第一批入库	lead	2026-12-21
+collision-operator	internal:survey:2026-12-21	第3期候选调研报告 §1 #15；2026-12-21 用户批准第一批入库	lead	2026-12-21
+polarimeter	internal:survey:2026-12-21	第3期候选调研报告 §1 #16；2026-12-21 用户批准第一批入库	lead	2026-12-21
+retarding-field-energy-analyzer	internal:survey:2026-12-21	第3期候选调研报告 §1 #17；2026-12-21 用户批准第一批入库	lead	2026-12-21
+emissive-probe	internal:survey:2026-12-21	第3期候选调研报告 §1 #18；2026-12-21 用户批准第一批入库	lead	2026-12-21
+activation-diagnostic	internal:survey:2026-12-21	第3期候选调研报告 §1 #19；2026-12-21 用户批准第一批入库	lead	2026-12-21
+helium-retention	internal:survey:2026-12-21	第3期候选调研报告 §1 #20；2026-12-21 用户批准第一批入库	lead	2026-12-21
+ceramic-breeders	internal:user-ruling:2026-12-21	2026-12-21 用户：陶瓷增殖层或者陶瓷增殖剂是场景说法，的确没有冒号	lead	2026-12-21
+port-cell	internal:user-ruling:2026-12-21	2026-12-21 用户：ports用「窗口」	lead	2026-12-21
+upper-port	internal:user-ruling:2026-12-21	2026-12-21 用户：ports用「窗口」	lead	2026-12-21
+diagnostic-port	internal:user-ruling:2026-12-21	2026-12-21 用户：ports用「窗口」	lead	2026-12-21
+equatorial-port-extension	internal:user-ruling:2026-12-21	2026-12-21 用户：ports用「窗口」	lead	2026-12-21
+port-axis-direction	internal:user-ruling:2026-12-21	2026-12-21 用户：ports用「窗口」	lead	2026-12-21

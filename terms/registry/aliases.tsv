@@ -4753,7 +4753,7 @@ brazed joint	braze-joint	en	alias	past participle
 偏滤器盒体	divertor-cassette	zh	alias	variant
 偏滤器穹顶板	divertor-dome	zh	alias	plate form
 偏滤器抽气系统	divertor-pumping	zh	alias	system form
-赤道窗口端口	equatorial-port	zh	alias	port form
+赤道窗口端口	equatorial-port	zh	deprecated	非标准：应为 赤道窗口
 磁通守恒壁	flux-conserver	zh	alias	wall form
 充气阀	gas-injection-valve	zh	alias	variant
 超蒸发冷却管	hypervapotron	zh	alias	cooling form
@@ -4762,7 +4762,7 @@ brazed joint	braze-joint	en	alias	past participle
 磁体冷却系统	magnet-cooling	zh	alias	system form
 磁体支撑结构	magnet-structure	zh	alias	support form
 弹丸输运管	pellet-guide-tube	zh	alias	transport form
-端口模块	port-plug	zh	alias	variant
+端口模块	port-plug	zh	forbidden	误译port：正确为 窗口插件
 旋流冷却管	swirl-tube	zh	alias	cooling form
 钨单块结构	tungsten-monoblock	zh	alias	structural form
 真空抽气系统	vacuum-pumping	zh	alias	system form
@@ -6551,13 +6551,15 @@ chilled water system	chilled-water-system	en	preferred	preferred en
 CHWS	chilled-water-system	abbr	preferred	canonical abbr
 chilled-water-system	chilled-water-system	en	alias	hyphenated form
 port cell	port-cell	en	preferred	preferred en
-端口室	port-cell	zh	preferred	preferred zh
+窗口室	port-cell	zh	preferred	preferred zh
+端口室	port-cell	zh	forbidden	误译port：正确为 窗口室
 port-cell	port-cell	en	alias	hyphenated form
 upper port	upper-port	en	preferred	preferred en
-上端口	upper-port	zh	preferred	preferred zh
+上窗口	upper-port	zh	preferred	preferred zh
+上端口	upper-port	zh	forbidden	误译port：正确为 上窗口
 upper-port	upper-port	en	alias	hyphenated form
 diagnostic port	diagnostic-port	en	preferred	preferred en
-诊断端口	diagnostic-port	zh	preferred	preferred zh
+诊断窗口	diagnostic-port	zh	preferred	preferred zh
 diagnostic-port	diagnostic-port	en	alias	hyphenated form
 
 # ---- Batch 80 aliases ----
@@ -7564,9 +7566,9 @@ X射线绕射	x-ray-diffraction	zh	forbidden	误译diffraction(衍射≠绕射)�
 氚承运体	tritium-carrier	zh	forbidden	AI误译carrier(载体≠承运体)：正确为 氚载体
 氚运载体	tritium-carrier	zh	forbidden	AI误译carrier(载体≠运载体)：正确为 氚载体
 # -- diagnostic-port (诊断端口)
-诊断口	diagnostic-port	zh	deprecated	非标准缩略(端口≠口)：应为 诊断端口
-诊断窗口	diagnostic-port	zh	forbidden	误译port(端口≠窗口)：正确为 诊断端口
-诊断港口	diagnostic-port	zh	forbidden	AI误译port(端口≠港口)：正确为 诊断端口
+诊断口	diagnostic-port	zh	deprecated	非标准缩略：应为 诊断窗口
+诊断端口	diagnostic-port	zh	forbidden	误译port：正确为 诊断窗口
+诊断港口	diagnostic-port	zh	forbidden	AI误译port(端口≠港口)：正确为 诊断窗口
 # -- thermal-hydraulic-analysis (热工水力分析)
 热液压分析	thermal-hydraulic-analysis	zh	forbidden	AI误译hydraulic(水力≠液压)：正确为 热工水力分析
 热水力学分析	thermal-hydraulic-analysis	zh	deprecated	非标准(热工水力≠热水力学)：应为 热工水力分析
@@ -9103,7 +9105,8 @@ Elmo波纹环-S	elmo-bumpy-torus-s	zh	preferred	imported from GB/T-4960.9
 middleplane	middleplane	en	preferred	imported from GB/T-4960.9
 中平面	middleplane	zh	preferred	imported from GB/T-4960.9
 equatorial port extension	equatorial-port-extension	en	preferred	imported from GB/T-4960.9
-赤道端口延伸	equatorial-port-extension	zh	preferred	imported from GB/T-4960.9
+赤道窗口延伸	equatorial-port-extension	zh	preferred	imported from GB/T-4960.9
+赤道端口延伸	equatorial-port-extension	zh	forbidden	误译port：正确为 赤道窗口延伸
 ergodic magnetic divertor	ergodic-magnetic-divertor	en	preferred	imported from GB/T-4960.9
 各态历经磁偏滤器	ergodic-magnetic-divertor	zh	preferred	imported from GB/T-4960.9
 error fields	error-field	en	preferred	imported from GB/T-4960.9
@@ -9203,7 +9206,8 @@ plasma heating	plasma-heating	en	preferred	imported from GB/T-4960.9
 poloidal divertor	poloidal-divertor	en	preferred	imported from GB/T-4960.9
 极向偏滤器	poloidal-divertor	zh	preferred	imported from GB/T-4960.9
 port axis direction	port-axis-direction	en	preferred	imported from GB/T-4960.9
-端口轴向	port-axis-direction	zh	preferred	imported from GB/T-4960.9
+窗口轴向	port-axis-direction	zh	preferred	imported from GB/T-4960.9
+端口轴向	port-axis-direction	zh	forbidden	误译port：正确为 窗口轴向
 positive ion neutral injector	positive-ion-neutral-injector	en	preferred	imported from GB/T-4960.9
 正离子-中性束注入器	positive-ion-neutral-injector	zh	preferred	imported from GB/T-4960.9
 profile control	profile-control	en	preferred	imported from GB/T-4960.9
@@ -9307,7 +9311,8 @@ breeder	breeder	en	preferred	imported from GB/T-4960.9
 增殖部件	breeder	zh	preferred	imported from GB/T-4960.9
 burning control	burn-control	en	preferred	imported from GB/T-4960.9
 ceramic breeders	ceramic-breeders	en	preferred	imported from GB/T-4960.9
-陶瓷：增殖层	ceramic-breeders	zh	preferred	imported from GB/T-4960.9
+陶瓷：增殖层	ceramic-breeders	zh	deprecated	误标点：正确为 陶瓷增殖层
+陶瓷增殖层	ceramic-breeders	zh	preferred	2026-12-21 用户：无冒号
 compliant material	compliant-material	en	preferred	imported from GB/T-4960.9
 兼容性材料	compliant-material	zh	preferred	imported from GB/T-4960.9
 conceptual design activity	conceptual-design-activity	en	preferred	imported from GB/T-4960.9
@@ -10792,7 +10797,7 @@ shielding plug	shielding-plug	en	preferred	preferred en
 屏蔽塞	shielding-plug	zh	preferred	preferred zh
 shielding-plug	shielding-plug	en	alias	IME token-only form
 shield plug	shielding-plug	en	alias	short form
-端口屏蔽塞	shielding-plug	zh	alias	port context zh
+窗口屏蔽塞	shielding-plug	zh	alias	port context zh
 radiation survey	radiation-survey	en	preferred	preferred en
 辐射巡测	radiation-survey	zh	preferred	preferred zh
 radiation-survey	radiation-survey	en	alias	IME token-only form
@@ -12016,3 +12021,68 @@ line-integrated electron density	line-integrated-density	en	preferred	preferred 
 线积分密度	line-integrated-density	zh	alias	short form
 玄龙-50U	exl-50u	zh	alias	装置中文名
 玄龙50U	exl-50u	zh	alias	装置中文名无连字符
+极向磁通	poloidal-flux	zh	preferred	preferred zh
+poloidal flux	poloidal-flux	en	preferred	preferred en
+环向磁通	toroidal-flux	zh	preferred	preferred zh
+toroidal flux	toroidal-flux	en	preferred	preferred en
+间歇性	intermittency	zh	preferred	preferred zh
+intermittency	intermittency	en	preferred	preferred en
+ELM起搏	elm-pacing	zh	preferred	preferred zh
+ELM pacing	elm-pacing	en	preferred	preferred en
+脱靶窗口	detachment-window	zh	preferred	preferred zh
+detachment window	detachment-window	en	preferred	preferred en
+辐射幔	radiative-mantle	zh	preferred	preferred zh
+radiative mantle	radiative-mantle	en	preferred	preferred en
+交换模	interchange-mode	zh	preferred	preferred zh
+interchange mode	interchange-mode	en	preferred	preferred en
+理想扭曲模	ideal-kink-mode	zh	preferred	preferred zh
+ideal kink mode	ideal-kink-mode	en	preferred	preferred en
+电阻扭曲模	resistive-kink-mode	zh	preferred	preferred zh
+resistive kink mode	resistive-kink-mode	en	preferred	preferred en
+极化漂移	polarization-drift	zh	preferred	preferred zh
+polarization drift	polarization-drift	en	preferred	preferred en
+经典输运	classical-transport	zh	preferred	preferred zh
+classical transport	classical-transport	en	preferred	preferred en
+新经典电导率	neoclassical-conductivity	zh	preferred	preferred zh
+neoclassical conductivity	neoclassical-conductivity	en	preferred	preferred en
+投掷角	pitch-angle	zh	preferred	preferred zh
+pitch angle	pitch-angle	en	preferred	preferred en
+投掷角散射	pitch-angle-scattering	zh	preferred	preferred zh
+pitch-angle scattering	pitch-angle-scattering	en	preferred	preferred en
+碰撞算子	collision-operator	zh	preferred	preferred zh
+collision operator	collision-operator	en	preferred	preferred en
+偏振仪	polarimeter	zh	preferred	preferred zh
+polarimeter	polarimeter	en	preferred	preferred en
+减速场能量分析仪	retarding-field-energy-analyzer	zh	preferred	preferred zh
+retarding field energy analyzer	retarding-field-energy-analyzer	en	preferred	preferred en
+RFEA	retarding-field-energy-analyzer	abbr	preferred	canonical abbr
+发射探针	emissive-probe	zh	preferred	preferred zh
+emissive probe	emissive-probe	en	preferred	preferred en
+活化诊断	activation-diagnostic	zh	preferred	preferred zh
+activation diagnostic	activation-diagnostic	en	preferred	preferred en
+氦滞留	helium-retention	zh	preferred	preferred zh
+helium retention	helium-retention	en	preferred	preferred en
+poloidal magnetic flux	poloidal-flux	en	alias	expanded en
+toroidal magnetic flux	toroidal-flux	en	alias	expanded en
+radiative plasma mantle	radiative-mantle	en	alias	expanded en
+retarding-field energy analyzer	retarding-field-energy-analyzer	en	alias	hyphenated form
+核融合	nuclear-fusion	zh	forbidden	误用日语/繁体写法：正确为 核聚变
+核融合堆	fusion-reactor	zh	forbidden	正确为 聚变堆
+融合堆	fusion-reactor	zh	forbidden	误译fusion：正确为 聚变堆
+磁性约束	magnetic-confinement	zh	forbidden	正确为 磁约束
+包层毯	blanket	zh	forbidden	误译blanket：正确为 包层
+氚繁殖	tritium-breeding	zh	forbidden	误译breeding：正确为 氚增殖
+当前驱动	current-drive	zh	forbidden	误译current：正确为 电流驱动
+中性梁注入	neutral-beam-injection	zh	forbidden	误译beam：正确为 中性粒子束注入
+梁线	beamlines	zh	forbidden	误译beam：正确为 中性束束线
+烤出	bakeout	zh	forbidden	误译bake：正确为 烘烤除气
+壁条件	wall-conditioning	zh	forbidden	误译conditioning：正确为 壁处理
+功率排气	power-exhaust	zh	forbidden	误译exhaust：正确为 功率排出
+磁体淬火	quench	zh	forbidden	误译quench：超导语境正确为 失超
+腐烂热	decay-heat	zh	forbidden	误译decay：正确为 衰变热
+聚变获得	energy-gain	zh	forbidden	误译gain：正确为 聚变增益（能量增益）
+聚变点燃	ignition	zh	forbidden	误译ignition：正确为 点火
+俯仰角	pitch-angle	zh	forbidden	误译pitch angle：等离子体应为 投掷角
+碰撞操作员	collision-operator	zh	forbidden	误译operator：数学/物理应为 碰撞算子
+汤普森散射	thomson-scattering	zh	forbidden	误译人名 Thomson：正确为 汤姆逊散射
+等离子体护套	debye-sheath	zh	forbidden	误译sheath：等离子体应为 德拜鞘

@@ -1331,7 +1331,7 @@ doublet-device	zh	美国早期的具有肾形截面的非圆截面托卡马克�
 elmo-bumpy-torus	zh	早期磁约束聚变概念，在这种概念中用微波加热产生的高比压电子环使波纹环稳定。	GB/T-4960.9
 elmo-bumpy-torus-s	zh	早期美国国立橡树岭实验室的有24个扇形段的环形磁捕集器。 注：这种捕集器是用微波加热来产生和维持准稳态高温等离子体的。	GB/T-4960.9
 middleplane	zh	赤道平面 equatorial plane 由环向场线圈一半高度确定的水平面。	GB/T-4960.9
-equatorial-port-extension	zh	ITER(2.4.47)主真空室的每个赤道端口由位于真空室壁上的一个孔和一个焊接到该孔凸沿和一个直段上的窗孔短管组成的结构。它焊接到窗口短管上。	GB/T-4960.9
+equatorial-port-extension	zh	ITER(2.4.47)主真空室的每个赤道窗口由位于真空室壁上的一个孔和一个焊接到该孔凸沿和一个直段上的窗孔短管组成的结构。它焊接到窗口短管上。	GB/T-4960.9
 ergodic-magnetic-divertor	zh	用等离子体边界的螺旋线圈系统来扰动等离子体边缘以利于去除杂质的偏滤器。	GB/T-4960.9
 error-field	zh	托卡马克装置环向场和极向场线圈的磁场分布理论上都是轴对称的，但由于磁体线圈形状制造和安装位置的偏差、电流引线、金属部件中的涡流以及铁磁物质等都会导致非轴对称磁场。其中由环向场和极向场线圈安装位置偏差引起的非轴对称磁场是误差场最主要来源。	GB/T-4960.9
 fast-wave-antennas	zh	用于快波电流驱动(FWCD)技术的射频天线。	GB/T-4960.9
@@ -1402,7 +1402,7 @@ plasma-gun	zh	用来产生高速等离子体团的设备。	GB/T-4960.9
 plasma-shutdown	zh	在等离子体燃烧末期，等离子体能量衰减为零的过程。	GB/T-4960.9
 poloidal-divertor	zh	能引出极向磁力线并在极向场中形成分界面的一种偏滤器。	GB/T-4960.9
 poloidal-field-coils	zh	在托卡马克中用于产生极向场的线圈。	GB/T-4960.9
-port-axis-direction	zh	端口延伸部的径向对称轴。	GB/T-4960.9
+port-axis-direction	zh	窗口延伸部的径向对称轴。	GB/T-4960.9
 positive-ion-neutral-injector	zh	由正离子源提供的中性束注入器。	GB/T-4960.9
 profile-control	zh	通过控制压强、密度和电流的径向变化控制不稳定性和改善等离子体约束。	GB/T-4960.9
 pumped-divertor	zh	磁力线进入环绕靶板的抽气室的偏滤器。	GB/T-4960.9
@@ -3998,7 +3998,7 @@ device	en	An object or a piece of equipment that has been designed to do a parti
 device	zh	装置是为完成特定工作而设计制造的物体或设备。	https://www.oxfordlearnersdictionaries.com/definition/english/device
 diagnostic-exposure	zh	见 医疗照射。	translated:IAEA-safety-glossary
 diagnostic-port	en	A port that integrates diagnostic systems.	corpus
-diagnostic-port	zh	诊断端口是集成诊断系统的端口。	corpus
+diagnostic-port	zh	诊断窗口是集成诊断系统的窗口。	corpus
 diagnostic-reference-level	zh	见 水平。	translated:IAEA-safety-glossary
 diagnostics	zh	聚变/核工程术语，对应英文“Diagnostics”。	internal:dict-improvements
 diamagnetic-drift	en	Fluid drift driven by a pressure gradient.	corpus
@@ -5076,7 +5076,7 @@ poloidal-asymmetry	zh	极向不对称性是高Z杂质密度的极向非均匀分
 poloidal-field-coil	en	A coil of the magnet system that produces the poloidal magnetic field of the device, that is, the field in the poloidal direction; the term is not to be confused with PFC, which stands for plasma-facing component.	corpus
 poloidal-field-coil	zh	磁体系统中产生装置极向场的线圈，所产生磁场沿极向方向；该术语不应与缩写PFC相混淆，PFC表示面向等离子体部件。	corpus
 port-cell	en	The ITER space that houses port equipment.	corpus
-port-cell	zh	端口室是 ITER 中布置端口设备的空间。	corpus
+port-cell	zh	窗口室是 ITER 中布置窗口设备的空间。	corpus
 postulated-initiating-event	zh	聚变/核工程术语，指“假设始发事件”这一技术概念。	internal:dict-improvements
 potential-alpha-energy	zh	在 222Rn 或 220Rn 的衰变产物沿衰变链衰变过程中最终释放的总α能量。! 注意，氡衰变产物的定义包括直至但不包括 210Pb 的衰变链。潜在α能量照射量。个体在受 222Rn 或 220Rn 衰变产物照射的时间段内，空气中潜在α能量浓度的时间积分。! 这不是一种潜在照射。用于测量由 222Rn 或 220Rn 衰变产物所致的照射，尤其是职业照射。单位：J·h/m3。	translated:IAEA-safety-glossary
 potential-exposure	zh	前瞻性考虑的照射，预期不会确定地发生，但可能由源处的预期运行事件或事故引起，或由具有概率性质的事件或事件序列引起，包括设备故障和操作失误。! 潜在照射不是一种照射，也不是照射的一种类型。潜在照射在计划照射情形中予以考虑。潜在照射包括因具有概率性质的事件或事件序列中的源所致的前瞻性考虑（即假设的或设定的）照射，包括由事故、设备故障、操作失误、自然事件或现象（如飓风、地震和洪水）以及无意的人类侵入（如在机构控制取消后对近地表处置设施的人类侵入）所致的照射。对于地质处置设施，对不确定的过程和事件的长期作用的评价会导致对长期潜在照射的预测。	translated:IAEA-safety-glossary
@@ -5750,7 +5750,7 @@ unsealed-source	zh	见 源。	translated:IAEA-safety-glossary
 unstructured-mesh	en	A mesh with an irregular, unstructured topology.	corpus
 unstructured-mesh	zh	非结构网格是拓扑不规则的非结构化网格。	corpus
 upper-port	en	One of the port classifications of a tokamak.	corpus
-upper-port	zh	上端口是托卡马克端口分类之一。	corpus
+upper-port	zh	上窗口是托卡马克窗口分类之一。	corpus
 upper-ports	zh	通往 ITER 真空容器的上部入口。18 个上部窗口将为远程操作、诊断、加热和真空系统提供进入容器的通道。	translated:ITER-glossary
 uptake	zh	1. 放射性核素从生物系统的一个部分进入另一部分的各种过程的通称。用于多种情形，尤其用于描述存在若干贡献过程时的总体效应；例如根部摄取，即放射性核素通过植物根系从土壤转移到植物。2. 放射性核素从呼吸道、胃肠道或经由皮肤进入体液的各种过程，或摄入量中通过这些过程进入体液的那一份额。也指从摄入部位转移到身体器官或组织的物质数量。	translated:IAEA-safety-glossary
 uranium	zh	贫化铀（depleted uranium）。235U 质量百分数低于天然铀中所含者的铀。（见 SSR-6（Rev. 1）[2]。）！此用法为《运输条例》[2] 所专有。富集铀（enriched uranium）。235U 质量百分数高于 0.72% 的铀。（见 SSR-6（Rev. 1）[2]。）！此用法为《运输条例》[2] 所专有。高富集铀（HEU）。含 20% 或更多同位素 235U 的铀。HEU 被视为特殊可裂变材料及直接使用材料。（见参考文献 [44]。）即按质量计含 20% 或更多同位素 235U。低富集铀（LEU）。含低于 20% 同位素 235U 的富集铀。LEU 被视为特殊可裂变材料及间接使用材料。（见参考文献 [45]。）即按质量计含低于 20% 同位素 235U。天然铀（natural uranium）。含天然存在的铀同位素分布（按质量计约 99.28% 238U 与 0.72% 235U）的铀（可以是经化学分离的）。（见 SSR-6（Rev. 1）[2]。）！此用法为《运输条例》[2] 所专有。在所有情形下，均存在极少量质量百分数的 234U。包括 234U 在内的天然存在铀同位素分布（按质量计约 99.285% 238U、0.710% 235U 与 0.005% 234U）对应约 48.9% 234U、2.2% 235U 与 48.9% 238U（按活度计）。	translated:IAEA-safety-glossary
@@ -6463,3 +6463,43 @@ pburn	zh	本项目主程序：0D 氢硼（H/B/He）三通道燃料循环 + 芯�
 pburn	en	pBurn: 0D H/B/He fuel-cycle code with a core-edge-wall multi-physics coupling framework.	corpus
 line-integrated-density	zh	沿诊断视线积分的电子密度（单位 m^-2，ne L）；HCN 干涉仪直接测量量。	corpus
 line-integrated-density	en	Electron density integrated along the diagnostic line of sight (unit m^-2, ne L); the direct measurement of an HCN interferometer.	corpus
+poloidal-flux	zh	以磁轴到某磁面的环带为边界的极向磁通量（常用符号 ψ）；在轴对称托卡马克中用作磁面标签。	internal:survey:2026-12-21
+poloidal-flux	en	Poloidal magnetic flux through the toroidal ribbon bounded by the magnetic axis and a flux surface; commonly used as a flux-surface label in axisymmetric tokamaks.	internal:survey:2026-12-21
+toroidal-flux	zh	穿过由环向闭合回路所围成的极向截面圆盘的磁通量（常用符号 Φ）；与极向磁通一起定义安全因子 q。	internal:survey:2026-12-21
+toroidal-flux	en	Toroidal magnetic flux through the poloidal cross-section bounded by a toroidal loop; used with the poloidal flux in the definition of the safety factor q.	internal:survey:2026-12-21
+intermittency	zh	刮削层中由 blob/filament 引起的间歇性、非高斯涨落与输运特征。	internal:survey:2026-12-21
+intermittency	en	Intermittent, non-Gaussian fluctuations and transport in the scrape-off layer associated with blob/filament events.	internal:survey:2026-12-21
+elm-pacing	zh	通过弹丸注入、垂直位移踢动等主动触发，提高 ELM 频率以降低单次能量损失的 ELM 控制方法。	internal:survey:2026-12-21
+elm-pacing	en	ELM control method that actively triggers ELMs (e.g. pellet injection or vertical kicks) at higher frequency to reduce the energy lost per event.	internal:survey:2026-12-21
+detachment-window	zh	给定磁位形下可实现稳定偏滤器脱靶的参数区间（密度、功率、杂质注入等）。	internal:survey:2026-12-21
+detachment-window	en	Parameter range (density, power, impurity seeding, etc.) over which stable divertor detachment can be maintained for a given magnetic configuration.	internal:survey:2026-12-21
+radiative-mantle	zh	通过杂质辐射在等离子体边缘形成的冷辐射边界层（TEXTOR 的 radiative mantle）。	internal:survey:2026-12-21
+radiative-mantle	en	Cold, radiating plasma boundary layer formed by impurity radiation at the plasma edge (radiative mantle, as in TEXTOR).	internal:survey:2026-12-21
+interchange-mode	zh	压力梯度与不利磁曲率驱动的 MHD 交换不稳定性。	internal:survey:2026-12-21
+interchange-mode	en	MHD interchange instability driven by pressure gradient and unfavourable magnetic curvature.	internal:survey:2026-12-21
+ideal-kink-mode	zh	忽略等离子体电阻的理想 MHD 扭曲不稳定性。	internal:survey:2026-12-21
+ideal-kink-mode	en	Ideal MHD kink instability neglecting plasma resistivity.	internal:survey:2026-12-21
+resistive-kink-mode	zh	有限电阻下的扭曲不稳定性。	internal:survey:2026-12-21
+resistive-kink-mode	en	Kink instability in the presence of finite plasma resistivity.	internal:survey:2026-12-21
+polarization-drift	zh	时变电场或时变垂直力下带电粒子的惯性漂移。	internal:survey:2026-12-21
+polarization-drift	en	Inertial drift of a charged particle caused by a time-varying electric field or perpendicular force.	internal:survey:2026-12-21
+classical-transport	zh	只计两体碰撞、忽略环形几何效应的等离子体输运。	internal:survey:2026-12-21
+classical-transport	en	Plasma transport due to binary collisions only, neglecting toroidal geometry effects.	internal:survey:2026-12-21
+neoclassical-conductivity	zh	环形位形下包含俘获粒子与碰撞修正的新经典电导率。	internal:survey:2026-12-21
+neoclassical-conductivity	en	Neoclassical conductivity in toroidal geometry, including trapped-particle and collisional corrections.	internal:survey:2026-12-21
+pitch-angle	zh	带电粒子速度与磁力线方向的夹角（常用符号 α 或 θ_p）。	internal:survey:2026-12-21
+pitch-angle	en	Angle between a charged particle's velocity and the direction of the magnetic field.	internal:survey:2026-12-21
+pitch-angle-scattering	zh	库仑碰撞引起的投掷角扩散（动理学碰撞算子中的一项）。	internal:survey:2026-12-21
+pitch-angle-scattering	en	Diffusion in pitch angle due to Coulomb collisions (a term in the kinetic collision operator).	internal:survey:2026-12-21
+collision-operator	zh	动理学方程右端的碰撞项算子（如 Landau/Fokker-Planck 碰撞算子）。	internal:survey:2026-12-21
+collision-operator	en	Collision term operator on the right-hand side of a kinetic equation (e.g. Landau/Fokker-Planck collision operator).	internal:survey:2026-12-21
+polarimeter	zh	测量磁化等离子体法拉第旋转角、与干涉仪联合反演电流密度/极向磁场的诊断仪。	internal:survey:2026-12-21
+polarimeter	en	Diagnostic that measures the Faraday rotation angle of magnetized plasma; combined with interferometry it yields current density and poloidal field profiles.	internal:survey:2026-12-21
+retarding-field-energy-analyzer	zh	利用减速栅测量等离子体边界离子能量分布的探针式能量分析仪。	internal:survey:2026-12-21
+retarding-field-energy-analyzer	en	Probe-based energy analyzer using a retarding grid to measure ion energy distributions in the plasma boundary.	internal:survey:2026-12-21
+emissive-probe	zh	通过加热灯丝发射电子流、以悬浮电位直接测量等离子体空间电位的探针。	internal:survey:2026-12-21
+emissive-probe	en	Probe that uses thermionic electron emission to measure the plasma potential directly from its floating potential.	internal:survey:2026-12-21
+activation-diagnostic	zh	通过活化样品经中子辐照后的 γ 计数/能谱测量聚变中子产额与能谱的诊断方法。	internal:survey:2026-12-21
+activation-diagnostic	en	Neutron diagnostic that uses activation samples and gamma counting to measure fusion neutron yield and energy spectrum.	internal:survey:2026-12-21
+helium-retention	zh	氦在面向等离子体材料中的滞留、起泡与释放行为及其库存量。	internal:survey:2026-12-21
+helium-retention	en	Retention of helium in plasma-facing materials, including bubble formation, release, and inventory.	internal:survey:2026-12-21

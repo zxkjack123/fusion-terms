@@ -17,6 +17,7 @@
 
 ### Added
 
+- registry：2026-12-21 按第 3 期候选调研第一批入库 **20 个概念**（极向/环向磁通、间歇性、ELM起搏、脱靶窗口、辐射幔、交换模、理想/电阻扭曲模、极化漂移、经典输运、新经典电导率、投掷角、投掷角散射、碰撞算子、偏振仪、减速场能量分析仪、发射探针、活化诊断、氦滞留），各配中英定义、preferred/别名与 evidence；同批将 20 条直译写法加入 `forbidden`（核融合、当前驱动、中性梁注入、壁条件、原子护套等）。明细见 `docs/notes/聚变术语候选调研-2026-12-21.md`。#T-6764
 - registry：2026-12-20 从 pB-Fuel-Cycle 与新奥（ENN）沟通语料补 18 个概念 / 57 条别名 / 36 条定义 / 19 条证据：`axuv`、`hcn-interferometer`、`gitr`、`heat`、`ascot5`、`rustbca`、`xolotl`、`freegs`、`torax`、`ehl-2`（和龙二号装置）、`diborane`（乙硼烷）、`nuclear-reaction-analysis`（核反应分析）、`diamagnetic-stored-energy`（抗磁储能 W_dia）、`estimated-loss-power`（损失功率 PL）、`separatrix-power`（过圈功率 P_sep）、`taudia`、`pburn`、`line-integrated-density`；`exl-50u` 补 `玄龙-50U`/`玄龙50U` 中文名别名。明细见 `docs/notes/与新奥沟通术语补充-2026-12-20.md`。
 - registry：2026-12-20 新增概念 `cross-section-view`（截面图 / cross-sectional view）——几何模型输出的平面截面视图，不指核反应截面；`切片`、`切片图` 入 forbidden 替换（建议→截面图），`剖视图` 记 alias；evidence 记 2026-12-20 用户指正（几何图不称「切片」；x-y 截面 z 值须与 BEST 数据提取楼层一致）。重新导出 `artifacts/terminology_substitutions.tsv` 与 `artifacts/translation_dict.json`。
 - registry：2026-12-10 待裁定清单（P1–P5、N1/N3/N6）落库——P1 统一到「脱附」（`激光诱导脱附光谱` 升 preferred，
@@ -65,6 +66,7 @@
 
 ### Fixed
 
+- registry：`ceramic-breeders` preferred_zh「陶瓷：增殖层」改「陶瓷增殖层」（`陶瓷增殖剂` 仍归 `ceramic-breeder`；2026-12-21 用户确认无冒号）；port 类术语统一用「窗口」：`port-cell`→窗口室、`upper-port`→上窗口、`diagnostic-port`→诊断窗口、`equatorial-port-extension`→赤道窗口延伸、`port-axis-direction`→窗口轴向，旧写法转 forbidden/deprecated，定义与 allowlist 同步。#T-6764
 - registry：`plasma-radiation` 的 zh 定义中「符合辐射」改为「复合辐射」（GB/T 4960.9—2013 2.1.228 原文错字；同标准 2.1.250 为「复合辐射 recombination radiation」）；`符合辐射` 进入 `recombination-radiation` 的 forbidden，防再误用。#T-6764
 - registry：`low-field-side` 的 preferred_zh 由「低能磁场区」改为「低场侧」（GB/T 定名保留为 alias，补 LFS）；`bremsstrahlung` 正字改为「轫致辐射」（原「韧致辐射 forbidden」行改「韧致辐射 deprecated」），定义与 allowlist 同步。#T-6764
 - `fusion-term-lint`：英文坏词改为大小写不敏感匹配（46/54 条英文坏词首字母小写，句首大写原本漏报）；

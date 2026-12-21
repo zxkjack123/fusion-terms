@@ -1536,9 +1536,9 @@ burn-phase	concept	燃烧阶段	Burn Phase		active	D-T 燃烧运行阶段	corpus
 # retired (merged): plasma-termination -> plasma-shutdown (T-5259)
 component-cooling-water-system	system	部件冷却水系统	Component Cooling Water System	CCWS	active	ITER PBS 27	corpus
 chilled-water-system	system	冷冻水系统	Chilled Water System	CHWS	active	ITER PBS 28	corpus
-port-cell	concept	端口室	Port Cell		active	ITER 端口设备布置空间	corpus
-upper-port	concept	上端口	Upper Port		active	托卡马克端口分类	corpus
-diagnostic-port	concept	诊断端口	Diagnostic Port		active	诊断系统集成端口	corpus
+port-cell	concept	窗口室	Port Cell		active	ITER 窗口设备布置空间；2026-12-21 用户：ports 用「窗口」	corpus
+upper-port	concept	上窗口	Upper Port		active	托卡马克窗口分类；2026-12-21 用户：ports 用「窗口」	corpus
+diagnostic-port	concept	诊断窗口	Diagnostic Port		active	诊断系统集成窗口；2026-12-21 用户：ports 用「窗口」	corpus
 
 # ==== Batch 80: water chemistry, cryogenics, magnet protection, standards & QA ====
 hydrogen-water-chemistry	method	加氢水化学	Hydrogen Water Chemistry	HWC	active	ITER TCWS 基线水化学控制方案	corpus
@@ -2779,7 +2779,7 @@ doublet-device	nuclear-fusion	双流器装置	doublet device		active		GB/T-4960.
 elmo-bumpy-torus	nuclear-fusion	Elmo波纹环	Elmo bumpy torus	EBT	active		GB/T-4960.9
 elmo-bumpy-torus-s	nuclear-fusion	Elmo波纹环-S	Elmo bumpy torus-S	EBT-S	active		GB/T-4960.9
 middleplane	nuclear-fusion	中平面	middleplane		active		GB/T-4960.9
-equatorial-port-extension	nuclear-fusion	赤道端口延伸	equatorial port extension		active		GB/T-4960.9
+equatorial-port-extension	nuclear-fusion	赤道窗口延伸	equatorial port extension		active	GB/T 4960.9 原文作「赤道端口延伸」；2026-12-21 用户：ports 用「窗口」	GB/T-4960.9
 ergodic-magnetic-divertor	nuclear-fusion	各态历经磁偏滤器	ergodic magnetic divertor		active		GB/T-4960.9
 fast-wave-antennas	nuclear-fusion	快波天线	fast wave antennas		active		GB/T-4960.9
 fast-wave-current-drive	nuclear-fusion	快波电流驱动	fast wave current drive	FWCD	active		GB/T-4960.9
@@ -2827,7 +2827,7 @@ particle-exhaust	nuclear-fusion	粒子抽运	particle exhaust		active		GB/T-4960
 pinch-device	nuclear-fusion	箍缩装置	pinch device		active		GB/T-4960.9
 plasma-heating	nuclear-fusion	等离子体加热	plasma heating		active		GB/T-4960.9
 poloidal-divertor	nuclear-fusion	极向偏滤器	poloidal divertor		active		GB/T-4960.9
-port-axis-direction	nuclear-fusion	端口轴向	port axis direction		active		GB/T-4960.9
+port-axis-direction	nuclear-fusion	窗口轴向	port axis direction		active	GB/T 4960.9 原文作「端口轴向」；2026-12-21 用户：ports 用「窗口」	GB/T-4960.9
 positive-ion-neutral-injector	nuclear-fusion	正离子-中性束注入器	positive ion neutral injector		active		GB/T-4960.9
 profile-control	nuclear-fusion	分布控制	profile control		active		GB/T-4960.9
 pumped-divertor	nuclear-fusion	抽气偏滤器	pumped divertor		active		GB/T-4960.9
@@ -2876,7 +2876,7 @@ blanket-materials	nuclear-fusion	包层材料	blanket materials		active		GB/T-49
 blanket-shield	nuclear-fusion	包层屏蔽	blanket shield		active		GB/T-4960.9
 borated-concrete	nuclear-fusion	含硼混凝土	borated concrete		active		GB/T-4960.9
 breeder	nuclear-fusion	增殖部件	breeder		active		GB/T-4960.9
-ceramic-breeders	nuclear-fusion	陶瓷：增殖层	ceramic breeders		active		GB/T-4960.9
+ceramic-breeders	nuclear-fusion	陶瓷增殖层	ceramic breeders		active	GB/T 4960.9 2.4.20 原行标点误作「陶瓷：增殖层」；2026-12-21 用户：无冒号，改 陶瓷增殖层	GB/T-4960.9
 compliant-material	nuclear-fusion	兼容性材料	compliant material		active		GB/T-4960.9
 conceptual-design-activity	nuclear-fusion	概念设计活动	conceptual design activity	CDA	active		GB/T-4960.9
 cordey-pass	nuclear-fusion	"科第"通路	"Cordey" Pass		active		GB/T-4960.9
@@ -3580,3 +3580,23 @@ separatrix-power	metric	过圈功率	separatrix power	P_sep	active	过最外闭�
 taudia	metric	抗磁能量约束时间	diamagnetic energy confinement time	TAUDIA	active	EXL-50U 的 TAUDIA = W_dia / PL（PL 为该装置口径）；与 τ_E 不是同一算式。	corpus
 pburn	code	pBurn 氢硼燃料循环多物理耦合仿真平台	pBurn		active	本项目主程序：0D 氢硼（H/B/He）燃料循环 + 芯部/边界/壁面多物理耦合框架。	corpus
 line-integrated-density	metric	线积分电子密度	line-integrated electron density		active	沿诊断视线积分的电子密度（单位 m^-2），ne L；HCN 干涉仪直接测量量。	corpus
+poloidal-flux	metric	极向磁通	poloidal flux		active		corpus
+toroidal-flux	metric	环向磁通	toroidal flux		active		corpus
+intermittency	concept	间歇性	intermittency		active		corpus
+elm-pacing	method	ELM起搏	ELM pacing		active		corpus
+detachment-window	concept	脱靶窗口	detachment window		active		corpus
+radiative-mantle	concept	辐射幔	radiative mantle		active	中文译名待核；候选调研报告 §1 #6	corpus
+interchange-mode	concept	交换模	interchange mode		active		corpus
+ideal-kink-mode	concept	理想扭曲模	ideal kink mode		active		corpus
+resistive-kink-mode	concept	电阻扭曲模	resistive kink mode		active		corpus
+polarization-drift	concept	极化漂移	polarization drift		active		corpus
+classical-transport	concept	经典输运	classical transport		active		corpus
+neoclassical-conductivity	metric	新经典电导率	neoclassical conductivity		active		corpus
+pitch-angle	metric	投掷角	pitch angle		active		corpus
+pitch-angle-scattering	concept	投掷角散射	pitch-angle scattering		active		corpus
+collision-operator	concept	碰撞算子	collision operator		active		corpus
+polarimeter	diagnostic	偏振仪	polarimeter		active		corpus
+retarding-field-energy-analyzer	diagnostic	减速场能量分析仪	retarding field energy analyzer	RFEA	active		corpus
+emissive-probe	diagnostic	发射探针	emissive probe		active		corpus
+activation-diagnostic	diagnostic	活化诊断	activation diagnostic		active		corpus
+helium-retention	metric	氦滞留	helium retention		active		corpus
