@@ -3455,3 +3455,86 @@ upper-port	internal:user-ruling:2026-12-21	2026-12-21 用户：ports用「窗口
 diagnostic-port	internal:user-ruling:2026-12-21	2026-12-21 用户：ports用「窗口」	lead	2026-12-21
 equatorial-port-extension	internal:user-ruling:2026-12-21	2026-12-21 用户：ports用「窗口」	lead	2026-12-21
 port-axis-direction	internal:user-ruling:2026-12-21	2026-12-21 用户：ports用「窗口」	lead	2026-12-21
+iter-engineering-basis-handbook	ITER-EBH-Vol1-Ch01	The objective of the ITER Engineering Basis Handbook is clear: to document the development of the engineering design and construction knowhow of ITER from its conceptual principles, safeguarding its legacy, and preventing the loss of this invaluable knowledge.	lead	2026-12-22
+hold-point	ITER-EBH-Vol1-Ch07-1	those related to the clearance of the hold points placed by French Nuclear Safety Authorities requiring a full justification of the design with respect to loading conditions including load combinations.	lead	2026-12-22
+configuration-control	ITER-EBH-Vol1-Ch06	By extracting the key design details that needed to be more widely known outside each system, a more useful document for overall configuration control resulted – the PID.	lead	2026-12-22
+plant-breakdown-structure	ITER-EBH-Vol1-Ch08-3	The preparation and acceptance of a Design Plan for each system to be designed in accordance with the Plant Breakdown Structure;	lead	2026-12-22
+design-change-request	ITER-EBH-Vol1-Ch07-1	formal systems to track identified issues and all design changes through design change requests (DCRs) were put in place after a point design review meeting held in Autumn 2001.	lead	2026-12-22
+project-change-request	ITER-EBH-Vol1-Ch06	One important successful initiative was the creation of a contingency fund (the "Reserve Fund") at project level that did not exist before, to be used for paying for approved Project Change Requests (PCRs) or other approved extra cost	lead	2026-12-22
+design-validation-and-qualification	ITER-EBH-Vol1-Ch07-3	Design validation and qualification through research, development, and demonstration (RD&D)	lead	2026-12-22
+design-review	ITER-EBH-Vol1-Ch04	As a result of a Design Review undertaken in 2007–2008, two additional sets of in-vessel coil systems were added in the ITER design baseline	lead	2026-12-22
+technical-specification	ITER-EBH-Vol1-Ch04	ITER is a FOAK fusion facility based on its scale, technical specifications, and integration of systems, but is also a FOAK for licensing.	lead	2026-12-22
+start-of-research-operation	ITER-EBH-Vol1-Ch03	An initial temporary “first wall” is installed, to be used up to full plasma current, to protect the shield blocks and vacuum vessel with no risk of water leaks during a "Start of Research Operations (SRO)" testing phase.	lead	2026-12-22
+system-requirement	ITER-EBH-Vol1-Ch08-3	Architecture definition, whose purpose was to generate system architecture alternatives and to select the most appropriate one that framed stakeholder concerns and met system requirements.	lead	2026-12-22
+integrated-product-team	ITER-EBH-Vol1-Ch08-5	to deal with this situation an important step was the creation of the Integrated Product Teams (IPT) around 2008- 2009.	lead	2026-12-22
+project-baseline	ITER-EBH-Vol1-Ch05	the ITER Members received a proposed update of the project baseline.	lead	2026-12-22
+change-control-board	ITER-EBH-Vol1-Ch07-2	The meeting worked closely with the Change Control Boards (see 8.3.2.1.3) for any significant changes.	lead	2026-12-22
+tokamak-complex	ITER-EBH-Vol1-Ch04	Some 400,000 t rests on the lower basemat of the Tokamak Complex including the buildings, the 23,000 t machine and equipment.	lead	2026-12-22
+nuclear-safety	ITER-EBH-Vol1-Ch04	Nuclear safety is a top priority issue for the ITER project, its staff and workers on site, and local population and the environment.	lead	2026-12-22
+asn	ITER-EBH-Vol1-Ch06	The relation with the French Regulator, ASN, was established based on the existing legislation mainly designed for fission plants.	lead	2026-12-22
+inb	ITER-EBH-Vol1-Ch08-1	Under French regulations, ITER is categorized as a Basic Nuclear Installation (Installation Nucléaire de Base, INB), because both its tritium inventory and activated materials inventory exceeds their respective thresholds (around 27g for tritium).	lead	2026-12-22
+iter-document-management	ITER-EBH-Vol1-Ch06	such as the document management system (IDM) as well as other similar tools within ICP (ITER Collaborative Platform) and the quality control programmes.	lead	2026-12-22
+iter-management-and-quality-program	ITER-EBH-Vol1-Ch08-2	The ITER Management and Quality Program (MQP) is maintained by the IO in close collaboration with the DAs.	lead	2026-12-22
+shielding-blanket	ITER-EBH-Vol1-Ch04	The shielding blanket system consists of 440 blanket modules, each module consisting of a FW panel atached to a shield block itself atached to the vacuum vessel.	lead	2026-12-22
+assembly-hall	ITER-EBH-Vol1-Ch06	the Assembly Hall became a steel frame structure, rather than the originally envisaged concrete structure.	lead	2026-12-22
+neutral-beam-injector	ITER-EBH-Vol1-Ch03	All systems, including the disruption mitigation system, will be fully tested during the SRO phase except those linked with tritium and the Neutral Beam Injectors.	lead	2026-12-22
+design-integration	ITER-EBH-Vol1-Ch03	several unforeseen technical challenges related to design integration and fabrication emerged, leading to cost overruns and schedule slippages.	lead	2026-12-22
+non-conformity	ITER-EBH-Vol1-Ch08-1	Here, too, ASN were concerned about the ability of the IO to be notified of non-conformities and to follow-up corrective actions.	lead	2026-12-22
+first-wall-armour	ITER-EBH-Vol1-Ch06	would consist of a first wall armoured against the high heat loads expected, mounted on a steel shield with cooling channels.	lead	2026-12-22
+compact-stellarator	ITER-EBH-Vol1-Ch09	Some effort was devoted to study compact stellarators comparable in size to advanced tokamaks to reduce capital costs, but this compactness was found to introduce complexity to all power core components	lead	2026-12-22
+planar-coil	internal:pm-task:6828	Planar Coil | 平面线圈 | 4 | 磁体/仿星器	lead	2026-12-22
+helical-coil	ITER-EBH-Vol1-Ch09	A key breakthrough for modern stellarators has been the inception of (non-planar) modular coils [40] that provide much more freedom and flexibility in design compared to classical stellarators that rely on large helical coils.	lead	2026-12-22
+current-sharing-temperature	ITER-EBH-Vol1-Ch07-3	This full charge was followed by a comprehensive test programme including current-sharing temperature measurements, AC loss measurements, fast ramp-up and fast discharges	lead	2026-12-22
+cassette-body	ITER-EBH-Vol1-Ch07-1	The cassette body must then at least withstand the neutron dose corresponding to 1MWa/m<sup>2</sup> neutron wall loading at the outboard first wall.	lead	2026-12-22
+design-verification	ITER-EBH-Vol1-Ch08-3	The verification of the compliance of the design with the specified requirements through the System Design Review at the end of each phase and the Design Compliance Matrix that provides evidence that the product of the phase is fulfilling the input for	lead	2026-12-22
+public-inquiry	ITER-EBH-Vol1-Ch08-1	In parallel with these examinations of the IO documents, a public inquiry was convened by the Préfet (local government chief).	lead	2026-12-22
+system-integration	ITER-EBH-Vol1-Ch09	a prototype or a demonstration plant is required especially, to demonstrate the overall system integration of the plant.	lead	2026-12-22
+demonstration-power-plant	ITER-EBH-Vol1-Ch04	It undoubtedly represents the critical step from today’s magnetic confinement fusion (MCF) experiments to future fusion energy demonstration power plants.	lead	2026-12-22
+iter-agreement	ITER-EBH-Vol1-Ch03	As signatories to the ITER Agreement, the seven members agreed to share the cost of project construction, operation and decommissioning, and share in the experimental results and intellectual property generated by the project.	lead	2026-12-22
+detailed-design	ITER-EBH-Vol1-Ch07-1	The main design parameters remained unchanged from the Detailed Design.	lead	2026-12-22
+plant-system	ITER-EBH-Vol1-Ch04	Designing and constructing the tokamak, auxiliary and plant systems which make up the ITER facility have necessitated extensive R&D programmes	lead	2026-12-22
+quality-management	ITER-EBH-Vol1-Ch08-2	Deploy an integrated quality management approach by the IO and the seven DAs to optimize resource allocation and effectiveness, and to ensure highquality products.	lead	2026-12-22
+neutron-irradiation	ITER-EBH-Vol1-Ch07-1	improving neutron fluence capability in view of the degradation in thermal conductivity of graphite under intense neutron irradiation.	lead	2026-12-22
+procurement-sharing	ITER-EBH-Vol1-Ch06	Once it was clear where ITER was to be built, it was possible to divide up the in-kind procurement, representing around 90% of the direct construction cost of the project, amongst the participants	lead	2026-12-22
+plasma-diagnostics	ITER-EBH-Vol1-Ch03	systems and tools, plasma diagnostics, and port plug integration, ITER central control, and plant system integration, and test blanket modules.	lead	2026-12-22
+detritiation-system	ITER-EBH-Vol1-Ch03	the nuclear buildings including ventilation, fire protection and detritiation systems;	lead	2026-12-22
+iter-council	ITER-EBH-Vol1-Ch08-3	The ITER Council (IC) is the principal organ of the ITER Organization governance and is composed of Representatives of the Members.	lead	2026-12-22
+stac	ITER-EBH-Vol1-Ch08-3	The terms of reference of the Science and Technical Advisory Commitee (STAC), as also approved by the ITER Council	lead	2026-12-22
+mac	ITER-EBH-Vol1-Ch08-3	The terms of reference of the Management Advisory Commitee (MAC), as approved by the ITER Council	lead	2026-12-22
+coil-winding	ITER-EBH-Vol1-Ch06	to test various toroidal field D-coil winding technologies.	lead	2026-12-22
+cryogenic-system	ITER-EBH-Vol1-Ch04	transfer the large currents from room-temperature power supplies to very low-temperature superconducting coils at a minimal heat load to the cryogenic system.	lead	2026-12-22
+environmental-impact	ITER-EBH-Vol1-Ch06	Such a debate is required in France for all projects with a significant social and environmental impact	lead	2026-12-22
+creation-decree	ITER-EBH-Vol1-Ch05	November 2012: Landmark decree for ITER - The decree authorising the ITER Organization to create the ITER Installation nucléaire de base (INB) in Saint-Paul-lez-Durance is published in the Journal Officiel de la République Française	lead	2026-12-22
+vacuum-vessel-pressure-suppression-system	ITER-EBH-Vol1-Ch07-1	VV pressure suppression system (VVPSS): The layout of the VVPSS was modified to include the connections at the NB ports, double rupture disks	lead	2026-12-22
+project-requirements	ITER-EBH-Vol1-Ch04	as defined in the Project Specifications and Project Requirements [5].	lead	2026-12-22
+machine-assembly	ITER-EBH-Vol1-Ch01	with construction and manufacturing well advanced, and machine assembly fully underway.	lead	2026-12-22
+iter-collaborative-platform	ITER-EBH-Vol1-Ch06	such as the document management system (IDM) as well as other similar tools within ICP (ITER Collaborative Platform) and the quality control programmes.	lead	2026-12-22
+joint-central-team	ITER-EBH-Vol1-Ch06	decide the strength and main structure of the Joint Central Team (JCT), approve the design basis and any significant changes	lead	2026-12-22
+feat	ITER-EBH-Vol1-Ch06	The machine that resulted was initially known as ITER-FEAT (Fusion Energy Advanced Tokamak) to distinguish it from the reference design of 1998, before becoming just "ITER"	lead	2026-12-22
+interface-sheet	ITER-EBH-Vol1-Ch08-3	Interface Sheet-IS (Preliminary Functional and Physical Interfaces)	lead	2026-12-22
+pressure-suppression	ITER-EBH-Vol1-Ch07-1	The internal pressure under LOCA would be limited to 0.2MPa by an overpressure suppression system (rupture disks) venting to the stack.	lead	2026-12-22
+technical-advisory-committee	ITER-EBH-Vol1-Ch06	Revision to the governance of the project were also proposed, in particularly advocating for increased engineering expertise in TAC and a more independent MAC.	lead	2026-12-22
+gas-injection-system	internal:report:2026-12-21	1) Annex 2 将硼化（boronisation）废气送往氚工厂，并在 IC-1.2 验证气体注入（GIS），但 Annex 2 又把“full tritium plant online coupling”排除在 IC-1 之外。	lead	2026-12-22
+nuclide	internal:report:2026-12-21	- **核素（nuclide）不守恒**：¹¹B 被消耗、α 生成，各核素分库存量都变；	lead	2026-12-22
+in-vessel-component	ITER-EBH-Vol1-Ch03	remote handling technology for maintenance of in-vessel components such as blanket module and divertor cassete.	lead	2026-12-22
+domestic-agencies	ITER-EBH-Vol1-Ch03	with finance and technical work and deliverables under the responsibility of each Member's Domestic Agencies (DAs) in accordance with the Procurement Arrangement	lead	2026-12-22
+procurement-arrangement	ITER-EBH-Vol1-Ch03	in accordance with the Procurement Arrangement concluded between ITER Organization (IO) and each DA.	lead	2026-12-22
+configuration-management	ITER-EBH-Vol1-Ch06	Configuration management would be accomplished through design integration and technical coordination meetings to notify and coordinate change in the design.	lead	2026-12-22
+tungsten-monoblock	ITER-EBH-Vol1-Ch04	considered flat schedule, saddle-block and monoblock armour geometries for the divertor	lead	2026-12-22
+engineering-design-activity	ITER-EBH-Vol1-Ch03	concerning the site where the Engineering Design Activities (EDA) should be carried out.	lead	2026-12-22
+conceptual-design-activity	ITER-EBH-Vol1-Ch07-1	since the start of the Conceptual Design Activities (CDA) in 1988	lead	2026-12-22
+lower-hybrid-wave	ITER-EBH-Vol1-Ch04	a lower-hybrid resonance heating (LHRH) system was never considered to be a day one baseline H&CD system	lead	2026-12-22
+electron-cyclotron-wave	ITER-EBH-Vol1-Ch04	including the use of the electron cyclotron (EC) and ion cyclotron (IC) heating and current drive (H&CD).	lead	2026-12-22
+ion-cyclotron-resonance-heating	ITER-EBH-Vol1-Ch04	including the use of the electron cyclotron (EC) and ion cyclotron (IC) heating and current drive (H&CD).	lead	2026-12-22
+inertial-confinement-fusion	ITER-EBH-Vol1-Ch09	Future fusion reactors, either with magnetic- or inertial confinement, will be affected by a high degree of complexity	lead	2026-12-22
+permeation	ITER-EBH-Vol1-Ch09	coatings to form tritium permeation barriers would be required.	lead	2026-12-22
+licensing	ITER-EBH-Vol1-Ch04	By virtue of its tritium inventory, ITER falls in scope of nuclear licensing as an INB along with fission reactors	lead	2026-12-22
+remedy	ITER-EBH-Vol1-Ch08-1	Here, too, ASN were concerned about the ability of the IO to be notified of non-conformities and to follow-up corrective actions.	lead	2026-12-22
+breeding-blanket	ITER-EBH-Vol1-Ch06	Whether to incorporate a basic breeder blanket for this phase	lead	2026-12-22
+nbtf	ITER-EBH-Vol1-Ch04	A large neutral beam test facility has been built and is operating in Padua, Italy	lead	2026-12-22
+atmosphere-detritiation-system	ITER-EBH-Vol1-Ch07-1	Having identified the complexity of the control of the Atmosphere Detritiation System and Venting and Detritiation system	lead	2026-12-22
+quality-control	ITER-EBH-Vol1-Ch03	triggered other impacts such as backlogs in maritime shipping and challenges in conducting quality control inspections.	lead	2026-12-22
+radiation-zoning	ITER-EBH-Vol1-Ch07-1	the detailed design of the nuclear buildings was aligned to the radiological and fire zonings as defined in the RPrS.	lead	2026-12-22
+manufacturing-readiness-level	ITER-EBH-Vol1-Ch07-1	The issue of the detailed construction design at Manufacturing Readiness Review stage	lead	2026-12-22
+d-t-operation	ITER-EBH-Vol1-Ch04	First Deuterium-Tritium operation phase (DT-1): In this phase, DT plasma scenarios will be developed to demonstrate the atainment of the key project goal of 500 MW of fusion power	lead	2026-12-22
+bioshield	ITER-EBH-Vol1-Ch07-1	The bio-shield function would now be provided by the building concrete outside the cryostat.	lead	2026-12-22

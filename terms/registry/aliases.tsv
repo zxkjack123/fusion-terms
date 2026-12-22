@@ -12086,3 +12086,210 @@ retarding-field energy analyzer	retarding-field-energy-analyzer	en	alias	hyphena
 碰撞操作员	collision-operator	zh	forbidden	误译operator：数学/物理应为 碰撞算子
 汤普森散射	thomson-scattering	zh	forbidden	误译人名 Thomson：正确为 汤姆逊散射
 等离子体护套	debye-sheath	zh	forbidden	误译sheath：等离子体应为 德拜鞘
+
+# ---- Imported from ITER-EBH-Vol1 / 2026-12-21 report (2026-12-22) ----
+Engineering Basis Handbook	iter-engineering-basis-handbook	en	preferred	preferred en
+工程基准手册	iter-engineering-basis-handbook	zh	preferred	preferred zh
+EBH	iter-engineering-basis-handbook	abbr	preferred	canonical abbr
+ITER Engineering Basis Handbook	iter-engineering-basis-handbook	en	alias	full title
+《ITER 工程基准手册》	iter-engineering-basis-handbook	zh	alias	书名号形式
+Hold Point	hold-point	en	preferred	preferred en
+停工待检点	hold-point	zh	preferred	preferred zh
+控制点	hold-point	zh	alias	中文变体
+Configuration Control	configuration-control	en	preferred	preferred en
+配置控制	configuration-control	zh	preferred	preferred zh
+Plant Breakdown Structure	plant-breakdown-structure	en	preferred	preferred en
+装置分解结构	plant-breakdown-structure	zh	preferred	preferred zh
+Design Change Request	design-change-request	en	preferred	preferred en
+设计变更请求	design-change-request	zh	preferred	preferred zh
+DCR	design-change-request	abbr	preferred	canonical abbr
+Project Change Request	project-change-request	en	preferred	preferred en
+项目变更请求	project-change-request	zh	preferred	preferred zh
+PCR	project-change-request	abbr	preferred	canonical abbr
+Design Validation and Qualification	design-validation-and-qualification	en	preferred	preferred en
+设计验证与确认	design-validation-and-qualification	zh	preferred	preferred zh
+Design Validation and Qualification through Research, Development and Demonstration	design-validation-and-qualification	en	alias	全称形态
+Design Review	design-review	en	preferred	preferred en
+设计评审	design-review	zh	preferred	preferred zh
+Technical Specification	technical-specification	en	preferred	preferred en
+技术规格书	technical-specification	zh	preferred	preferred zh
+Start of Research Operation	start-of-research-operation	en	preferred	preferred en
+研究运行开始	start-of-research-operation	zh	preferred	preferred zh
+SRO	start-of-research-operation	abbr	preferred	canonical abbr
+Start of Research Operations	start-of-research-operation	en	alias	复数形式
+System Requirement	system-requirement	en	preferred	preferred en
+系统需求	system-requirement	zh	preferred	preferred zh
+Integrated Product Team	integrated-product-team	en	preferred	preferred en
+集成产品团队	integrated-product-team	zh	preferred	preferred zh
+IPT	integrated-product-team	abbr	preferred	canonical abbr
+综合产品团队	integrated-product-team	zh	alias	翻译稿变体
+Project Baseline	project-baseline	en	preferred	preferred en
+项目基线	project-baseline	zh	preferred	preferred zh
+Change Control Board	change-control-board	en	preferred	preferred en
+变更控制委员会	change-control-board	zh	preferred	preferred zh
+CCB	change-control-board	abbr	preferred	canonical abbr
+Change Control Boards	change-control-board	en	alias	复数形式
+Tokamak Complex	tokamak-complex	en	preferred	preferred en
+托卡马克综合设施	tokamak-complex	zh	preferred	preferred zh
+Nuclear Safety	nuclear-safety	en	preferred	preferred en
+核安全	nuclear-safety	zh	preferred	preferred zh
+Autorité de Sûreté Nucléaire	asn	en	preferred	preferred en
+法国核安全局	asn	zh	preferred	preferred zh
+ASN	asn	abbr	preferred	canonical abbr
+Nuclear Safety Authority	asn	en	alias	英文通称
+ASNR	asn	abbr	alias	2025 年后新缩写 ASNR
+Installation Nucléaire de Base	inb	en	preferred	preferred en
+基础核设施	inb	zh	preferred	preferred zh
+INB	inb	abbr	preferred	canonical abbr
+Basic Nuclear Installation	inb	en	alias	英文通称
+基础核设施（INB）	inb	zh	alias	带缩写形式
+ITER Document Management	iter-document-management	en	preferred	preferred en
+ITER文档管理	iter-document-management	zh	preferred	preferred zh
+IDM	iter-document-management	abbr	preferred	canonical abbr
+ITER Document Management System	iter-document-management	en	alias	系统全称
+ITER 文档管理系统	iter-document-management	zh	alias	系统全称中文
+ITER Management and Quality Program	iter-management-and-quality-program	en	preferred	preferred en
+ITER管理与质量计划	iter-management-and-quality-program	zh	preferred	preferred zh
+MQP	iter-management-and-quality-program	abbr	preferred	canonical abbr
+Management and Quality Programme	iter-management-and-quality-program	en	alias	英式拼写变体
+ITER 管理与质量纲领	iter-management-and-quality-program	zh	alias	中文变体
+Shielding Blanket	shielding-blanket	en	preferred	preferred en
+屏蔽包层	shielding-blanket	zh	preferred	preferred zh
+Shield Blanket	shielding-blanket	en	alias	英文变体
+Assembly Hall	assembly-hall	en	preferred	preferred en
+装配大厅	assembly-hall	zh	preferred	preferred zh
+Neutral Beam Injector	neutral-beam-injector	en	preferred	preferred en
+中性束注入器	neutral-beam-injector	zh	preferred	preferred zh
+Neutral Beam Injectors	neutral-beam-injector	en	alias	复数形式
+Design Integration	design-integration	en	preferred	preferred en
+设计集成	design-integration	zh	preferred	preferred zh
+Non-conformity	non-conformity	en	preferred	preferred en
+不符合项	non-conformity	zh	preferred	preferred zh
+nonconformity	non-conformity	en	alias	无连字符拼写
+First Wall Armour	first-wall-armour	en	preferred	preferred en
+第一壁铠装	first-wall-armour	zh	preferred	preferred zh
+first wall armor	first-wall-armour	en	alias	美式拼写
+第一壁铠装层	first-wall-armour	zh	alias	中文变体
+Compact Stellarator	compact-stellarator	en	preferred	preferred en
+紧凑型仿星器	compact-stellarator	zh	preferred	preferred zh
+Planar Coil	planar-coil	en	preferred	preferred en
+平面线圈	planar-coil	zh	preferred	preferred zh
+Helical Coil	helical-coil	en	preferred	preferred en
+螺旋线圈	helical-coil	zh	preferred	preferred zh
+Current Sharing Temperature	current-sharing-temperature	en	preferred	preferred en
+电流共享温度	current-sharing-temperature	zh	preferred	preferred zh
+Cassette Body	cassette-body	en	preferred	preferred en
+卡匣盒体	cassette-body	zh	preferred	preferred zh
+Design Verification	design-verification	en	preferred	preferred en
+设计验证	design-verification	zh	preferred	preferred zh
+Public Inquiry	public-inquiry	en	preferred	preferred en
+公众咨询	public-inquiry	zh	preferred	preferred zh
+System Integration	system-integration	en	preferred	preferred en
+系统集成	system-integration	zh	preferred	preferred zh
+Demonstration Power Plant	demonstration-power-plant	en	preferred	preferred en
+示范聚变堆	demonstration-power-plant	zh	preferred	preferred zh
+ITER Agreement	iter-agreement	en	preferred	preferred en
+ITER协定	iter-agreement	zh	preferred	preferred zh
+《ITER 协定》	iter-agreement	zh	alias	书名号形式
+Detailed Design	detailed-design	en	preferred	preferred en
+详细设计	detailed-design	zh	preferred	preferred zh
+Plant System	plant-system	en	preferred	preferred en
+装置系统	plant-system	zh	preferred	preferred zh
+Quality Management	quality-management	en	preferred	preferred en
+质量管理	quality-management	zh	preferred	preferred zh
+Neutron Irradiation	neutron-irradiation	en	preferred	preferred en
+中子辐照	neutron-irradiation	zh	preferred	preferred zh
+Procurement Sharing	procurement-sharing	en	preferred	preferred en
+采购分担	procurement-sharing	zh	preferred	preferred zh
+Plasma Diagnostics	plasma-diagnostics	en	preferred	preferred en
+等离子体诊断	plasma-diagnostics	zh	preferred	preferred zh
+Detritiation System	detritiation-system	en	preferred	preferred en
+除氚系统	detritiation-system	zh	preferred	preferred zh
+ITER Council	iter-council	en	preferred	preferred en
+ITER理事会	iter-council	zh	preferred	preferred zh
+Science and Technology Advisory Committee	stac	en	preferred	preferred en
+科学技术咨询委员会	stac	zh	preferred	preferred zh
+STAC	stac	abbr	preferred	canonical abbr
+Science and Technical Advisory Committee	stac	en	alias	源文拼写变体
+ITER 科学技术咨询委员会	stac	zh	alias	带 ITER 前缀形式
+Management Advisory Committee	mac	en	preferred	preferred en
+管理咨询委员会	mac	zh	preferred	preferred zh
+MAC	mac	abbr	preferred	canonical abbr
+Coil Winding	coil-winding	en	preferred	preferred en
+线圈绕制	coil-winding	zh	preferred	preferred zh
+Cryogenic System	cryogenic-system	en	preferred	preferred en
+低温系统	cryogenic-system	zh	preferred	preferred zh
+Environmental Impact	environmental-impact	en	preferred	preferred en
+环境影响	environmental-impact	zh	preferred	preferred zh
+Creation Decree	creation-decree	en	preferred	preferred en
+设立法令	creation-decree	zh	preferred	preferred zh
+Decree of Creation	creation-decree	en	alias	英文变体
+Vacuum Vessel Pressure Suppression System	vacuum-vessel-pressure-suppression-system	en	preferred	preferred en
+真空室压力抑制系统	vacuum-vessel-pressure-suppression-system	zh	preferred	preferred zh
+VVPSS	vacuum-vessel-pressure-suppression-system	abbr	preferred	canonical abbr
+VV pressure suppression system	vacuum-vessel-pressure-suppression-system	en	alias	缩写变体
+Project Requirements	project-requirements	en	preferred	preferred en
+项目要求	project-requirements	zh	preferred	preferred zh
+Machine Assembly	machine-assembly	en	preferred	preferred en
+机器总装	machine-assembly	zh	preferred	preferred zh
+ITER Collaborative Platform	iter-collaborative-platform	en	preferred	preferred en
+ITER协作平台	iter-collaborative-platform	zh	preferred	preferred zh
+ICP	iter-collaborative-platform	abbr	preferred	canonical abbr
+Joint Central Team	joint-central-team	en	preferred	preferred en
+联合中央团队	joint-central-team	zh	preferred	preferred zh
+JCT	joint-central-team	abbr	preferred	canonical abbr
+Fusion Energy Advanced Tokamak	feat	en	preferred	preferred en
+聚变能先进托卡马克	feat	zh	preferred	preferred zh
+FEAT	feat	abbr	preferred	canonical abbr
+ITER-FEAT	feat	en	alias	项目名形式
+Interface Sheet	interface-sheet	en	preferred	preferred en
+接口单	interface-sheet	zh	preferred	preferred zh
+Interface Sheet-IS	interface-sheet	en	alias	文件编号形式
+Pressure Suppression	pressure-suppression	en	preferred	preferred en
+压力抑制	pressure-suppression	zh	preferred	preferred zh
+Technical Advisory Committee	technical-advisory-committee	en	preferred	preferred en
+技术咨询委员会	technical-advisory-committee	zh	preferred	preferred zh
+TAC	technical-advisory-committee	abbr	preferred	canonical abbr
+gas injection system	gas-injection-system	en	preferred	preferred en
+气体注入系统	gas-injection-system	zh	preferred	preferred zh
+GIS	gas-injection-system	abbr	preferred	canonical abbr
+气体注入（系统）	gas-injection-system	zh	alias	原写法补全
+nuclide	nuclide	en	preferred	preferred en
+核素	nuclide	zh	preferred	preferred zh
+Domestic Agency	domestic-agencies	en	alias	单数形式
+DA	domestic-agencies	abbr	alias	ITER 常用缩写
+成员方机构	domestic-agencies	zh	alias	任务书建议中文变体
+PA	procurement-arrangement	abbr	alias	ITER 常用缩写
+采购协议	procurement-arrangement	zh	alias	任务书建议中文变体
+monoblock	tungsten-monoblock	en	alias	常用简称
+单块	tungsten-monoblock	zh	alias	中文简称
+Engineering Design Activities	engineering-design-activity	en	alias	复数形式
+EDA	engineering-design-activity	abbr	alias	ITER 常用缩写
+Conceptual Design Activities	conceptual-design-activity	en	alias	复数形式
+CDA	conceptual-design-activity	abbr	alias	ITER 常用缩写
+Lower Hybrid	lower-hybrid-wave	en	alias	简称
+LH	lower-hybrid-wave	abbr	alias	缩写
+Electron Cyclotron	electron-cyclotron-wave	en	alias	简称
+电子回旋	electron-cyclotron-wave	zh	alias	中文简称
+Ion Cyclotron	ion-cyclotron-resonance-heating	en	alias	简称
+离子回旋	ion-cyclotron-resonance-heating	zh	alias	中文简称
+Inertial Confinement	inertial-confinement-fusion	en	alias	简称
+惯性约束	inertial-confinement-fusion	zh	alias	中文简称
+tritium permeation	permeation	en	alias	氚渗透英文形式
+nuclear licensing	licensing	en	alias	核许可英文形式
+核许可	licensing	zh	alias	核许可中文形式
+corrective action	remedy	en	alias	英文同义形式
+纠正措施	remedy	zh	preferred	preferred zh
+breeder blanket	breeding-blanket	en	alias	breeder 英文变体
+Neutral Beam Test Facility	nbtf	en	alias	全称
+Atmosphere Detritiation	atmosphere-detritiation-system	en	alias	简称
+QC	quality-control	abbr	alias	常用缩写
+质量控制	quality-control	zh	preferred	preferred zh
+quality control	quality-control	en	alias	不带缩写的英文形式
+radiological zoning	radiation-zoning	en	alias	放射性分区英文形式
+放射性分区	radiation-zoning	zh	alias	放射性分区中文形式
+manufacturing readiness	manufacturing-readiness-level	en	alias	不带 level 的简称
+Deuterium-Tritium Operation	d-t-operation	en	alias	英文全称
+DT operation	d-t-operation	en	alias	缩写形式
+氘氚运行	d-t-operation	zh	alias	中文无连字符形式
+Bio-shield	bioshield	en	alias	连字符写法

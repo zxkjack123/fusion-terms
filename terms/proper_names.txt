@@ -119,6 +119,28 @@ accelerator-based neutron source	registry:accelerator-based-neutron-source:prefe
 ITER国际组织	registry:iter-organization:preferred_zh (organization)
 ITER Organization	registry:iter-organization:preferred_en (organization)
 
+集成产品团队	registry:integrated-product-team:preferred_zh (organization)
+Integrated Product Team	registry:integrated-product-team:preferred_en (organization)
+变更控制委员会	registry:change-control-board:preferred_zh (organization)
+Change Control Board	registry:change-control-board:preferred_en (organization)
+托卡马克综合设施	registry:tokamak-complex:preferred_zh (facility)
+Tokamak Complex	registry:tokamak-complex:preferred_en (facility)
+法国核安全局	registry:asn:preferred_zh (organization)
+Autorité de Sûreté Nucléaire	registry:asn:preferred_en (organization)
+基础核设施	registry:inb:preferred_zh (facility)
+Installation Nucléaire de Base	registry:inb:preferred_en (facility)
+装配大厅	registry:assembly-hall:preferred_zh (facility)
+Assembly Hall	registry:assembly-hall:preferred_en (facility)
+ITER理事会	registry:iter-council:preferred_zh (organization)
+ITER Council	registry:iter-council:preferred_en (organization)
+科学技术咨询委员会	registry:stac:preferred_zh (organization)
+Science and Technology Advisory Committee	registry:stac:preferred_en (organization)
+管理咨询委员会	registry:mac:preferred_zh (organization)
+Management Advisory Committee	registry:mac:preferred_en (organization)
+联合中央团队	registry:joint-central-team:preferred_zh (organization)
+Joint Central Team	registry:joint-central-team:preferred_en (organization)
+技术咨询委员会	registry:technical-advisory-committee:preferred_zh (organization)
+Technical Advisory Committee	registry:technical-advisory-committee:preferred_en (organization)
 # --- ALLOW_IN_IME ---
 # Curated exemptions (retained in the IME word list).
 新奥	Chinese organization name, high frequency in fusion Chinese text (#T-5110 用户裁决) [enn:preferred_zh]

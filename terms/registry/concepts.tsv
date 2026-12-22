@@ -3600,3 +3600,66 @@ retarding-field-energy-analyzer	diagnostic	减速场能量分析仪	retarding fi
 emissive-probe	diagnostic	发射探针	emissive probe		active		corpus
 activation-diagnostic	diagnostic	活化诊断	activation diagnostic		active		corpus
 helium-retention	metric	氦滞留	helium retention		active		corpus
+
+# ---- Imported from ITER-EBH-Vol1 / 2026-12-21 report (2026-12-22) ----
+iter-engineering-basis-handbook	doc	工程基准手册	Engineering Basis Handbook	EBH	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+hold-point	method	停工待检点	Hold Point		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+configuration-control	method	配置控制	Configuration Control		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+plant-breakdown-structure	doc	装置分解结构	Plant Breakdown Structure		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+design-change-request	doc	设计变更请求	Design Change Request	DCR	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+project-change-request	doc	项目变更请求	Project Change Request	PCR	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+design-validation-and-qualification	method	设计验证与确认	Design Validation and Qualification		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+design-review	method	设计评审	Design Review		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+technical-specification	doc	技术规格书	Technical Specification		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+start-of-research-operation	concept	研究运行开始	Start of Research Operation	SRO	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+system-requirement	doc	系统需求	System Requirement		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+integrated-product-team	organization	集成产品团队	Integrated Product Team	IPT	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+project-baseline	doc	项目基线	Project Baseline		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+change-control-board	organization	变更控制委员会	Change Control Board	CCB	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+tokamak-complex	facility	托卡马克综合设施	Tokamak Complex		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+nuclear-safety	concept	核安全	Nuclear Safety		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+asn	organization	法国核安全局	Autorité de Sûreté Nucléaire	ASN	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+inb	facility	基础核设施	Installation Nucléaire de Base	INB	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+iter-document-management	system	ITER文档管理	ITER Document Management	IDM	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+iter-management-and-quality-program	doc	ITER管理与质量计划	ITER Management and Quality Program	MQP	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+shielding-blanket	system	屏蔽包层	Shielding Blanket		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+assembly-hall	facility	装配大厅	Assembly Hall		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+neutral-beam-injector	device	中性束注入器	Neutral Beam Injector		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+design-integration	method	设计集成	Design Integration		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+non-conformity	concept	不符合项	Non-conformity		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+first-wall-armour	material	第一壁铠装	First Wall Armour		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+compact-stellarator	concept	紧凑型仿星器	Compact Stellarator		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+planar-coil	system	平面线圈	Planar Coil		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+helical-coil	system	螺旋线圈	Helical Coil		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+current-sharing-temperature	metric	电流共享温度	Current Sharing Temperature		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+cassette-body	system	卡匣盒体	Cassette Body		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+design-verification	method	设计验证	Design Verification		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+public-inquiry	method	公众咨询	Public Inquiry		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+system-integration	method	系统集成	System Integration		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+demonstration-power-plant	concept	示范聚变堆	Demonstration Power Plant		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+iter-agreement	doc	ITER协定	ITER Agreement		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+detailed-design	method	详细设计	Detailed Design		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+plant-system	system	装置系统	Plant System		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+quality-management	method	质量管理	Quality Management		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+neutron-irradiation	effect	中子辐照	Neutron Irradiation		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+procurement-sharing	method	采购分担	Procurement Sharing		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+plasma-diagnostics	diagnostic	等离子体诊断	Plasma Diagnostics		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+detritiation-system	system	除氚系统	Detritiation System		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+iter-council	organization	ITER理事会	ITER Council		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+stac	organization	科学技术咨询委员会	Science and Technology Advisory Committee	STAC	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+mac	organization	管理咨询委员会	Management Advisory Committee	MAC	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+coil-winding	method	线圈绕制	Coil Winding		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+cryogenic-system	system	低温系统	Cryogenic System		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+environmental-impact	concept	环境影响	Environmental Impact		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+creation-decree	doc	设立法令	Creation Decree		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+vacuum-vessel-pressure-suppression-system	system	真空室压力抑制系统	Vacuum Vessel Pressure Suppression System	VVPSS	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+project-requirements	doc	项目要求	Project Requirements		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+machine-assembly	method	机器总装	Machine Assembly		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+iter-collaborative-platform	system	ITER协作平台	ITER Collaborative Platform	ICP	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+joint-central-team	organization	联合中央团队	Joint Central Team	JCT	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+feat	concept	聚变能先进托卡马克	Fusion Energy Advanced Tokamak	FEAT	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+interface-sheet	doc	接口单	Interface Sheet		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+pressure-suppression	concept	压力抑制	Pressure Suppression		active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+technical-advisory-committee	organization	技术咨询委员会	Technical Advisory Committee	TAC	active	ITER Engineering Basis Handbook Vol.1	ITER-EBH-Vol1
+gas-injection-system	system	气体注入系统	gas injection system	GIS	active	2026-12-21 周期报告 A 档候选；2026-12-22 用户批准入库	corpus:periodic-report-2026-12-21
+nuclide	concept	核素	nuclide		active	2026-12-21 周期报告 A 档候选；2026-12-22 用户批准入库	corpus:periodic-report-2026-12-21

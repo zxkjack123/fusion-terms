@@ -1,0 +1,96 @@
+batches	term_en	suggested_zh	count	domain	action	concept_id	detail	reason
+6824-1	Engineering Basis Handbook	工程基准手册	23		新增概念	iter-engineering-basis-handbook	iter-engineering-basis-handbook；preferred_zh=工程基准手册；preferred_en=Engineering Basis Handbook；abbr=EBH；category=doc
+6824-10	Project Change Request	项目变更请求	10		新增概念	project-change-request	project-change-request；preferred_zh=项目变更请求；preferred_en=Project Change Request；abbr=PCR；category=doc
+6824-11	Design Validation and Qualification	设计验证与确认	4		新增概念	design-validation-and-qualification	design-validation-and-qualification；preferred_zh=设计验证与确认；preferred_en=Design Validation and Qualification；abbr=（无）；category=method
+6824-2	In-Vessel Component	真空室内部件	61		并入既有概念（补别名/证据）	in-vessel-component	in-vessel-component
+6824-2026-12-21周期报告A	gas injection system	气体注入系统	1	聚变加料系统（BEST）	新增概念	gas-injection-system	gas-injection-system；preferred_zh=气体注入系统；preferred_en=gas injection system；abbr=GIS；category=system
+6824-2026-12-21周期报告A	nuclide	核素	1	基础核术语	新增概念	nuclide	nuclide；preferred_zh=核素；preferred_en=nuclide；abbr=（无）；category=concept
+6824-3	Domestic Agency	国内机构（成员方机构）	42		并入既有概念（补别名/证据）	domestic-agencies	domestic-agencies
+6824-4	Procurement Arrangement	采购安排/采购协议	20		并入既有概念（补别名/证据）	procurement-arrangement	procurement-arrangement
+6824-5	Hold Point	停工待检点/控制点	15		新增概念	hold-point	hold-point；preferred_zh=停工待检点；preferred_en=Hold Point；abbr=（无）；category=method
+6824-6	Configuration Management	配置管理	15		并入既有概念（补别名/证据）	configuration-management	configuration-management
+6824-7	Configuration Control	配置控制	10		新增概念	configuration-control	configuration-control；preferred_zh=配置控制；preferred_en=Configuration Control；abbr=（无）；category=method
+6824-8	Plant Breakdown Structure	装置分解结构	5		新增概念	plant-breakdown-structure	plant-breakdown-structure；preferred_zh=装置分解结构；preferred_en=Plant Breakdown Structure；abbr=（无）；category=doc
+6824-9	Design Change Request	设计变更请求	10		新增概念	design-change-request	design-change-request；preferred_zh=设计变更请求；preferred_en=Design Change Request；abbr=DCR；category=doc
+6825-1	Design Review	设计评审	45		新增概念	design-review	design-review；preferred_zh=设计评审；preferred_en=Design Review；abbr=（无）；category=method
+6825-2	Technical Specification	技术规格书	17		新增概念	technical-specification	technical-specification；preferred_zh=技术规格书；preferred_en=Technical Specification；abbr=（无）；category=doc
+6825-3	Staged Approach	分阶段方法	13		不入库			通用英语短语（staged approach），EBH 中作普通叙述；非聚变/核工程专有术语，不单立概念。
+6825-4,6826-11	Start of Research Operation	研究运行开始	11		新增概念	start-of-research-operation	start-of-research-operation；preferred_zh=研究运行开始；preferred_en=Start of Research Operation；abbr=SRO；category=concept
+6825-5	System Requirement	系统需求	10		新增概念	system-requirement	system-requirement；preferred_zh=系统需求；preferred_en=System Requirement；abbr=（无）；category=doc
+6825-6	Integrated Product Team	集成产品团队	9		新增概念	integrated-product-team	integrated-product-team；preferred_zh=集成产品团队；preferred_en=Integrated Product Team；abbr=IPT；category=organization
+6825-7	Project Baseline	项目基线	9		新增概念	project-baseline	project-baseline；preferred_zh=项目基线；preferred_en=Project Baseline；abbr=（无）；category=doc
+6825-8	Change Control Board	变更控制委员会	7		新增概念	change-control-board	change-control-board；preferred_zh=变更控制委员会；preferred_en=Change Control Board；abbr=CCB；category=organization
+6826-1	Tokamak Complex	托卡马克综合设施	46	土建/总体	新增概念	tokamak-complex	tokamak-complex；preferred_zh=托卡马克综合设施；preferred_en=Tokamak Complex；abbr=（无）；category=facility
+6826-10	Work Breakdown Structure	工作分解结构	12	管理	不入库			通用项目管理方法词（WBS），非聚变/核工程专有术语，且缩写 WBS 属项目管理通用缩写。
+6826-12	Neutral Beam Injector	中性束注入器	10	加热与电流驱动	新增概念	neutral-beam-injector	neutral-beam-injector；preferred_zh=中性束注入器；preferred_en=Neutral Beam Injector；abbr=（无）；category=device
+6826-2	Nuclear Safety	核安全	49	安全/监管	新增概念	nuclear-safety	nuclear-safety；preferred_zh=核安全；preferred_en=Nuclear Safety；abbr=（无）；category=concept
+6826-3	Autorité de Sûreté Nucléaire	法国核安全局	63	监管（法国许可流程）	新增概念	asn	asn；preferred_zh=法国核安全局；preferred_en=Autorité de Sûreté Nucléaire；abbr=ASN；category=organization
+6826-4	Installation Nucléaire de Base	基础核设施	40	监管（法国核设施分类）	新增概念	inb	inb；preferred_zh=基础核设施；preferred_en=Installation Nucléaire de Base；abbr=INB；category=facility
+6826-5	ITER Document Management	ITER 文档管理（系统）	35	管理/信息	新增概念	iter-document-management	iter-document-management；preferred_zh=ITER文档管理；preferred_en=ITER Document Management；abbr=IDM；category=system
+6826-6	ITER Management and Quality Program	ITER 管理与质量计划	29	管理/质保	新增概念	iter-management-and-quality-program	iter-management-and-quality-program；preferred_zh=ITER管理与质量计划；preferred_en=ITER Management and Quality Program；abbr=MQP；category=doc
+6826-7	Shielding Blanket	屏蔽包层	23	包层/屏蔽	新增概念	shielding-blanket	shielding-blanket；preferred_zh=屏蔽包层；preferred_en=Shielding Blanket；abbr=（无）；category=system
+6826-8	Assembly Hall	装配大厅	21	土建/施工	新增概念	assembly-hall	assembly-hall；preferred_zh=装配大厅；preferred_en=Assembly Hall；abbr=（无）；category=facility
+6826-9	Monoblock	单块（钨单块）	18	偏滤器/材料	并入既有概念（补别名/证据）	tungsten-monoblock	tungsten-monoblock
+6827-1	Design Integration	设计集成	27	系统工程	新增概念	design-integration	design-integration；preferred_zh=设计集成；preferred_en=Design Integration；abbr=（无）；category=method
+6827-10	Electron Cyclotron	电子回旋	26	加热与电流驱动	并入既有概念（补别名/证据）	electron-cyclotron-wave	electron-cyclotron-wave
+6827-11	Ion Cyclotron	离子回旋	13	加热与电流驱动	并入既有概念（补别名/证据）	ion-cyclotron-resonance-heating	ion-cyclotron-resonance-heating
+6827-12	Inertial Confinement	惯性约束	9	聚变路线	并入既有概念（补别名/证据）	inertial-confinement-fusion	inertial-confinement-fusion
+6827-2	Lessons Learned	经验教训	40	项目管理	不入库			通用项目管理短语，非聚变/核工程专有术语。
+6827-3	Engineering Design Activities	工程设计活动	21	ITER 历史阶段	并入既有概念（补别名/证据）	engineering-design-activity	engineering-design-activity
+6827-4	Conceptual Design Activities	概念设计活动	14	ITER 历史阶段	并入既有概念（补别名/证据）	conceptual-design-activity	conceptual-design-activity
+6827-5	Non-conformity	不符合项	6	质保/QA	新增概念	non-conformity	non-conformity；preferred_zh=不符合项；preferred_en=Non-conformity；abbr=（无）；category=concept
+6827-6	Final Design Review	最终设计评审	5	设计评审	不入库			用户既有裁决（2026-12-18 否决记录 N5）：「FDR / 评审节点缩写，非术语；只在项目文档里维护缩写表」；本轮不推翻。
+6827-7	First Wall Armour	第一壁铠装（层）	5	面向等离子体材料	新增概念	first-wall-armour	first-wall-armour；preferred_zh=第一壁铠装；preferred_en=First Wall Armour；abbr=（无）；category=material
+6827-8	Deuterium-Tritium Operation	氘氚运行	6	运行阶段	并入既有概念（补别名/证据）	d-t-operation	d-t-operation
+6827-9	Lower Hybrid	低杂波	8	加热与电流驱动	并入既有概念（补别名/证据）	lower-hybrid-wave	lower-hybrid-wave
+6828-1	Compact Stellarator	紧凑型仿星器	2	等离子体/仿星器	新增概念	compact-stellarator	compact-stellarator；preferred_zh=紧凑型仿星器；preferred_en=Compact Stellarator；abbr=（无）；category=concept
+6828-10	Public Inquiry	公众咨询	4	许可/公众参与	新增概念	public-inquiry	public-inquiry；preferred_zh=公众咨询；preferred_en=Public Inquiry；abbr=（无）；category=method
+6828-11	Nuclear Licensing	核许可	8	许可	并入既有概念（补别名/证据）	licensing	licensing
+6828-12	System Integration	系统集成	4	系统工程	新增概念	system-integration	system-integration；preferred_zh=系统集成；preferred_en=System Integration；abbr=（无）；category=method
+6828-13	Risk Management	风险管理	5	项目管理	不入库			通用项目管理词，非聚变/核工程专有术语。
+6828-14	Corrective Action	纠正措施	5	质保/QA	并入既有概念（补别名/证据）	remedy	remedy
+6828-15	Demonstration Power Plant	示范聚变堆	4	聚变路线	新增概念	demonstration-power-plant	demonstration-power-plant；preferred_zh=示范聚变堆；preferred_en=Demonstration Power Plant；abbr=（无）；category=concept
+6828-2	Planar Coil	平面线圈	4	磁体/仿星器	新增概念	planar-coil	planar-coil；preferred_zh=平面线圈；preferred_en=Planar Coil；abbr=（无）；category=system
+6828-3	Helical Coil	螺旋线圈	1	磁体/仿星器	新增概念	helical-coil	helical-coil；preferred_zh=螺旋线圈；preferred_en=Helical Coil；abbr=（无）；category=system
+6828-4	Current Sharing Temperature	电流共享温度	1	超导磁体	新增概念	current-sharing-temperature	current-sharing-temperature；preferred_zh=电流共享温度；preferred_en=Current Sharing Temperature；abbr=（无）；category=metric
+6828-5	Tritium Permeation	氚渗透	1	氚安全	并入既有概念（补别名/证据）	permeation	permeation
+6828-6	Cassette Body	（偏滤器）盒体	1	偏滤器部件	新增概念	cassette-body	cassette-body；preferred_zh=卡匣盒体；preferred_en=Cassette Body；abbr=（无）；category=system
+6828-7	Design Verification	设计验证	1	系统工程	新增概念	design-verification	design-verification；preferred_zh=设计验证；preferred_en=Design Verification；abbr=（无）；category=method
+6828-8	Seismic	抗震	48	土建/安全	不入库			通用形容词/修饰语（EBH 48 次多为 seismic loads / seismic analysis 等修饰），非独立术语；库内已有 seismic-analysis（抗震分析）、seismic-qualification（抗震鉴定）、seismic-isolation（隔震）。
+6828-9	Site Selection	厂址选择	11	厂址/许可	已有覆盖（无需入库）	site-selection	site-selection	registry 已有 preferred 词条 site-selection / 厂址选择
+6831-1	ITER Agreement	《ITER 协定》	45	治理/法律	新增概念	iter-agreement	iter-agreement；preferred_zh=ITER协定；preferred_en=ITER Agreement；abbr=（无）；category=doc
+6831-10	Breeder Blanket	增殖包层	7	包层/氚增殖	并入既有概念（补别名/证据）	breeding-blanket	breeding-blanket
+6831-11	Detritiation System	除氚系统	9	氚安全	新增概念	detritiation-system	detritiation-system；preferred_zh=除氚系统；preferred_en=Detritiation System；abbr=（无）；category=system
+6831-12	Neutral Beam Test Facility	中性束测试设施	10	加热/试验设施	并入既有概念（补别名/证据）	nbtf	nbtf
+6831-2	Member	成员方	146	治理	不入库			普通英语词（成员/成员方）；作为全局英文别名会与普通用词冲突，不单立概念。
+6831-3	Handbook Editors	手册编辑委员会	13	书目/治理	不入库			特定出版物的编辑角色/团队名，非聚变/核工程术语。
+6831-4	Detailed Design	详细设计	34	设计阶段	新增概念	detailed-design	detailed-design；preferred_zh=详细设计；preferred_en=Detailed Design；abbr=（无）；category=method
+6831-5	Plant System	装置系统	26	系统工程	新增概念	plant-system	plant-system；preferred_zh=装置系统；preferred_en=Plant System；abbr=（无）；category=system
+6831-6	Quality Management	质量管理	16	管理/质保	新增概念	quality-management	quality-management；preferred_zh=质量管理；preferred_en=Quality Management；abbr=（无）；category=method
+6831-7	Neutron Irradiation	中子辐照	9	材料/核	新增概念	neutron-irradiation	neutron-irradiation；preferred_zh=中子辐照；preferred_en=Neutron Irradiation；abbr=（无）；category=effect
+6831-8	Procurement Sharing	采购分担	9	管理	新增概念	procurement-sharing	procurement-sharing；preferred_zh=采购分担；preferred_en=Procurement Sharing；abbr=（无）；category=method
+6831-9	Plasma Diagnostics	等离子体诊断	7	等离子体/诊断	新增概念	plasma-diagnostics	plasma-diagnostics；preferred_zh=等离子体诊断；preferred_en=Plasma Diagnostics；abbr=（无）；category=diagnostic
+6832-1	ITER Council	ITER 理事会	67	治理	新增概念	iter-council	iter-council；preferred_zh=ITER理事会；preferred_en=ITER Council；abbr=（无）；category=organization
+6832-10	Vacuum Vessel Pressure Suppression System	真空室压力抑制系统	3	安全系统	新增概念	vacuum-vessel-pressure-suppression-system	vacuum-vessel-pressure-suppression-system；preferred_zh=真空室压力抑制系统；preferred_en=Vacuum Vessel Pressure Suppression System；abbr=VVPSS；category=system
+6832-11	Concession	让步	2	质保	不入库			EBH 中出现的是 regulatory concessions（监管让步/特许）的普通用法，非质保术语「让步」的统一定义；证据不足以建稳定术语条。
+6832-12	Radiological Zoning	放射性分区	1	安全	并入既有概念（补别名/证据）	radiation-zoning	radiation-zoning
+6832-2	Science and Technology Advisory Committee	科学技术咨询委员会	40	治理	新增概念	stac	stac；preferred_zh=科学技术咨询委员会；preferred_en=Science and Technology Advisory Committee；abbr=STAC；category=organization
+6832-3	Management Advisory Committee	管理咨询委员会	38（含缩写）	治理	新增概念	mac	mac；preferred_zh=管理咨询委员会；preferred_en=Management Advisory Committee；abbr=MAC；category=organization
+6832-4	Quality Control	质量控制	24	质保	并入既有概念（补别名/证据）	quality-control	quality-control
+6832-5	Coil Winding	线圈绕制	12	磁体制造	新增概念	coil-winding	coil-winding；preferred_zh=线圈绕制；preferred_en=Coil Winding；abbr=（无）；category=method
+6832-6	Cryogenic System	低温系统	11	工程系统	新增概念	cryogenic-system	cryogenic-system；preferred_zh=低温系统；preferred_en=Cryogenic System；abbr=（无）；category=system
+6832-7	Environmental Impact	环境影响	5	许可/环境	新增概念	environmental-impact	environmental-impact；preferred_zh=环境影响；preferred_en=Environmental Impact；abbr=（无）；category=concept
+6832-8	Creation Decree	设立法令	4	法国许可	新增概念	creation-decree	creation-decree；preferred_zh=设立法令；preferred_en=Creation Decree；abbr=（无）；category=doc
+6832-9	Work Package	工作包	3	管理	不入库			通用项目管理词（工作包），非聚变/核工程专有术语。
+6838-1	Machine Assembly	机器总装	12	工程/总装	新增概念	machine-assembly	machine-assembly；preferred_zh=机器总装；preferred_en=Machine Assembly；abbr=（无）；category=method
+6838-10	Earned Value Management	挣值管理	3	项目控制	不入库			通用项目管理方法（EVM/EVMS），非聚变/核工程专有术语。
+6838-11	Manufacturing Readiness	制造就绪度	2	制造/质保	并入既有概念（补别名/证据）	manufacturing-readiness-level	manufacturing-readiness-level
+6838-12	Technical Advisory Committee	技术咨询委员会	2	治理	新增概念	technical-advisory-committee	technical-advisory-committee；preferred_zh=技术咨询委员会；preferred_en=Technical Advisory Committee；abbr=TAC；category=organization
+6838-2	Project Requirements	项目要求	12	管理	新增概念	project-requirements	project-requirements；preferred_zh=项目要求；preferred_en=Project Requirements；abbr=（无）；category=doc
+6838-3	ITER Collaborative Platform	ITER 协作平台	9	管理/信息化	新增概念	iter-collaborative-platform	iter-collaborative-platform；preferred_zh=ITER协作平台；preferred_en=ITER Collaborative Platform；abbr=ICP；category=system
+6838-4	Joint Central Team	联合中央团队	7	ITER 历史/治理	新增概念	joint-central-team	joint-central-team；preferred_zh=联合中央团队；preferred_en=Joint Central Team；abbr=JCT；category=organization
+6838-5	Conceptual Design Review	概念设计评审	5	设计评审	不入库			设计评审节点缩写（CDR）；沿用 2026-12-18 否决记录 N5 口径，评审节点缩写只在项目文档维护，不单立概念（通用设计评审已另立 design-review）。
+6838-6	Fusion Energy Advanced Tokamak	聚变能先进托卡马克	5	等离子体	新增概念	feat	feat；preferred_zh=聚变能先进托卡马克；preferred_en=Fusion Energy Advanced Tokamak；abbr=FEAT；category=concept
+6838-7	Interface Sheet	接口单	5	接口管理	新增概念	interface-sheet	interface-sheet；preferred_zh=接口单；preferred_en=Interface Sheet；abbr=（无）；category=doc
+6838-8	Pressure Suppression	压力抑制	6	安全系统	新增概念	pressure-suppression	pressure-suppression；preferred_zh=压力抑制；preferred_en=Pressure Suppression；abbr=（无）；category=concept
+6838-9	Product Lifecycle Management	产品生命周期管理	3	管理/信息化	不入库			通用 IT/管理方法论与软件缩写（PLM），非聚变/核工程专有术语。

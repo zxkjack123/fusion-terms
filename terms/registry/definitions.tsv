@@ -6503,3 +6503,127 @@ activation-diagnostic	zh	通过活化样品经中子辐照后的 γ 计数/能�
 activation-diagnostic	en	Neutron diagnostic that uses activation samples and gamma counting to measure fusion neutron yield and energy spectrum.	internal:survey:2026-12-21
 helium-retention	zh	氦在面向等离子体材料中的滞留、起泡与释放行为及其库存量。	internal:survey:2026-12-21
 helium-retention	en	Retention of helium in plasma-facing materials, including bubble formation, release, and inventory.	internal:survey:2026-12-21
+
+# ---- Imported from ITER-EBH-Vol1 / 2026-12-21 report (2026-12-22) ----
+iter-engineering-basis-handbook	zh	记录 ITER 工程设计、建造与演化经验的官方工程基准手册（第一卷《Genesis, Design and Evolution》），用于传承聚变工程知识。	corpus:iter-ebh-vol1
+iter-engineering-basis-handbook	en	Official ITER Engineering Basis Handbook documenting the genesis, design, and evolution of ITER and preserving engineering know-how for future fusion projects.	corpus:iter-ebh-vol1
+hold-point	zh	在监管审查或质量控制流程中设定的暂停节点，未获得批准前不得进入下一阶段。	corpus:iter-ebh-vol1
+hold-point	en	A designated pause in a regulatory or quality-control process that requires formal clearance before work may proceed.	corpus:iter-ebh-vol1
+configuration-control	zh	对设计基准与技术状态变更进行评审、批准和记录的控制过程，与配置管理配套。	corpus:iter-ebh-vol1
+configuration-control	en	Controlled process for reviewing, approving, and recording changes to a design baseline and its technical configuration.	corpus:iter-ebh-vol1
+plant-breakdown-structure	zh	按装置、系统到部件层级对电站设施进行分解的编码结构，用于设计计划与配置管理。	corpus:iter-ebh-vol1
+plant-breakdown-structure	en	Hierarchical breakdown of the plant into systems and components, used for design planning and configuration control.	corpus:iter-ebh-vol1
+design-change-request	zh	用于记录、评审和跟踪设计变更的正式请求（DCR）。	corpus:iter-ebh-vol1
+design-change-request	en	Formal request used to record, review, and track a proposed design change (DCR).	corpus:iter-ebh-vol1
+project-change-request	zh	用于申请和批准项目范围、成本或进度变更的正式请求（PCR）。	corpus:iter-ebh-vol1
+project-change-request	en	Formal request for an approved change to project scope, cost, or schedule (PCR).	corpus:iter-ebh-vol1
+design-validation-and-qualification	zh	通过研究、开发与示范（RD&D）验证并确认设计方案满足要求的过程，是 ITER 设计成熟度的核心环节。	corpus:iter-ebh-vol1
+design-validation-and-qualification	en	Process of validating and qualifying a design through research, development, and demonstration (RD&D) to show that it meets ITER requirements.	corpus:iter-ebh-vol1
+design-review	zh	对设计成熟度、接口与符合性进行正式评审的工程活动，可作为项目阶段关口的一部分。	corpus:iter-ebh-vol1
+design-review	en	Formal engineering review of design maturity, interfaces, and compliance, often serving as a project stage gate.	corpus:iter-ebh-vol1
+technical-specification	zh	规定系统、部件或工程活动技术要求与验证条件的正式技术文件。	corpus:iter-ebh-vol1
+technical-specification	en	Formal document specifying the technical requirements and verification conditions for a system, component, or engineering activity.	corpus:iter-ebh-vol1
+start-of-research-operation	zh	ITER 2024 基准中研究运行阶段的起点（SRO），位于首次等离子体与氘氚运行阶段之间。	corpus:iter-ebh-vol1
+start-of-research-operation	en	Start of Research Operation (SRO), the beginning of the research operation phase in the ITER 2024 baseline.	corpus:iter-ebh-vol1
+system-requirement	zh	对系统功能、性能、接口与约束的规范化要求，是系统设计与验证的输入。	corpus:iter-ebh-vol1
+system-requirement	en	Specified requirement on system functions, performance, interfaces, or constraints that serves as input to design and verification.	corpus:iter-ebh-vol1
+integrated-product-team	zh	围绕特定产品或系统组建、整合设计、采购与制造职责的跨机构团队（IPT）。	corpus:iter-ebh-vol1
+integrated-product-team	en	Cross-organizational team formed around a specific product or system to integrate design, procurement, and manufacturing responsibilities (IPT).	corpus:iter-ebh-vol1
+project-baseline	zh	经 ITER 理事会批准的进度、成本与范围基准，作为项目控制与考核的依据。	corpus:iter-ebh-vol1
+project-baseline	en	Approved reference baseline for project scope, cost, and schedule, used for project control and performance assessment.	corpus:iter-ebh-vol1
+change-control-board	zh	负责评审和批准重大设计或项目变更的治理委员会（CCB）。	corpus:iter-ebh-vol1
+change-control-board	en	Governance board responsible for reviewing and approving significant design and project changes (CCB).	corpus:iter-ebh-vol1
+tokamak-complex	zh	容纳 ITER 托卡马克装置及其辅助系统的核建筑综合体。	corpus:iter-ebh-vol1
+tokamak-complex	en	Nuclear building complex that houses the ITER tokamak and its supporting systems.	corpus:iter-ebh-vol1
+nuclear-safety	zh	涉及放射性材料与核设施运行安全、工作人员及公众和环境防护的监管与技术要求的统称。	corpus:iter-ebh-vol1
+nuclear-safety	en	Regulatory and technical requirements for the safe operation of facilities with radioactive materials, protecting workers, the public, and the environment.	corpus:iter-ebh-vol1
+asn	zh	法国核安全监管机构（ASN，2025 年后称 ASNR），负责 ITER 核许可、审查与检查。	corpus:iter-ebh-vol1
+asn	en	French nuclear safety regulator (Autorité de Sûreté Nucléaire, ASN; later ASNR) responsible for ITER licensing, review, and inspections.	corpus:iter-ebh-vol1
+inb	zh	法国核法规对含放射性物质设施的分类（Installation Nucléaire de Base，INB）；ITER 按此类别管理。	corpus:iter-ebh-vol1
+inb	en	French regulatory classification for a facility with radioactive material (Installation Nucléaire de Base, INB); ITER is licensed as an INB.	corpus:iter-ebh-vol1
+iter-document-management	zh	ITER 组织用于受控文件管理、分发与归档的文档管理系统（IDM）。	corpus:iter-ebh-vol1
+iter-document-management	en	ITER Organization's controlled document management system (IDM) for document distribution, revision control, and archiving.	corpus:iter-ebh-vol1
+iter-management-and-quality-program	zh	ITER 组织的管理与质量纲领性文件（MQP），与范围、技术基线和性能基线并列。	corpus:iter-ebh-vol1
+iter-management-and-quality-program	en	ITER Organization's management and quality programme (MQP), maintained alongside the scope, technical, and performance baselines.	corpus:iter-ebh-vol1
+shielding-blanket	zh	位于第一壁后方、以屏蔽中子并导出热量为主要功能的包层部件，区别于产氚包层。	corpus:iter-ebh-vol1
+shielding-blanket	en	Blanket component located behind the first wall primarily intended to shield neutrons and remove heat, distinct from the tritium-breeding blanket.	corpus:iter-ebh-vol1
+assembly-hall	zh	ITER 现场用于大型部件预装与总装的厂房设施。	corpus:iter-ebh-vol1
+assembly-hall	en	IT building used for pre-assembly and assembly of large ITER components.	corpus:iter-ebh-vol1
+neutral-beam-injector	zh	产生并注入高能中性粒子束的装置，是 ITER 辅助加热与电流驱动系统之一（缩写 NBI 已归属中性粒子束注入方法）。	corpus:iter-ebh-vol1
+neutral-beam-injector	en	Device that produces and injects a high-energy neutral particle beam for plasma heating and current drive (abbreviation NBI is registered to the injection method concept).	corpus:iter-ebh-vol1
+design-integration	zh	协调各系统设计接口、布置与配置，使整体设计满足项目要求的工程活动。	corpus:iter-ebh-vol1
+design-integration	en	Engineering activity that coordinates design interfaces, layout, and configuration across systems to meet project requirements.	corpus:iter-ebh-vol1
+non-conformity	zh	产品、过程或文件不满足规定要求的情形，需记录并采取纠正措施。	corpus:iter-ebh-vol1
+non-conformity	en	Situation in which a product, process, or document does not meet specified requirements and requires recording and corrective action.	corpus:iter-ebh-vol1
+first-wall-armour	zh	覆盖在第一壁面向等离子体表面的抗高热负荷材料层（如钨装甲）。	corpus:iter-ebh-vol1
+first-wall-armour	en	Plasma-facing armour layer on the first wall, such as tungsten tiles, designed to withstand high heat loads.	corpus:iter-ebh-vol1
+compact-stellarator	zh	尺寸接近先进托卡马克的紧凑型仿星器概念，旨在降低造价但增加部件制造与装配复杂度。	corpus:iter-ebh-vol1
+compact-stellarator	en	Stellarator concept with compact dimensions comparable to advanced tokamaks, intended to reduce capital cost but increasing component complexity.	corpus:iter-ebh-vol1
+planar-coil	zh	各匝位于同一平面内的磁体线圈，与仿星器常用的非平面模块线圈相对。	corpus:pm-task-6828
+planar-coil	en	Magnet coil whose turns lie in a single plane, in contrast to the non-planar modular coils used in stellarators.	corpus:pm-task-6828
+helical-coil	zh	仿星器外围的螺旋形磁体线圈，传统仿星器依靠它产生旋转变换。	corpus:iter-ebh-vol1
+helical-coil	en	Helical magnet coil surrounding a stellarator plasma, used in classical stellarators to provide rotational transform.	corpus:iter-ebh-vol1
+current-sharing-temperature	zh	超导导体在给定电流下由超导态转入电流共享态的临界温度。	corpus:iter-ebh-vol1
+current-sharing-temperature	en	Temperature at which a superconducting conductor carrying a given current transitions from the superconducting to the current-sharing state.	corpus:iter-ebh-vol1
+cassette-body	zh	偏滤器卡匣的承力主体结构，承载靶板与屏蔽部件并承受中子剂量与热负荷。	corpus:iter-ebh-vol1
+cassette-body	en	Main structural body of a divertor cassette that supports target and shielding components and withstands neutron dose and heat loads.	corpus:iter-ebh-vol1
+design-verification	zh	通过分析、试验或示范证明设计满足规定要求的过程。	corpus:iter-ebh-vol1
+design-verification	en	Process of demonstrating through analysis, testing, or demonstration that a design satisfies specified requirements.	corpus:iter-ebh-vol1
+public-inquiry	zh	核设施许可过程中由地方行政长官组织的法定公众意见征询程序。	corpus:iter-ebh-vol1
+public-inquiry	en	Statutory public consultation process organised by the local prefect during nuclear facility licensing.	corpus:iter-ebh-vol1
+system-integration	zh	将各分系统接口、功能与运行整合为完整装置能力的工程活动。	corpus:iter-ebh-vol1
+system-integration	en	Engineering activity that integrates subsystem interfaces, functions, and operations into a complete plant capability.	corpus:iter-ebh-vol1
+demonstration-power-plant	zh	在 ITER 之后用于演示聚变发电的示范电站或示范堆（DEMO 类装置）。	corpus:iter-ebh-vol1
+demonstration-power-plant	en	Demonstration fusion power plant following ITER to demonstrate electricity production from fusion.	corpus:iter-ebh-vol1
+iter-agreement	zh	建立 ITER 国际组织并规定成员方合作、费用分担与知识产权安排的政府间协定。	corpus:iter-ebh-vol1
+iter-agreement	en	Intergovernmental agreement establishing the ITER Organization and the Members' cooperation, cost sharing, and intellectual property arrangements.	corpus:iter-ebh-vol1
+detailed-design	zh	在概念设计基础上对系统与部件几何、参数和接口做完整定义的工程设计阶段。	corpus:iter-ebh-vol1
+detailed-design	en	Engineering design phase that fully defines system and component geometry, parameters, and interfaces following conceptual design.	corpus:iter-ebh-vol1
+plant-system	zh	构成 ITER 装置运行与支持功能的系统总称（如加料、真空、冷却与氚工厂等）。	corpus:iter-ebh-vol1
+plant-system	en	Collective term for ITER plant systems supporting operation, such as fuelling, vacuum, cooling, and tritium plant systems.	corpus:iter-ebh-vol1
+quality-management	zh	为确保产品与过程满足质量要求而建立的管理体系、程序与活动。	corpus:iter-ebh-vol1
+quality-management	en	Management system, procedures, and activities established to ensure products and processes meet quality requirements.	corpus:iter-ebh-vol1
+neutron-irradiation	zh	材料或部件在中子场中受照射并产生离位损伤与核嬗变的过程。	corpus:iter-ebh-vol1
+neutron-irradiation	en	Exposure of materials or components to neutron flux, producing displacement damage and transmutation.	corpus:iter-ebh-vol1
+procurement-sharing	zh	ITER 成员方按实物贡献分担项目采购的机制（in-kind procurement）。	corpus:iter-ebh-vol1
+procurement-sharing	en	Mechanism by which ITER Members share project procurement through in-kind contributions.	corpus:iter-ebh-vol1
+plasma-diagnostics	zh	测量等离子体温度、密度、辐射与磁场等参数的技术与诊断系统总称。	corpus:iter-ebh-vol1
+plasma-diagnostics	en	Techniques and systems for measuring plasma parameters such as temperature, density, radiation, and magnetic fields.	corpus:iter-ebh-vol1
+detritiation-system	zh	从气氛、水或废气流中去除并回收氚的系统统称（含大气与水的除氚系统）。	corpus:iter-ebh-vol1
+detritiation-system	en	Umbrella term for systems that remove and recover tritium from atmosphere, water, or effluent streams.	corpus:iter-ebh-vol1
+iter-council	zh	ITER 组织的最高治理机构，由成员方代表组成，负责任命总干事及批准基线等。	corpus:iter-ebh-vol1
+iter-council	en	Principal governing organ of the ITER Organization, composed of Member representatives, appointing the Director-General and approving baselines.	corpus:iter-ebh-vol1
+stac	zh	ITER 理事会下设的科技咨询委员会（STAC），就科学与技术问题向理事会提供建议。	corpus:iter-ebh-vol1
+stac	en	Science and Technology Advisory Committee (STAC) advising the ITER Council on scientific and technical matters.	corpus:iter-ebh-vol1
+mac	zh	ITER 理事会下设的管理咨询委员会（MAC），就管理问题向理事会提供建议。	corpus:iter-ebh-vol1
+mac	en	Management Advisory Committee (MAC) advising the ITER Council on management matters.	corpus:iter-ebh-vol1
+coil-winding	zh	将超导导体按设计几何绕制成磁体线圈的制造工艺。	corpus:iter-ebh-vol1
+coil-winding	en	Manufacturing process of winding superconducting conductor into magnet coils of the specified geometry.	corpus:iter-ebh-vol1
+cryogenic-system	zh	为超导磁体与低温部件提供低温制冷与分配的厂用系统。	corpus:iter-ebh-vol1
+cryogenic-system	en	Plant system supplying cryogenic cooling and distribution to superconducting magnets and cryogenic components.	corpus:iter-ebh-vol1
+environmental-impact	zh	工程项目对周围环境可能产生的生态、辐射与排放等影响。	corpus:iter-ebh-vol1
+environmental-impact	en	Effects of a project on the surrounding environment, including ecological, radiological, and emission impacts.	corpus:iter-ebh-vol1
+creation-decree	zh	2012 年法国政府批准设立 ITER 基础核设施（INB）的许可法令。	corpus:iter-ebh-vol1
+creation-decree	en	2012 French government decree authorising the creation of the ITER Installation Nucléaire de Base (INB).	corpus:iter-ebh-vol1
+vacuum-vessel-pressure-suppression-system	zh	真空室失效工况下通过泄压与抑压箱限制压力的安全系统（VVPSS）。	corpus:iter-ebh-vol1
+vacuum-vessel-pressure-suppression-system	en	Safety system (VVPSS) that limits vacuum vessel pressure during accident conditions via relief lines and a suppression tank.	corpus:iter-ebh-vol1
+project-requirements	zh	ITER 项目层面的要求文件，与项目规范一起规定装置的核安全、性能与设计目标。	corpus:iter-ebh-vol1
+project-requirements	en	Project-level requirements document that, together with the Project Specifications, defines ITER's nuclear safety, performance, and design goals.	corpus:iter-ebh-vol1
+machine-assembly	zh	将托卡马克主机及辅助系统部件在现场组装成完整装置的建造阶段。	corpus:iter-ebh-vol1
+machine-assembly	en	Construction phase in which tokamak and auxiliary components are assembled on site into the complete ITER machine.	corpus:iter-ebh-vol1
+iter-collaborative-platform	zh	ITER 组织与其成员方机构之间共享文档、进度与工程信息的协作平台（ICP）。	corpus:iter-ebh-vol1
+iter-collaborative-platform	en	Collaboration platform (ICP) used by the ITER Organization and Domestic Agencies to share documents, schedules, and engineering information.	corpus:iter-ebh-vol1
+joint-central-team	zh	ITER EDA 阶段设在同一国际团队驻地、负责总体设计的联合中央团队（JCT）。	corpus:iter-ebh-vol1
+joint-central-team	en	Joint Central Team (JCT) responsible for the ITER design during the Engineering Design Activities.	corpus:iter-ebh-vol1
+feat	zh	2000 年前后提出的 ITER 优化设计方案（ITER-FEAT），后定名为 ITER。	corpus:iter-ebh-vol1
+feat	en	Optimised ITER design concept (ITER-FEAT) proposed around 2000 and subsequently adopted as ITER.	corpus:iter-ebh-vol1
+interface-sheet	zh	记录系统间初步功能与物理接口的工程控制文件（IS）。	corpus:iter-ebh-vol1
+interface-sheet	en	Engineering control document (IS) recording preliminary functional and physical interfaces between systems.	corpus:iter-ebh-vol1
+pressure-suppression	zh	在超压事故下通过破裂盘或抑压设备限制压力升高的安全措施。	corpus:iter-ebh-vol1
+pressure-suppression	en	Safety measure that limits pressure rise during overpressure events using rupture disks or suppression equipment.	corpus:iter-ebh-vol1
+technical-advisory-committee	zh	ITER 早期 EDA 治理结构中向理事会提供技术建议的委员会（TAC）。	corpus:iter-ebh-vol1
+technical-advisory-committee	en	Technical Advisory Committee (TAC) that advised the ITER Council during the early Engineering Design Activities.	corpus:iter-ebh-vol1
+gas-injection-system	zh	向真空室注入燃料气体或杂质气体的加料系统，BEST 等装置中以 GIS 指代。	corpus:terminology-report-2026-12-21
+gas-injection-system	en	Fuelling system that injects fuel or impurity gases into the vacuum vessel (GIS in BEST project usage).	corpus:terminology-report-2026-12-21
+nuclide	zh	具有特定质子数与中子数的一类原子核，是核素存量、嬗变与燃料循环计算的基本对象。	corpus:terminology-report-2026-12-21
+nuclide	en	Species of atomic nucleus specified by its proton and neutron numbers, the basic object for nuclide inventory, transmutation, and fuel-cycle calculations.	corpus:terminology-report-2026-12-21
