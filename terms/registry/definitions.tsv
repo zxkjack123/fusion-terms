@@ -6673,3 +6673,7 @@ orsec	zh	法国省级民事安全应急响应计划框架（Organisation de la R
 orsec	en	French departmental civil-security emergency response framework (Organisation de la Réponse de Sécurité Civile); the off-site Particular Intervention Plan (PPI) is a specialized component.	internal:rprs-2011-v3
 release-fraction	zh	事故情景中某一核素或物料释放到环境（或指定包容空间）的量与初始/可用库存之比；事故后果分析中的源项参数。	internal:rprs-2011-v3
 release-fraction	en	Ratio of the amount of a radionuclide or material released to the environment (or a specified containment volume) in an accident scenario to its initial/available inventory; a source-term parameter in consequence analysis.	internal:rprs-2011-v3
+stellarator-symmetry	zh	仿星器磁场在柱坐标 (R,φ,Z)→(R,-φ,-Z) 下的离散反射对称：B_R、B_Z 为奇函数，B_φ 为偶函数，|B| 在该变换下不变；常用于把平衡与优化计算限制在一个半场周期。区别于准对称（准对称是 |B| 的连续对称，要求 |B| 只依赖 Boozer 角的线性组合）。	internal:review:2026-12-23
+stellarator-symmetry	en	Discrete reflection symmetry of a stellarator magnetic field under (R,φ,Z)→(R,-φ,-Z), with B_R and B_Z odd and B_φ even, leaving |B| invariant; commonly used to restrict equilibrium and optimization to a half field period. Distinct from quasi-symmetry, a continuous symmetry of |B| on flux surfaces.	internal:review:2026-12-23
+divertor-primary-heat-transfer-system	zh	偏滤器的一回路传热系统（DV PHTS）；在等离子体运行期间冷却偏滤器，并在维护前提供偏滤器烘烤。	internal:rprs-2011-v3
+divertor-primary-heat-transfer-system	en	Divertor Primary Heat Transfer System (DV PHTS); cools the divertor during plasma operation and provides divertor baking before maintenance.	internal:rprs-2011-v3

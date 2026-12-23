@@ -193,6 +193,7 @@
     "Direct Accelerated Geometry Monte Carlo": "DAGMC直接加速几何蒙特卡罗工具",
     "Direct One-Step method": "D1S直接一步法",
     "Divertor Channel": "偏滤器通道",
+    "Divertor PHTS": "偏滤器一回路传热系统",
     "Domestic Agencies": "国内机构",
     "Domestic Agency": "国内机构",
     "Doppler backscattering": "多普勒背散射",
@@ -1112,7 +1113,7 @@
     "beta-induced Alfvén eigenmode": "β诱导Alfvén本征模",
     "beta-induced Alfvén-acoustic eigenmode": "β诱导阿尔芬-声学本征模",
     "beta_p": "极向比压",
-    "beyond design basis accident": "超设计基准事件",
+    "beyond design basis accident": "超设计基准事故",
     "beyond design basis event": "超设计基准事件",
     "beyond-design-basis accidents": "超设计基准事故",
     "beyond-design-basis-event": "超设计基准事件",
@@ -1793,6 +1794,7 @@
     "divertor heat flux": "偏滤器热负荷",
     "divertor leg": "偏滤器腿",
     "divertor physics": "偏滤器物理",
+    "divertor primary heat transfer system": "偏滤器一回路传热系统",
     "divertor pumping": "偏滤器抽气",
     "divertor replacement": "偏滤器更换",
     "divertor spectroscopy": "偏滤器光谱诊断",
@@ -3750,6 +3752,7 @@
     "poloidal field coil": "极向场线圈",
     "poloidal field power supply": "极向场电源",
     "poloidal flux": "极向磁通",
+    "poloidal flux linkage": "极向磁通",
     "poloidal magnetic flux": "极向磁通",
     "poloidal mode number": "极向模数",
     "poloidal rotation": "极向旋转",
@@ -4477,7 +4480,9 @@
     "stellarator": "仿星器",
     "stellarator device": "仿星器",
     "stellarator optimization": "仿星器优化",
+    "stellarator symmetry": "仿星器对称性",
     "stellarator-optimization": "仿星器优化",
+    "stellarator-symmetric": "仿星器对称性",
     "stiffening grid": "加强筋格栅",
     "stiffening plate": "加强筋格栅",
     "stiffening-grid": "加强筋格栅",
@@ -5399,6 +5404,10 @@
     "DT": {
       "concept_id": "deuterium-tritium",
       "zh": "氘氚"
+    },
+    "DV PHTS": {
+      "concept_id": "divertor-primary-heat-transfer-system",
+      "zh": "偏滤器一回路传热系统"
     },
     "DWA": {
       "concept_id": "dielectric-wall-accelerator",
@@ -6815,9 +6824,9 @@
   },
   "metadata": {
     "generated_at": "2026-12-23",
-    "pairs_en2zh": 5010,
-    "pairs_en2zh_short": 450,
-    "pairs_zh2en": 3842
+    "pairs_en2zh": 5015,
+    "pairs_en2zh_short": 451,
+    "pairs_zh2en": 3846
   },
   "schema_version": 2,
   "zh2en": {
@@ -6946,6 +6955,7 @@
     "DPF": "dense plasma focus",
     "DSA": "deterministic safety analysis",
     "DT": "deuterium-tritium",
+    "DV PHTS": "divertor primary heat transfer system",
     "DWA": "dielectric wall accelerator",
     "DXTRAN球": "DXTRAN sphere",
     "DiD": "defense in depth",
@@ -7632,6 +7642,7 @@
     "代码审查": "code review",
     "仿星器": "stellarator",
     "仿星器优化": "stellarator optimization",
+    "仿星器对称性": "stellarator symmetry",
     "伏秒": "Volt-Second",
     "伏秒数": "Volt-Second",
     "伏秒能力": "Flux Swing",
@@ -7721,6 +7732,7 @@
     "偏振仪": "polarimeter",
     "偏振测量": "far-infrared polarimetry",
     "偏滤器": "divertor",
+    "偏滤器一回路传热系统": "divertor primary heat transfer system",
     "偏滤器位形": "divertor configuration",
     "偏滤器侵蚀": "Divertor Erosion",
     "偏滤器光谱": "Divertor Spectroscopy",
@@ -8892,6 +8904,7 @@
     "极向比压值": "poloidal beta, beta poloidal",
     "极向磁场": "poloidal field",
     "极向磁通": "poloidal flux",
+    "极向磁链": "poloidal flux",
     "极向迎流边缘": "leading edge",
     "极向非对称": "poloidal asymmetry",
     "极小B位形": "minimum B configuration",

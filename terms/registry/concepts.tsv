@@ -3686,3 +3686,5 @@ aerosol	concept	气溶胶	aerosol		active	固体或液体微粒分散于气体�
 pui	doc	场内应急计划	on-site emergency plan	PUI	active	法国核设施运营方实施的场内应急计划（Plan d'urgence interne）；保护场内人员、恢复安全状态并限制事故影响。	corpus
 orsec	doc	ORSEC 计划	ORSEC plan	ORSEC	active	法国省级民事安全应急响应计划框架（Organisation de la Réponse de Sécurité Civile）；核设施 PPI 是其专项安排。	corpus
 release-fraction	metric	释放份额	release fraction		active	事故情景中某一核素或物料释放到环境（或指定包容空间）的量与初始/可用库存之比。	corpus
+stellarator-symmetry	concept	仿星器对称性	stellarator symmetry		active	磁场的离散反射对称（柱坐标 (R,φ,Z)→(R,-φ,-Z)）；区别于准对称。	corpus
+divertor-primary-heat-transfer-system	system	偏滤器一回路传热系统	divertor primary heat transfer system	DV PHTS	active	偏滤器的一回路传热系统（DV PHTS）；用于等离子体运行期间冷却偏滤器并提供偏滤器烘烤。	corpus

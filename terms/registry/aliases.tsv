@@ -6505,7 +6505,7 @@ beyond design basis event	beyond-design-basis-event	en	preferred	preferred en
 超设计基准事件	beyond-design-basis-event	zh	preferred	preferred zh
 BDBE	beyond-design-basis-event	abbr	preferred	canonical abbr
 beyond-design-basis-event	beyond-design-basis-event	en	alias	hyphenated form
-beyond design basis accident	beyond-design-basis-event	en	alias	BDBA variant
+beyond design basis accident	beyond-design-basis-accidents	en	alias	BDBA 全称；与 BDBE（事件）区分
 
 safety function	safety-function	en	preferred	preferred en
 安全功能	safety-function	zh	preferred	preferred zh
@@ -12408,3 +12408,12 @@ dust mobilization	dust-transport	en	alias	mobilization 形式
 BDBA	beyond-design-basis-accidents	abbr	alias	缩写；对应 beyond design basis accident
 水载旁路释放	wet-bypass	zh	alias	语料全称
 应急计划	emergency-plan	zh	preferred	preferred zh
+仿星器对称性	stellarator-symmetry	zh	preferred	preferred zh
+stellarator symmetry	stellarator-symmetry	en	preferred	preferred en
+stellarator-symmetric	stellarator-symmetry	en	alias	形容词形式
+偏滤器一回路传热系统	divertor-primary-heat-transfer-system	zh	preferred	preferred zh
+divertor primary heat transfer system	divertor-primary-heat-transfer-system	en	preferred	preferred en
+DV PHTS	divertor-primary-heat-transfer-system	abbr	preferred	canonical abbr
+Divertor PHTS	divertor-primary-heat-transfer-system	en	alias	英文简称展开
+极向磁链	poloidal-flux	zh	alias	poloidal flux linkage 译法；与极向磁通同义
+poloidal flux linkage	poloidal-flux	en	alias	flux linkage form
