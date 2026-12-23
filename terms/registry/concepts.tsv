@@ -1503,7 +1503,7 @@ diffusion-bonding	method	扩散连接	diffusion bonding		active	包层/第一壁
 in-service-inspection	method	在役检查	in-service inspection	ISI	active	核设施法规要求的运行期检查	corpus
 additive-manufacturing	method	增材制造	additive manufacturing	AM	active	聚变部件新兴制造路线	corpus
 tokamak-cooling-water-system	system	托卡马克冷却水系统	tokamak cooling water system	TCWS	active	ITER PBS 26 系统级名称	corpus
-atmosphere-detritiation-system	system	厂房去氚系统	atmosphere detritiation system	ADS	active	三重氚包容关键安全系统；聚变语境，非 accelerator-driven system	corpus
+atmosphere-detritiation-system	system	厂房去氚系统	atmosphere detritiation system	ADS	active	三重氚包容关键安全系统；项目侧（tritium-cycle）以「通风除氚系统（VDS）」为正名，本库 preferred 依 ITER EBH 为「厂房去氚系统（ADS）」；聚变语境，非 accelerator-driven system	corpus
 water-radiolysis	concept	水辐解	water radiolysis		active	冷却剂氢浓度与安全分析关键过程	corpus
 
 # ==== Batch 77: radiation protection + civil seismic ====
