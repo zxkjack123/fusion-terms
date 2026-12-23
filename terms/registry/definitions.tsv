@@ -6693,3 +6693,5 @@ tritium-loss-fraction	zh	单位时间内离开燃料循环边界且不可回收�
 tritium-loss-fraction	en	Ratio of non-recoverable tritium leaving the fuel-cycle boundary per unit time to the tritium feed over the same period; excludes fusion burn consumption and radioactive decay.	internal:tritium-cycle-glossary:2026-11-17
 direct-internal-recycling-ratio	zh	TEP_FCU 出口直接旁路回 SDS 的流量占比（无量纲），衡量不经后续处理直接回流的燃料份额。	internal:tritium-cycle-glossary:2026-11-17
 direct-internal-recycling-ratio	en	Flow fraction directly bypassed from the TEP_FCU outlet back to the SDS (dimensionless), measuring fuel directly recycled without further processing.	internal:tritium-cycle-glossary:2026-11-17
+permeator	zh	利用选择性渗透膜实现气体（如氢同位素）分离与提纯的装置；前端渗透器是其在托卡马克排气处理系统中的具体形式。	internal:review:2026-12-23
+permeator	en	Device using selective permeation membranes to separate and purify gases such as hydrogen isotopes; the front-end permeator is a specific form used in the Tokamak Exhaust Processing system.	internal:review:2026-12-23

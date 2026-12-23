@@ -3595,6 +3595,7 @@
     "permeation rate": "渗透速率",
     "permeation reduction factor": "渗透降低因子",
     "permeation-rate": "渗透速率",
+    "permeator": "渗透器",
     "perpendicular cooling": "横向冷却",
     "perpendicular transport": "垂直输运",
     "person or organization": "个人或组织",
@@ -6870,9 +6871,9 @@
   },
   "metadata": {
     "generated_at": "2026-12-23",
-    "pairs_en2zh": 5033,
+    "pairs_en2zh": 5034,
     "pairs_en2zh_short": 458,
-    "pairs_zh2en": 3872
+    "pairs_zh2en": 3873
   },
   "schema_version": 2,
   "zh2en": {
@@ -9294,6 +9295,7 @@
     "清洁解控指标": "clearance index",
     "清洁解控水平": "clearance level",
     "渗透": "permeation",
+    "渗透器": "permeator",
     "渗透抑制因子": "permeation reduction factor",
     "渗透检测": "Dye Penetrant Testing",
     "渗透通量": "permeation rate",

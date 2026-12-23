@@ -3585,3 +3585,4 @@ direct-internal-recycling-ratio	internal:tritium-cycle-glossary:2026-11-17	术�
 atmosphere-detritiation-system	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-21/§3.7：VDS（Ventilation Detritiation System，通风除氚系统）与 ADS（Air Detritiation System，空气除氚系统）同指处理厂房通风气流中氚的系统；项目待裁定 D2 选 VDS。	lead	2026-12-23
 tritium-processing-time	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-11：平均停留时间（Mean Residence Time, MRT, τ_i）——组件内氚存量与通过流量之比（h）；与既有 tritium-processing-time 定义相近。	lead	2026-12-23
 decay-constant	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-13：氚衰变常数（tritium decay constant, λ_T）——氚放射性衰变的一阶速率常数，6.42×10⁻⁶ h⁻¹（T1/2=12.32 a）。	lead	2026-12-23
+permeator	internal:review:2026-12-23	按既有 palladium-membrane（钯膜，用于氢同位素渗透/分离）与 permeation（渗透）定义归纳；氚燃料循环术语表 V1.0 T-37/附录 A 将 front-end permeator（前端渗透器）列为 TEP 前端部件，故补通用上位 permeator。	lead	2026-12-23

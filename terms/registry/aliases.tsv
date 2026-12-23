@@ -12461,3 +12461,5 @@ DIR	direct-internal-recycling-ratio	abbr	preferred	canonical abbr
 direct-internal-recycling-ratio	direct-internal-recycling-ratio	en	alias	IME token-only form
 氚衰变常数	decay-constant	zh	alias	氚的衰变常数实例
 tritium decay constant	decay-constant	en	alias	tritium-specific form
+渗透器	permeator	zh	preferred	preferred zh
+permeator	permeator	en	preferred	preferred en
