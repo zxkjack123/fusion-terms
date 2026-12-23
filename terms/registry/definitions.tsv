@@ -6645,3 +6645,19 @@ x-point-target-radiator	zh	用远离约束等离子体的次级 X 点形成强�
 x-point-target-radiator	en	X-point target radiator (XPTR) regime using a secondary X point far from the confined plasma; facilitates detachment with reduced risk of confinement degradation.	internal:survey:2026-12-21
 penetration	zh	穿过真空室或屏蔽层的管道或构件（诊断、加热、窗口贯穿件等）。	internal:survey:2026-12-21
 penetration	en	Pipe or component penetrating the vacuum vessel or shield (diagnostic, heating, port penetrations, etc.).	internal:survey:2026-12-21
+triborane-7	zh	丙硼烷(7)（B3H7），硼烷同系物；活泼、瞬态物种，非稳定可储材料。	internal:review:2026-12-23
+triborane-7	en	Triborane(7) (B3H7), a borane homologue; reactive/transient species, not a stable storable material.	internal:review:2026-12-23
+tetraborane-10	zh	丁硼烷(10)（B4H10），硼烷同系物，室温气体。	internal:review:2026-12-23
+tetraborane-10	en	Tetraborane(10) (B4H10), a borane homologue; a gas at room temperature.	internal:review:2026-12-23
+pentaborane-9	zh	戊硼烷(9)（B5H9），硼烷同系物；ICSC 0819 题名为「戊硼烷」。	internal:review:2026-12-23
+pentaborane-9	en	Pentaborane(9) (B5H9), a borane homologue; ICSC 0819 title is "Pentaborane".	internal:review:2026-12-23
+decaborane-14	zh	癸硼烷(14)（B10H14），硼烷同系物；ICSC 0712 题名为「癸硼烷」。	internal:review:2026-12-23
+decaborane-14	en	Decaborane(14) (B10H14), a borane homologue; ICSC 0712 title is "Decaborane".	internal:review:2026-12-23
+exb-shear	zh	E×B 漂移速度的径向梯度（剪切）；其剪切率可抑制湍流输运。	internal:review:2026-12-23
+exb-shear	en	Radial gradient (shear) of the E×B drift velocity; its shearing rate can suppress turbulent transport.	internal:review:2026-12-23
+shear-flow	zh	速度场随空间位置变化的剪切流动；带状流（zonal flow）是其自组织特例。	internal:review:2026-12-23
+shear-flow	en	Sheared flow in which the velocity field varies with position; zonal flow is a self-organized special case.	internal:review:2026-12-23
+slowing-down	zh	快离子通过碰撞把能量传给背景等离子体并趋于热化的过程；其时间尺度见 slowing-down-time。	internal:review:2026-12-23
+slowing-down	en	Process by which fast ions transfer energy to the background plasma through collisions and thermalize; see slowing-down-time for the time scale.	internal:review:2026-12-23
+molten-salt	zh	熔融盐类材料，如 FLiBe、FLiNaK；可用作聚变包层增殖剂/冷却剂。	internal:review:2026-12-23
+molten-salt	en	Molten salt materials such as FLiBe and FLiNaK; usable as fusion blanket breeders/coolants.	internal:review:2026-12-23

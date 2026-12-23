@@ -3549,3 +3549,15 @@ stochasticity	internal:survey:2026-12-21	第3期候选调研报告 §1 #28；202
 x-point-target-radiator	internal:survey:2026-12-21	第3期候选调研报告 §1 #29；2026-12-21 用户批准第二批入库	lead	2026-12-21
 penetration	internal:survey:2026-12-21	第3期候选调研报告 §1 #30；2026-12-21 用户批准第二批入库	lead	2026-12-21
 levelized-cost	internal:survey:2026-12-21	第3期候选调研报告 §1 #22：levelized cost of electricity / 平准化度电成本 并入既有 levelized-cost（已有 LCOE）	lead	2026-12-21
+triborane-7	internal:review:2026-12-23	系统命名：B<10 用天干（甲、乙、丙、丁…）加氢数括号；B3H7 对应丙硼烷(7)，zh-wiki 硼烷同系物列有丙硼烷(3)(5)(7)(9)。	lead	2026-12-23
+tetraborane-10	internal:review:2026-12-23	B4H10 对应丁硼烷(10)；科普中国硼烷页列有丁硼烷 B4H10，zh-wiki 硼烷同系物列有丁硼烷(8)(10)(12)。	lead	2026-12-23
+pentaborane-9	https://www.ilo.org/dyn/icsc/showcard.display?p_lang=zh&p_card_id=0819&p_version=2	ICSC 0819 中文题名「戊硼烷」，同义词「五硼烷」，CAS 19624-22-7（B5H9）。	lead	2026-12-23
+decaborane-14	https://www.ilo.org/dyn/icsc/showcard.display?p_lang=zh&p_card_id=0712&p_version=2	ICSC 0712 中文题名「癸硼烷」，同义词「十硼烷」「十硼氢」，CAS 17702-41-9（B10H14）。	lead	2026-12-23
+exb-shear	https://www.cpsjournals.cn/article/doi/10.7498/aps.73.20231749?viewType=HTML	HL-2A 极向旋转/湍流输运研究使用「E×B剪切」；E×B 漂移速度的径向剪切可抑制湍流输运。	lead	2026-12-23
+shear-flow	http://npr.ac.cn/cn/article/pdf/preview/10.11804/NuclPhysRev.22.04.334.pdf	等离子体湍流理论进展中使用「剪切流」；速度场随空间位置变化的剪切流动，带状流为其特例。	lead	2026-12-23
+slowing-down	http://www.ipp.cas.cn/bm/dlztllmn/cxjs/202507/t20250715_620317.html	IPP NUBEAM 页面使用「快离子慢化」「碰撞等慢化过程」；slow-down 为过程，slowing-down-time 为时间尺度。	lead	2026-12-23
+molten-salt	https://worldwide.espacenet.com/publicationDetails/description?locale=de_EP&CC=CN&date=20150513&NR=104616703A&ND=1	CN104616703A「Flibe 熔盐包层」；熔盐为材料类别，FLiBe 为具体成员。	lead	2026-12-23
+magnetic-probe	https://lib-wf.sgst.cn/D/Periodical_hjbydlztwl200402002.aspx	HL-2A 拾取线圈位移测量：拾取线圈为感应磁通变化的磁探针线圈；作为 magnetic-probe 的线圈形式别名。	lead	2026-12-23
+stac	internal:review:2026-12-23	用户语料中「科学技术咨询委员会」「科技咨询委员会」「理事会科技咨询委员会」均指 ITER 理事会下设 STAC；后两者作 zh alias。	lead	2026-12-23
+itpea	internal:review:2026-12-23	ITER-glossary：ITPEA = International Tokamak Physics and Engineering Activity（2025 年底由 ITPA 更名）；「测试包层实验项目协议」与定义冲突，不收录；中文 preferred 改为「国际托卡马克物理与工程活动」。	lead	2026-12-23
+slowing-down-time	internal:review:2026-12-23	既有中文 preferred「滑脱时间」与定义「快离子慢化至热化的特征时间」及 IPP NUBEAM「快离子慢化」不符；改为「慢化时间」，「滑脱时间」deprecated，减速时间 forbidden 注释同步改正。	lead	2026-12-23

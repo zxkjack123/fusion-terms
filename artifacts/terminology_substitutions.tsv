@@ -141,6 +141,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 一次回路	一回路	deprecated	zh	非标准：应为 一回路
 一次性建设成本	隔夜建设成本	deprecated	zh	internal:dict-improvements
 一般原子能	通用原子能	forbidden	zh	误译general：正确为 通用原子能
+三硼烷	丙硼烷(7)	forbidden	zh	机翻数字直译；规范名为 丙硼烷(7)
 三角变形	等离子体三角形变	deprecated	zh	非标准：应为 三角形变
 三角度	等离子体三角形变	forbidden	zh	误译：正确为 三角形变
 三角性	等离子体三角形变	forbidden	zh	误译：正确为 三角形变
@@ -220,6 +221,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 二硼烷	乙硼烷	forbidden	zh	本库行文统一为乙硼烷；ICSC 0432 亦列二硼烷为别名，引文保留原文
 互换不稳定	交换不稳定性	forbidden	zh	误译interchange：正确为 交换不稳定性
 互换不稳定性	交换不稳定性	forbidden	zh	误译interchange：正确为 交换不稳定性
+五硼烷	戊硼烷(9)	forbidden	zh	本库行文统一为 戊硼烷(9)；ICSC 0819 亦列五硼烷为别名，引文保留原文
 亚临界紊流	亚临界湍流	forbidden	zh	误译turbulence：正确为 亚临界湍流
 交叉点	X点	forbidden	zh	误译X-point：正确为 X点
 交替不稳定性	交换不稳定性	forbidden	zh	误译interchange：正确为 交换不稳定性
@@ -375,7 +377,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 准等动态	准等动力	forbidden	zh	误译：正确为 准等动力
 准连续排灰	准连续排出	deprecated	zh	源语料写法，非标准：应为 准连续排出
 减活化	低活化	forbidden	zh	非标准译法：正确为 低活化
-减速时间	滑脱时间	forbidden	zh	误译slowing-down：正确为 滑脱时间
+减速时间	慢化时间	forbidden	zh	误译slowing-down：正确为 慢化时间
 凯马克斯	KMAX	forbidden	zh	AI transliteration of device token
 出生能量	初始能量	deprecated	zh	源语料写法，非标准：应为 初始能量
 分布刚度	剖面刚性	forbidden	zh	误译profile：正确为 剖面刚性
@@ -458,6 +460,8 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 化学蚀刻	化学腐蚀	forbidden	zh	etching≠erosion：正确为 化学腐蚀
 化学飞溅	化学溅射	forbidden	zh	误译sputtering(溅射≠飞溅)：正确为 化学溅射
 区域流	带状流	forbidden	zh	误译zonal：正确为 带状流
+十硼氢	癸硼烷(14)	forbidden	zh	ICSC 0712 别名；本库行文统一为 癸硼烷(14)，引文保留原文
+十硼烷	癸硼烷(14)	forbidden	zh	本库行文统一为 癸硼烷(14)；ICSC 0712 亦列十硼烷为别名，引文保留原文
 半周期	半衰期	forbidden	zh	internal:dict-improvements
 半寿命	半衰期	deprecated	zh	internal:dict-improvements
 半衰变期	半衰期	deprecated	zh	internal:dict-improvements
@@ -542,6 +546,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 器官剂量值	器官剂量	deprecated	zh	internal:dict-improvements
 器官剂量当量	当量剂量	forbidden	zh	internal:dict-improvements
 囊壳内爆	靶丸内爆	deprecated	zh	非标准：应为 靶丸内爆
+四硼烷	丁硼烷(10)	forbidden	zh	机翻数字直译；规范名为 丁硼烷(10)
 回合加加	BOUT++	forbidden	zh	literal translation of BOUT++ token
 回收	再循环	forbidden	zh	误用废品义：等离子体壁义应为 再循环
 回收率	再循环系数	forbidden	zh	误译recycling(再循环≠回收)：正确为 再循环系数
@@ -1224,6 +1229,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 源术语	源项	forbidden	zh	误译term：正确为 源项
 源条件	源项	forbidden	zh	误译term：正确为 源项
 溶化层	熔化层	forbidden	zh	误字溶→熔(化学溶解≠物理熔化)：正确为 熔化层
+滑脱时间	慢化时间	deprecated	zh	误译：slowing-down 为慢化，应为 慢化时间
 漂流波	漂移波	forbidden	zh	误译drift：正确为 漂移波
 漂移动力学	漂移动理学	forbidden	zh	误译kinetics：正确为 漂移动理学
 漂移运动学	漂移动理学	forbidden	zh	误译kinetics：正确为 漂移动理学
@@ -1265,7 +1271,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 热力学水力学	热工水力	forbidden	zh	误译：正确为 热工水力
 热力效率	热效率	forbidden	zh	误译thermal(热≠热力)：正确为 热效率
 热功率值	热功率	deprecated	zh	internal:dict-improvements
-热化时间值	滑脱时间	deprecated	zh	internal:dict-improvements
+热化时间值	慢化时间	deprecated	zh	internal:dict-improvements
 热单元	热室	forbidden	zh	误译cell：正确为 热室
 热压力	热应力	forbidden	zh	误译stress(应力≠压力)：正确为 热应力
 热导率值	热导率	deprecated	zh	internal:dict-improvements

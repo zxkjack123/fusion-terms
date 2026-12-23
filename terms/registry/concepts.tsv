@@ -684,7 +684,7 @@ neutron-yield	metric	中子产额	neutron yield		active	Total number or rate of 
 reaction-rate-coefficient	metric	反应速率系数	reaction rate coefficient		active	Maxwellian-averaged fusion reactivity <sigma*v>	corpus
 q-value-reaction	metric	Q值	Q value		active	Energy released per fusion reaction	corpus
 coulomb-logarithm	metric	库仑对数	Coulomb logarithm		active	Logarithmic factor in Coulomb collision frequency	corpus
-slowing-down-time	metric	滑脱时间	slowing-down time		active	Characteristic time for fast ion thermalization via collisions	corpus
+slowing-down-time	metric	慢化时间	slowing-down time		active	Characteristic time for fast ion thermalization via collisions	corpus
 # ==== Batch 22: Advanced Tokamak & Operational Scenarios ====
 current-hole	concept	电流空洞	current hole		active	Region of nearly zero toroidal current density near plasma center	corpus
 internal-kink-mode	concept	内扭曲模	internal kink mode		active	m=1/n=1 MHD instability inside q=1 surface	corpus
@@ -1731,7 +1731,7 @@ in-vessel-components	concept	真空室内构件	In-vessel components		active		IT
 ion	concept	离子	Ion		active		ITER-glossary
 ionization	concept		Ionization		active		ITER-glossary
 isotope	concept	同位素	Isotope		active		ITER-glossary
-itpea	concept	ITPEA组织	ITPEA		active		ITER-glossary
+itpea	concept	国际托卡马克物理与工程活动	ITPEA		active	ITPEA = International Tokamak Physics and Engineering Activity（2025 年底由 ITPA 更名）	ITER-glossary
 iua	concept	IUA协定	IUA		active		ITER-glossary
 lawson-s-criteria	concept	聚变劳森判据	Lawson's Criteria		active		ITER-glossary
 lithium	concept		Lithium		active		ITER-glossary
@@ -3672,3 +3672,11 @@ poloidal-rotation	metric	极向旋转	poloidal rotation		active	候选调研 §1
 stochasticity	concept	随机性	stochasticity		active	候选调研 §1 #28	corpus
 x-point-target-radiator	concept	X点靶板辐射器	X-point target radiator	XPTR	active	候选调研 §1 #29；2025 PRL 134,185102	corpus
 penetration	system	贯穿件	penetration		active	候选调研 §1 #30	corpus
+triborane-7	material	丙硼烷(7)	triborane(7)	B3H7	active	硼烷同系物 B3H7；活泼、瞬态物种，非稳定可储材料。	corpus
+tetraborane-10	material	丁硼烷(10)	tetraborane(10)	B4H10	active	硼烷同系物 B4H10；室温气体。	corpus
+pentaborane-9	material	戊硼烷(9)	pentaborane(9)	B5H9	active	硼烷同系物 B5H9；ICSC 0819 题名戊硼烷。	corpus
+decaborane-14	material	癸硼烷(14)	decaborane(14)	B10H14	active	硼烷同系物 B10H14；ICSC 0712 题名癸硼烷。	corpus
+exb-shear	concept	E×B剪切	E×B shear		active	E×B 漂移速度的径向梯度（剪切），其剪切率可抑制湍流输运。	corpus
+shear-flow	concept	剪切流	shear flow		active	速度场随空间位置变化的剪切流动；带状流是其自组织特例。	corpus
+slowing-down	concept	慢化	slowing down		active	快离子通过碰撞把能量传给背景等离子体并趋于热化的过程；时间尺度见 slowing-down-time。	corpus
+molten-salt	material	熔盐	molten salt		active	熔融盐类材料，如 FLiBe、FLiNaK；可用作聚变包层增殖剂/冷却剂。	corpus

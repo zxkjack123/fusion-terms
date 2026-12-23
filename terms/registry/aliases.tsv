@@ -2451,7 +2451,8 @@ Q值	q-value-reaction	zh	preferred
 Coulomb logarithm	coulomb-logarithm	en	preferred
 库仑对数	coulomb-logarithm	zh	preferred
 slowing-down time	slowing-down-time	en	preferred
-滑脱时间	slowing-down-time	zh	preferred
+慢化时间	slowing-down-time	zh	preferred	preferred zh
+滑脱时间	slowing-down-time	zh	deprecated	误译：slowing-down 为慢化，应为 慢化时间
 thermalization time	slowing-down-time	en	alias
 # ==== Batch 22: Advanced Tokamak & Operational Scenarios ====
 current hole	current-hole	en	preferred
@@ -4037,7 +4038,7 @@ FRC合并	frc-merging	zh	forbidden	误译merging：正确为 场反并合
 数字双胞胎	digital-twin	zh	forbidden	误译twin：正确为 数字孪生
 造型控制	shape-control	zh	forbidden	误译shape：正确为 形状控制
 间距控制	gap-control	zh	forbidden	误译gap：正确为 间隙控制
-减速时间	slowing-down-time	zh	forbidden	误译slowing-down：正确为 滑脱时间
+减速时间	slowing-down-time	zh	forbidden	误译slowing-down：正确为 慢化时间
 # ==== Batch 6H: reactor design, economics, advanced ====
 原型反应堆	prototype-reactor	zh	deprecated	非标准：应为 原型堆
 第N种	nth-of-a-kind	zh	forbidden	误译：正确为 第N台堆
@@ -12332,3 +12333,48 @@ levelized cost of electricity	levelized-cost	en	alias	LCOE full expansion
 地质处理	geological-disposal	zh	forbidden	误译disposal：正确为 地质处置
 再处理	reprocessing	zh	forbidden	误译re-：正确为 乏燃料后处理
 面向等离子体组件	plasma-facing-component	zh	forbidden	误译component：正确为 面向等离子体部件
+丙硼烷(7)	triborane-7	zh	preferred	preferred zh
+triborane(7)	triborane-7	en	preferred	preferred en
+triborane-7	triborane-7	en	alias	IME token-only form
+B3H7	triborane-7	abbr	preferred	chemical formula
+丁硼烷(10)	tetraborane-10	zh	preferred	preferred zh
+tetraborane(10)	tetraborane-10	en	preferred	preferred en
+tetraborane-10	tetraborane-10	en	alias	IME token-only form
+B4H10	tetraborane-10	abbr	preferred	chemical formula
+戊硼烷(9)	pentaborane-9	zh	preferred	preferred zh
+pentaborane(9)	pentaborane-9	en	preferred	preferred en
+pentaborane-9	pentaborane-9	en	alias	IME token-only form
+pentaborane	pentaborane-9	en	alias	ICSC 0819 题名对应的英文简称
+B5H9	pentaborane-9	abbr	preferred	chemical formula
+戊硼烷	pentaborane-9	zh	alias	ICSC 0819 题名（不带氢数）
+五硼烷	pentaborane-9	zh	forbidden	本库行文统一为 戊硼烷(9)；ICSC 0819 亦列五硼烷为别名，引文保留原文
+癸硼烷(14)	decaborane-14	zh	preferred	preferred zh
+decaborane(14)	decaborane-14	en	preferred	preferred en
+decaborane-14	decaborane-14	en	alias	IME token-only form
+decaborane	decaborane-14	en	alias	ICSC 0712 题名对应的英文简称
+B10H14	decaborane-14	abbr	preferred	chemical formula
+癸硼烷	decaborane-14	zh	alias	ICSC 0712 题名（不带氢数）
+十硼烷	decaborane-14	zh	forbidden	本库行文统一为 癸硼烷(14)；ICSC 0712 亦列十硼烷为别名，引文保留原文
+十硼氢	decaborane-14	zh	forbidden	ICSC 0712 别名；本库行文统一为 癸硼烷(14)，引文保留原文
+三硼烷	triborane-7	zh	forbidden	机翻数字直译；规范名为 丙硼烷(7)
+四硼烷	tetraborane-10	zh	forbidden	机翻数字直译；规范名为 丁硼烷(10)
+E×B剪切	exb-shear	zh	preferred	preferred zh
+E×B shear	exb-shear	en	preferred	preferred en
+ExB剪切	exb-shear	zh	alias	无乘号变体
+ExB shear	exb-shear	en	alias	无乘号变体
+剪切流	shear-flow	zh	preferred	preferred zh
+shear flow	shear-flow	en	preferred	preferred en
+shear-flow	shear-flow	en	alias	IME token-only form
+慢化	slowing-down	zh	preferred	preferred zh
+slowing down	slowing-down	en	preferred	preferred en
+slowing-down	slowing-down	en	alias	IME token-only form
+熔盐	molten-salt	zh	preferred	preferred zh
+molten salt	molten-salt	en	preferred	preferred en
+molten-salt	molten-salt	en	alias	IME token-only form
+熔融盐	molten-salt	zh	alias	同义形式
+拾取线圈	magnetic-probe	zh	alias	线圈形式（HL-2A 文献）
+pickup coil	magnetic-probe	en	alias	coil form
+科技咨询委员会	stac	zh	alias	常用简称
+理事会科技咨询委员会	stac	zh	alias	ITER 理事会语境描述形
+国际托卡马克物理与工程活动	itpea	zh	preferred	preferred zh（ITER-glossary 译名）
+ITPEA组织	itpea	zh	alias	原 preferred_zh；保留检索
