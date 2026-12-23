@@ -58,6 +58,24 @@ def human_records(events, workspace, sid, context=3):
 STOP_WORDS = {'不要', '不能', '需要', '应该', '可以', '必须', '建议', '请', '这个', '那个'}
 FORBIDDEN = set('`=(){}[]<>#$;"\\/')
 
+# 领域闸采用“聚变领域正向锚 + 非领域工作流负向锚 + registry 已知词形”三路判定。
+# 正向锚优先于负向锚，避免诸如“聚变工作流”之类含通用流程词的真实领域语句被误杀。
+DOMAIN_KEYWORDS = (
+    '聚变', '托卡马克', '仿星器', '等离子体', '偏滤器', '包层', '第一壁', '中子', '氚', '氘',
+    '磁约束', '惯性约束', '磁场', '极向', '环向', '磁通', '磁链', '磁面', '输运', '湍流',
+    '约束时间', '加热', '电流驱动', '中性束', '回旋', '电子回旋', '离子回旋', '射频',
+    '燃料循环', '除氚', '渗透器', '真空室', '低场侧', '高场侧', '停机剂量', '活化',
+    '辐射', '轫致辐射', '汤姆逊散射', '粒子通量', '热流', '热负荷', '面向等离子体',
+    'plasma', 'fusion', 'tokamak', 'stellarator', 'divertor', 'blanket', 'first wall',
+    'neutron', 'tritium', 'deuterium', 'magnetic confinement', 'inertial confinement',
+    'poloidal', 'toroidal', 'magnetic flux', 'transport', 'turbulence', 'confinement',
+    'neutral beam', 'cyclotron', 'fuel cycle', 'detritiation', 'vacuum vessel',
+)
+NON_DOMAIN_WORKFLOW_KEYWORDS = (
+    '回父级', '父级', '协调者', '规程层', '修订模式', '子代理', '代理', 'handoff', 'orchestrator',
+    'preset', '工作流', '会话', '任务卡', '看板', '工具仓', 'agent', 'prompt', 'system message',
+)
+
 
 def valid_term(term):
     return (2 <= len(term) <= 30 and not any(c in FORBIDDEN for c in term)
@@ -190,10 +208,39 @@ def load_registry(repo):
 
 def registry_status(wrong, right, repo=REPO, index=None):
     index = load_registry(repo) if index is None else index
-    hits = index.get(wrong.casefold(), [])
+    hits = list(index.get(wrong.casefold(), []))
+    if right:
+        hits.extend(index.get(right.casefold(), []))
     if any(hit['kind'] == 'preferred' for hit in hits):
         return '已为 preferred'
     return '已为 alias(deprecated/forbidden)' if hits else '未收录'
+
+
+def domain_relevant(row, index=None):
+    """确定性领域闸：聚变/registry 正锚优先；明确工作流负锚过滤；其余默认过滤。"""
+    index = {} if index is None else index
+    wrong = (row.get('wrong') or '').strip()
+    right = (row.get('right') or '').strip()
+    text = (row.get('text') or '').strip()
+    combined = ' '.join((wrong, right, text)).casefold()
+    if any(term.casefold() in combined for term in DOMAIN_KEYWORDS):
+        return True
+    if wrong.casefold() in index or (right and right.casefold() in index):
+        return True
+    if any(term.casefold() in combined for term in NON_DOMAIN_WORKFLOW_KEYWORDS):
+        return False
+    return False
+
+
+def filter_domain_rows(rows, index=None, enabled=True):
+    """返回待审领域候选与可审计统计；原始 rows 不做原地修改。"""
+    if not enabled:
+        return list(rows), {'domain_filter_enabled': False, 'domain_filtered_rows': 0,
+                            'domain_kept_rows': len(rows)}
+    kept = [row for row in rows if domain_relevant(row, index=index)]
+    return kept, {'domain_filter_enabled': True,
+                  'domain_filtered_rows': len(rows) - len(kept),
+                  'domain_kept_rows': len(kept)}
 
 
 def aggregate(rows, index):
@@ -244,6 +291,8 @@ def main(argv=None):
     parser.add_argument('--max-docs', type=int, default=3000)
     parser.add_argument('--top', type=int, default=200)
     parser.add_argument('--max-rows', type=int, default=50000)
+    parser.add_argument('--no-domain-filter', action='store_true',
+                        help='显式关闭聚变领域过滤；默认开启')
     parser.add_argument('--selftest', action='store_true')
     args = parser.parse_args(argv)
     if args.selftest:
@@ -324,10 +373,14 @@ def main(argv=None):
             errors.append({'path':str(root),'error':str(exc)})
     if stats['file_limit_reached']:
         truncated.append('max_files')
-    candidates = aggregate(rows, index)
+    review_rows, domain_stats = filter_domain_rows(rows, index=index,
+                                                    enabled=not args.no_domain_filter)
+    candidates = aggregate(review_rows, index)
     stats['candidate_count'] = len(candidates)
     stats['raw_hits'] = len(rows)
     stats['distinct_pairs'] = len(candidates)
+    for key, value in domain_stats.items():
+        stats[key] = value
     registry_counts = dict(Counter(r['registry 现状'] for r in candidates))
     candidates.sort(key=lambda r: (r['registry 现状'] != '未收录', -r['出现次数']))
     candidates = candidates[:args.top]
@@ -335,8 +388,8 @@ def main(argv=None):
     summary = dict(stats, degraded=bool(errors), degraded_count=len(errors), degraded_files=[e['path'] for e in errors[:20]], registry_counts=registry_counts, truncated=bool(truncated), truncated_reason=truncated, pattern_hits=dict(hits), errors=errors, office_parts=dict(parts_seen),
                    window={'since':dt.datetime.fromtimestamp(cutoff, now.tzinfo).isoformat(),'until':now.isoformat(),'basis':'文件 mtime；入选会话读取全部真人消息'},
                    roots={'sessions':str(args.session_root),'office':args.office_root or ['/home/gw/work']},
-                   limits={'office_maxdepth':args.maxdepth,'max_files_per_office_root':args.max_files,'max_session_files':args.max_session_files,'max_messages':args.max_messages,'max_docs':args.max_docs},
-                   samples=rows[:50])
+                    limits={'office_maxdepth':args.maxdepth,'max_files_per_office_root':args.max_files,'max_session_files':args.max_session_files,'max_messages':args.max_messages,'max_docs':args.max_docs},
+                    samples=rows[:50])
     out.mkdir(parents=True, exist_ok=True)
     with (out/'术语候选待审.tsv').open('w',encoding='utf-8',newline='') as f:
         writer=csv.DictWriter(f, fieldnames=FIELDS, delimiter='\t')
@@ -366,14 +419,15 @@ def main(argv=None):
 深度上限: {args.maxdepth}；每办公根文件枚举上限: {args.max_files}。
 会话文件 {stats['session_files']}，办公文档 {stats['office_documents']}，真人消息 {stats['human_messages']}。
 原始命中 {stats['raw_hits']}，聚合后对数 {stats['distinct_pairs']}，待审表 {stats['review_rows']}（top={args.top}）。
-聚合后 registry 分布: {registry_counts}。
+聚合后 registry 分布: {registry_counts}。领域过滤默认开启={domain_stats['domain_filter_enabled']}；过滤原始候选 {domain_stats['domain_filtered_rows']} 行，保留 {domain_stats['domain_kept_rows']} 行；可用 `--no-domain-filter` 显式关闭。
 坏会话 {sum(e['path'].endswith('.zstd') for e in errors)}，打不开的 Office {sum(not e['path'].endswith('.zstd') for e in errors)}；以解压/JSON/XML/ZIP 解析异常判定，计入扫描文件分母但不计成功消息。统计 JSON 仅保留聚合数字、至多50条样例和20条错误路径；完整逐条证据只在明细 TSV。
 消息/文档截断: {truncated}。消息上限 {args.max_messages}，文档上限 {args.max_docs}。
 扫描错误 {len(errors)}，文件上限触发 {stats['file_limit_reached']}，深度剪枝目录 {stats['depth_pruned_directories']}。具体错误见采集统计。
 
 只采真人 source.kind=user 的 user/message，以及 Office 修订与批注。统计 JSON 不保留会话上下文全文。
 逐字原文为命中所在句，按。！？及换行切句，保持句内原字；超400字符保留前199和后200字符并插入…，含省略号总长400。TSV 使用 JSON 数组编码。待审表按原写法与建议写法聚合，保留扫描顺序首次句级证据与最多三个来源。扫描顺序按路径排序，不声称是事件时间最早。裸箭头及裸写成不作为纠正符；候选限定2至30字符并排除代码字符和功能停用词。
-registry 现状仅为大小写不敏感的精确词形查询，不证明概念已覆盖，不过滤已收录条目。冲突和政策变化仍需人工检查。
+registry 现状为大小写不敏感的精确词形查询，同时查询原写法与非空建议写法；任一侧命中 preferred 即返回“已为 preferred”，否则任一侧命中 alias/deprecated/forbidden 返回对应状态。它不证明概念语义已覆盖，也不自动批准条目；冲突和政策变化仍需人工检查。
+领域闸只影响待审表，不删除“候选明细全量.tsv”中的原始命中。判定顺序为：句内/词形命中聚变领域关键词或 registry 已知精确词形时优先放行；随后拦截父级/协调者/规程层/修订模式/agent 等明确工作流负向词；其余候选默认过滤。正向领域锚优先于负向工作流锚，尽量避免真实聚变语境被误杀；未知新术语若上下文缺少任一领域锚，可能被过滤，这是确定性白名单策略的已知代价。
 所有审核结论为空，只有人工批准才能进入后续入库流程。本脚本没有 registry 写入功能。
 
 未覆盖: NAS 文档未扫；根目录外、超深度、超文件上限的文件未扫；符号链接未跟随；图片未 OCR；PDF 未扫；Office 正文未扫；已接受且消失的修订未扫；不支持加密 Office；异常文件未计为成功解析。

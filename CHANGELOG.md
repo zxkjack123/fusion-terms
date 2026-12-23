@@ -17,6 +17,7 @@
 
 ### Added
 
+- registry / tooling：2026-12-24 清理规则债：明确英文 allowlist 短语名口径并补齐 807 条 hyphenated concept id（跳过 deprecated `port-plugs`）；回填 106 条中文首选词到 `allowlist_zh` 并修正空/短语 `preferred_zh` 与 deprecated 概念的门禁判定；采集器 `registry_status` 同时查询建议写法 `right` 并增加领域闸（保留全量明细，统计过滤行数）；修正 2 条定义中把过程写成 deprecated「中性束注入」的用法。审阅由 Kimi/Qwen/Claude 三家族完成，GLM 审阅失败记入裁定记录。明细见[规则债修复裁定记录](docs/notes/规则债修复裁定记录-20261224.md)。#T-6442 #T-6471 #T-6196
 - registry：2026-12-24 明确 VDS/ADS 命名分工：`atmosphere-detritiation-system` 的 preferred 保持「厂房去氚系统 / ADS」（依 ITER EBH），项目侧（tritium-cycle）沿用「通风除氚系统（VDS）」；VDS/通风除氚系统等继续保留为 alias，并在 notes 记录项目口径。明细见[命名对齐说明](docs/notes/通风除氚系统与厂房去氚系统命名对齐-20261224.md)。#T-6764
 - registry：2026-12-23 补「渗透器」上位概念 `permeator`（渗透器 / permeator，device），并将 `front-end-permeator`（前端渗透器）标注为其下位概念；复核「年均供料速率」后不并入 `fueling-rate`（项目派生指标，口径不同）。明细见[渗透器上下位补充记录](docs/notes/聚变术语补充-渗透器上下位-20261223.md)。#T-6764
 - registry：2026-12-23 按氚燃料循环下一批候选与四家族模型审阅裁定入库 **8 个概念**：`three-level-containment`（三级包容/3LC）、`off-pulse-period`（脉冲间隙）、`separation-factor`（分离因子）、`final-clean-up`（终端净化单元/FCU）、`front-end-permeator`（前端渗透器）、`impurity-processing`（杂质处理）、`tritium-loss-fraction`（不可回收氚损失份额/R_loss）、`direct-internal-recycling-ratio`（直接内循环比/DIR）。同批将 VDS/通风除氚系统并入既有 `atmosphere-detritiation-system`，平均停留时间/MRT 并入 `tritium-processing-time`，氚衰变常数并入 `decay-constant`；共补 44 条别名。明细见[氚燃料循环裁定记录](docs/notes/聚变术语下一批（氚燃料循环）裁定记录-20261223.md)。#T-6764

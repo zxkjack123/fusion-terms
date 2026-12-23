@@ -48,7 +48,22 @@ def test_registry_status_readonly(tmp_path):
     (reg/'aliases.tsv').write_text('alias\tconcept_id\tkind\nwall\tc1\tforbidden\n',encoding='utf8')
     (reg/'concepts.tsv').write_text('concept_id\tpreferred_zh\tpreferred_en\nc1\t壁\twall\n',encoding='utf8')
     assert collector.registry_status('wall', 'x', tmp_path)=='已为 preferred'
+    # right 侧已有 preferred 覆盖时，也应视为已入库
+    assert collector.registry_status('未收录旧写法', '壁', tmp_path)=='已为 preferred'
+    # 空 right 不应参与查询，避免把空值误判为命中
+    assert collector.registry_status('未收录旧写法', '', tmp_path)=='未收录'
     assert not (reg/'aliases.tsv').read_text().endswith('壁处理')
+
+
+def test_domain_filter_positive_and_negative_anchors():
+    positive = collector.extract_signals('托卡马克偏滤器的旧称应改为偏滤器','s:1')
+    negative = collector.extract_signals('回父级的旧模式应改为协调者','s:2')
+    generic = collector.extract_signals('旧名字改成新名字','s:3')
+    kept, stats = collector.filter_domain_rows(positive + negative + generic)
+    assert any(r['right']=='偏滤器' for r in kept)
+    assert not any(r['wrong']=='回父级' for r in kept)
+    assert not any(r['wrong']=='旧名字' for r in kept)
+    assert stats['domain_filtered_rows'] == 2
 
 
 def test_depth_limit(tmp_path):
@@ -109,7 +124,7 @@ def test_cli_window_and_no_approval(tmp_path):
     import os
     sessions=tmp_path/'sessions'
     (sessions/'ws'/'sid').mkdir(parents=True)
-    payload=json.dumps({'type':'user/message','seq':7,'data':{'source':{'kind':'user'},'content':'旧词改成新词'}}).encode()
+    payload=json.dumps({'type':'user/message','seq':7,'data':{'source':{'kind':'user'},'content':'分流器改成偏滤器'}}).encode()
     zipped=subprocess.run(['zstd','-q','-c'],input=payload,capture_output=True,check=True).stdout
     (sessions/'ws'/'sid'/'session.v4.jsonl.zstd').write_bytes(zipped)
     office=tmp_path/'office'
@@ -126,13 +141,48 @@ def test_cli_window_and_no_approval(tmp_path):
     import csv
     with (out/'术语候选待审.tsv').open() as f:
         rows=list(csv.DictReader(f,delimiter='\t'))
-    assert rows[0]['审核结论']=='' and rows[0]['原写法']=='旧词'
+    assert rows[0]['审核结论']=='' and rows[0]['原写法']=='分流器'
+    assert stats['domain_filter_enabled'] is True
+    assert stats['domain_filtered_rows'] == 0
+    assert stats['domain_kept_rows'] == 1
     # 消息截断为警告，仍写出可用部分结果。
     (sessions/'ws'/'sid'/'session.v4.jsonl.zstd').write_bytes(subprocess.run(['zstd','-q','-c'],input=payload+b'\n'+payload,capture_output=True,check=True).stdout)
     limited=subprocess.run(command+['--max-messages','1'],capture_output=True,text=True)
     assert limited.returncode==0
     assert json.loads((out/'采集统计.json').read_text())['truncated'] is True
     assert json.loads((out/'采集统计.json').read_text())['truncated_reason']==['max_messages']
+
+
+def test_cli_domain_filter_can_be_disabled_and_preserves_raw_detail(tmp_path):
+    import csv
+    import subprocess
+    import sys
+    sessions=tmp_path/'sessions'
+    (sessions/'ws'/'sid').mkdir(parents=True)
+    payload=json.dumps({'type':'user/message','seq':7,'data':{'source':{'kind':'user'},'content':'回父级改成协调者'}}).encode()
+    zipped=subprocess.run(['zstd','-q','-c'],input=payload,capture_output=True,check=True).stdout
+    (sessions/'ws'/'sid'/'session.v4.jsonl.zstd').write_bytes(zipped)
+    office=tmp_path/'office'
+    office.mkdir()
+    out=tmp_path/'out'
+    command=[sys.executable,str(ROOT/'scripts/collect_terminology_signals.py'),'--session-root',str(sessions),'--office-root',str(office),'--out',str(out)]
+
+    filtered=subprocess.run(command,capture_output=True,text=True)
+    assert filtered.returncode==0,filtered.stderr
+    stats=json.loads((out/'采集统计.json').read_text())
+    assert stats['candidate_count']==0
+    assert stats['raw_hits']==1
+    assert stats['domain_filtered_rows']==1 and stats['domain_kept_rows']==0
+    with (out/'候选明细全量.tsv').open() as f:
+        detail=list(csv.DictReader(f,delimiter='\t'))
+    assert len(detail)==1 and detail[0]['原写法']=='回父级'
+
+    unfiltered=subprocess.run(command+['--no-domain-filter'],capture_output=True,text=True)
+    assert unfiltered.returncode==0,unfiltered.stderr
+    stats=json.loads((out/'采集统计.json').read_text())
+    assert stats['candidate_count']==1
+    assert stats['domain_filter_enabled'] is False
+    assert stats['domain_filtered_rows']==0 and stats['domain_kept_rows']==1
 
 
 def test_degraded_and_all_unreadable(tmp_path):

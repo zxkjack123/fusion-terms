@@ -41,10 +41,10 @@ Modes
 
 ``allowlist``
     For every id: ``preferred_zh`` must be listed in ``terms/allowlist_zh.txt``
-    and, when ``preferred_en`` is a multi-word phrase, the id's hyphenated token
-    form (``concept_id``) must be listed in ``terms/allowlist_en.txt``.  The en
-    allowlist itself must be whitespace-free, i.e. the plan's reference command
-    ``grep -v '^#' terms/allowlist_en.txt | grep -c ' '`` must yield 0.
+    and, when ``preferred_en`` is a multi-word phrase, its full hyphenated
+    ``concept_id`` must be listed as one token in ``terms/allowlist_en.txt``.
+    Literal multi-word English phrases are not stored there.  Non-comment entries
+    must contain no spaces, and the repository file is kept free of blank lines.
 
 Exit codes: ``0`` = every assertion holds, ``1`` = violations (all printed with
 ``file:line``), ``2`` = usage or I/O error.
@@ -91,6 +91,7 @@ SCHEMA_EVIDENCE = ("concept_id", "source", "quote", "added_by", "added_at")
 COL_ID = SCHEMA_CONCEPTS.index("concept_id")
 COL_ZH = SCHEMA_CONCEPTS.index("preferred_zh")
 COL_EN = SCHEMA_CONCEPTS.index("preferred_en")
+COL_STATUS = SCHEMA_CONCEPTS.index("status")
 N_CONCEPT_COLS = len(SCHEMA_CONCEPTS)
 
 DEF_COL_LANG = SCHEMA_DEFINITIONS.index("lang")
@@ -284,7 +285,7 @@ class Corpus:
         return [
             line
             for line in _raw_non_comment_lines(self.allowlist_en_path)
-            if " " in line
+            if not line.strip() or any(ch.isspace() for ch in line)
         ]
 
     def require(self, *paths: Path) -> list[str]:
@@ -590,6 +591,9 @@ def check_names(
                     f"{cid}: expected {N_CONCEPT_COLS} columns, found {len(fields)}",
                 )
             )
+        if len(fields) > COL_STATUS and fields[COL_STATUS] == "deprecated":
+            # Deprecated concepts are not expected in the IME allowlists.
+            continue
         zh = fields[COL_ZH] if len(fields) > COL_ZH else ""
         en = fields[COL_EN] if len(fields) > COL_EN else ""
         if not zh:
@@ -631,7 +635,7 @@ def check_names(
 
 
 def check_allowlist_en_lint(corpus: Corpus) -> list[Violation]:
-    """Global lint: the plan's ``grep -v '^#' … | grep -c ' '`` must yield 0."""
+    """Global lint: non-comment allowlist entries must be non-blank and space-free."""
     spaced = corpus.allowlist_en_space_lines()
     if not spaced:
         return []
@@ -672,9 +676,12 @@ def check_allowlist(corpus: Corpus, ids: Sequence[str]) -> list[Violation]:
                     f"{cid}: expected {N_CONCEPT_COLS} columns, found {len(fields)}",
                 )
             )
+        if len(fields) > COL_STATUS and fields[COL_STATUS] == "deprecated":
+            # Deprecated concepts are not expected in the IME allowlists.
+            continue
         zh = fields[COL_ZH] if len(fields) > COL_ZH else ""
         en = fields[COL_EN] if len(fields) > COL_EN else ""
-        if zh not in zh_listed:
+        if zh and not any(ch.isspace() for ch in zh) and zh not in zh_listed:
             violations.append(
                 Violation(
                     "allow_zh_not_listed",
@@ -682,6 +689,8 @@ def check_allowlist(corpus: Corpus, ids: Sequence[str]) -> list[Violation]:
                     f"{cid}: preferred_zh {zh!r} not listed in {corpus.allowlist_zh_path}",
                 )
             )
+        # Multi-word preferred_en values are represented in allowlist_en by the
+        # concept's full hyphenated id, never by a whitespace-containing phrase.
         if " " in en and cid not in en_listed:
             violations.append(
                 Violation(
@@ -917,6 +926,11 @@ def _build_synthetic_corpus(
     """
     registry = root / "terms" / "registry"
     registry.mkdir(parents=True, exist_ok=True)
+    (registry / "concepts.tsv").write_text(
+        "# concept_id\tcategory\tpreferred_zh\tpreferred_en\tpreferred_abbr\tstatus\tnotes\tsource\n"
+        "unit-phrase\ttest\t单元短语\tunit phrase\t\tactive\t\tcorpus\n",
+        encoding="utf-8",
+    )
     rows = [
         "# concept_id\tlang\tdefinition\tsource",
         "unit-alpha\ten\t" + "E" * MIN_EN_CHARS + "\thttps://example.org/en",
@@ -929,7 +943,7 @@ def _build_synthetic_corpus(
         encoding="utf-8",
     )
     (root / "terms" / "allowlist_zh.txt").write_text(
-        "# synthetic allowlist\n", encoding="utf-8"
+        "# synthetic allowlist\n单元短语\n", encoding="utf-8"
     )
     return Corpus(root)
 
@@ -1065,6 +1079,24 @@ def run_self_test(corpus: Corpus) -> int:
             spaced_rules == {"allowlist_en_whitespace"},
             "allowlist_en whitespace lint fires on a synthetic spaced line",
             repr(sorted(spaced_rules)),
+        )
+        phrase_missing = _build_synthetic_corpus(tmp_root / "phrase_missing")
+        phrase_missing_rules = {
+            v.rule for v in check_allowlist(phrase_missing, ["unit-phrase"])
+        }
+        expect(
+            phrase_missing_rules == {"allow_en_not_listed"},
+            "multi-word preferred_en without its hyphenated concept id fails",
+            repr(sorted(phrase_missing_rules)),
+        )
+        phrase_listed = _build_synthetic_corpus(
+            tmp_root / "phrase_listed", allowlist_en_extra=["unit-phrase"]
+        )
+        phrase_listed_violations = check_allowlist(phrase_listed, ["unit-phrase"])
+        expect(
+            phrase_listed_violations == [],
+            "multi-word preferred_en passes when its hyphenated concept id is listed",
+            repr([v.as_dict() for v in phrase_listed_violations]),
         )
 
         print("self-test: evidence mode (synthetic fixture, no network)")

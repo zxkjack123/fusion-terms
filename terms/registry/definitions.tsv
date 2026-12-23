@@ -4149,7 +4149,7 @@ end-state	zh	1. 放射性废物在放射性废物管理最终阶段所处的状�
 endf-format	en	The Evaluated Nuclear Data File (ENDF) format.	corpus
 endf-format	zh	ENDF格式是评价核数据文件格式。	corpus
 energetic-particle	en	Supra-thermal ion population, produced by neutral beam injection, ion cyclotron resonance heating, or fusion alpha particles, that can drive Alfven eigenmode instabilities.	corpus
-energetic-particle	zh	由中性束注入、离子回旋共振加热或聚变 α 粒子产生的超热离子，可驱动阿尔芬本征模不稳定性。	corpus
+energetic-particle	zh	由中性粒子束注入、离子回旋共振加热或聚变 α 粒子产生的超热离子，可驱动阿尔芬本征模不稳定性。	corpus
 energetic-particle-mode	en	A non-perturbative fast-ion driven mode in the Alfven continuum.	corpus
 energetic-particle-mode	zh	高能粒子模是 Alfvén 连续谱中由快离子驱动的非微扰模。	corpus
 energy-breakeven	zh	能量收支平衡，即 Q = 1 的条件，意为等离子体脉冲期间产生的总聚变功率等于注入到加热等离子体各系统中的功率。	translated:ITER-glossary
@@ -4849,7 +4849,7 @@ net-electricity	en	The project milestone at which electricity output exceeds tot
 net-electricity	zh	净发电：发电量超过电站自身全部消耗的里程碑。	corpus
 net-energy	zh	当聚变等离子体脉冲期间产生的总功率超过为加热等离子体而注入的热功率时，即达到净能量。见「能量得失相当」（Energy Breakeven）。	translated:ITER-glossary
 neutral-beam-driven-frc	en	Field-reversed configuration sustained by tangential neutral beam injection, as in the TAE/ENN approach.	corpus
-neutral-beam-driven-frc	zh	由切向中性束注入维持的场反位形（FRC），即 TAE/ENN 方案。	corpus
+neutral-beam-driven-frc	zh	由切向中性粒子束注入维持的场反位形（FRC），即 TAE/ENN 方案。	corpus
 neutron	en	A very small piece of matter that carries no electric charge and that forms part of the nucleus of an atom.	https://www.oxfordlearnersdictionaries.com/definition/english/neutron
 neutron	zh	中子是不带电荷、构成原子核组成部分的极小物质粒子。	https://www.oxfordlearnersdictionaries.com/definition/english/neutron
 neutron-activation	en	Activation of materials by neutron irradiation.	corpus
