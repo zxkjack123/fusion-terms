@@ -3561,3 +3561,12 @@ magnetic-probe	https://lib-wf.sgst.cn/D/Periodical_hjbydlztwl200402002.aspx	HL-2
 stac	internal:review:2026-12-23	用户语料中「科学技术咨询委员会」「科技咨询委员会」「理事会科技咨询委员会」均指 ITER 理事会下设 STAC；后两者作 zh alias。	lead	2026-12-23
 itpea	internal:review:2026-12-23	ITER-glossary：ITPEA = International Tokamak Physics and Engineering Activity（2025 年底由 ITPA 更名）；「测试包层实验项目协议」与定义冲突，不收录；中文 preferred 改为「国际托卡马克物理与工程活动」。	lead	2026-12-23
 slowing-down-time	internal:review:2026-12-23	既有中文 preferred「滑脱时间」与定义「快离子慢化至热化的特征时间」及 IPP NUBEAM「快离子慢化」不符；改为「慢化时间」，「滑脱时间」deprecated，减速时间 forbidden 注释同步改正。	lead	2026-12-23
+tritiated-water	internal:rprs-2011-v3	ITER RPrS v3.0, Vol I §6.4.2: "During the operation of ITER, tritiated water is produced by various systems which carry liquids"; WDS removes tritium from tritiated water.	lead	2026-12-23
+activated-dust	internal:rprs-2011-v3	ITER RPrS v3.0, Vol II §5: "The maximum in-vessel inventory of activated dust such as tungsten is assumed to be 1000 kg"; source term tables list dust, small flakes and mobile activation products.	lead	2026-12-23
+aerosol	internal:rprs-2011-v3	ITER RPrS v3.0, Vol I §6.4.5/I-6: an in-line duct monitoring system monitors tritium (as HT and HTO) and radioactive aerosols in air.	lead	2026-12-23
+pui	internal:rprs-2011-v3	ITER RPrS v3.0, Vol II §6 §0.1: "An on-site emergency plan (PUI), implemented by the site management team"; PPI is established by the regional Prefect under the ORSEC framework.	lead	2026-12-23
+orsec	internal:rprs-2011-v3	ITER RPrS v3.0, Vol II §6 §0.1: the off-site emergency plan (PPI) is established within "the specific framework of the ORSEC regional emergency plan".	lead	2026-12-23
+release-fraction	internal:rprs-2011-v3	ITER RPrS v3.0, Vol II §4: a cask breach scenario assumes a release fraction of 0.1% versus 0.01% for quiet, undisturbed conditions.	lead	2026-12-23
+loss-of-vacuum-accident	internal:rprs-2011-v3	ITER RPrS v3.0, Vol II §4: LOVA experiments investigated saturation time versus breach size and position on the vacuum vessel; existing definition covers loss of vacuum boundary integrity.	lead	2026-12-23
+dust-transport	internal:rprs-2011-v3	ITER RPrS v3.0, Vol II §5: air ingress could "mobilize dust and create an explosive mixture"; existing dust-transport definition covers dust dynamics, mobilization and transport.	lead	2026-12-23
+beyond-design-basis-accidents	internal:rprs-2011-v3	ITER RPrS v3.0, Vol II §4: beyond design basis accidents are considered; the abbreviation BDBA is used for "beyond design basis accident" sequences.	lead	2026-12-23

@@ -12378,3 +12378,33 @@ pickup coil	magnetic-probe	en	alias	coil form
 理事会科技咨询委员会	stac	zh	alias	ITER 理事会语境描述形
 国际托卡马克物理与工程活动	itpea	zh	preferred	preferred zh（ITER-glossary 译名）
 ITPEA组织	itpea	zh	alias	原 preferred_zh；保留检索
+含氚水	tritiated-water	zh	preferred	preferred zh
+tritiated water	tritiated-water	en	preferred	preferred en
+氚水	tritiated-water	zh	alias	简称
+HTO	tritiated-water	abbr	alias	化学式代称（tritium oxide）
+活化粉尘	activated-dust	zh	preferred	preferred zh
+activated dust	activated-dust	en	preferred	preferred en
+radioactive dust	activated-dust	en	alias	描述性英文形式
+气溶胶	aerosol	zh	preferred	preferred zh
+aerosol	aerosol	en	preferred	preferred en
+放射性气溶胶	aerosol	zh	alias	监测语境下位形式
+radioactive aerosol	aerosol	en	alias	监测语境下位形式
+场内应急计划	pui	zh	preferred	preferred zh
+on-site emergency plan	pui	en	preferred	preferred en
+PUI	pui	abbr	preferred	canonical abbr
+Plan d'urgence interne	pui	en	alias	法文原名
+ORSEC 计划	orsec	zh	preferred	preferred zh
+ORSEC plan	orsec	en	preferred	preferred en
+ORSEC	orsec	abbr	preferred	canonical abbr
+省级民事安全应急响应计划	orsec	zh	alias	释义性中文名
+释放份额	release-fraction	zh	preferred	preferred zh
+release fraction	release-fraction	en	preferred	preferred en
+release-fraction	release-fraction	en	alias	IME token-only form
+真空室破损	loss-of-vacuum-accident	zh	alias	破口/完整性丧失写法
+vacuum vessel breach	loss-of-vacuum-accident	en	alias	breach 写法
+粉尘再悬浮	dust-transport	zh	alias	mobilization/resuspension 过程
+dust resuspension	dust-transport	en	alias	mobilization/resuspension 过程
+dust mobilization	dust-transport	en	alias	mobilization 形式
+BDBA	beyond-design-basis-accidents	abbr	alias	缩写；对应 beyond design basis accident
+水载旁路释放	wet-bypass	zh	alias	语料全称
+应急计划	emergency-plan	zh	preferred	preferred zh

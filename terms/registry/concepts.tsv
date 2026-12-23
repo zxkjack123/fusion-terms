@@ -3680,3 +3680,9 @@ exb-shear	concept	E×B剪切	E×B shear		active	E×B 漂移速度的径向梯度
 shear-flow	concept	剪切流	shear flow		active	速度场随空间位置变化的剪切流动；带状流是其自组织特例。	corpus
 slowing-down	concept	慢化	slowing down		active	快离子通过碰撞把能量传给背景等离子体并趋于热化的过程；时间尺度见 slowing-down-time。	corpus
 molten-salt	material	熔盐	molten salt		active	熔融盐类材料，如 FLiBe、FLiNaK；可用作聚变包层增殖剂/冷却剂。	corpus
+tritiated-water	material	含氚水	tritiated water		active	氢被氚部分或完全取代的水，涵盖 HTO、T2O 等；聚变装置水除氚系统与事故源项中的主要氚载体。	corpus
+activated-dust	material	活化粉尘	activated dust		active	聚变真空室内经中子辐照而感生放射性的粉尘（dust）与活化产物（activation-product）的交集。	corpus
+aerosol	concept	气溶胶	aerosol		active	固体或液体微粒分散于气体中形成的分散体系；事故监测对象包括空气中的放射性气溶胶。	corpus
+pui	doc	场内应急计划	on-site emergency plan	PUI	active	法国核设施运营方实施的场内应急计划（Plan d'urgence interne）；保护场内人员、恢复安全状态并限制事故影响。	corpus
+orsec	doc	ORSEC 计划	ORSEC plan	ORSEC	active	法国省级民事安全应急响应计划框架（Organisation de la Réponse de Sécurité Civile）；核设施 PPI 是其专项安排。	corpus
+release-fraction	metric	释放份额	release fraction		active	事故情景中某一核素或物料释放到环境（或指定包容空间）的量与初始/可用库存之比。	corpus

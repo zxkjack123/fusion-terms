@@ -611,6 +611,7 @@
     "OMEGA laser": "OMEGA激光装置",
     "OMEGA laser facility": "OMEGA激光装置",
     "ORB5": "ORB5全局回旋动理学粒子模拟程序",
+    "ORSEC plan": "ORSEC 计划",
     "Ohmic heating system": "欧姆加热系统",
     "Open CASCADE Technology": "OpenCASCADE开源CAD内核",
     "OpenCASCADE": "OpenCASCADE开源CAD内核",
@@ -643,6 +644,7 @@
     "Pfirsch-Schlüter current": "Pfirsch-Schlüter电流",
     "Pfirsch-Schlüter regime": "Pfirsch-Schlüter区",
     "Pfirsch-Schulueter regime": "普费尔施-施吕特尔状态",
+    "Plan d'urgence interne": "场内应急计划",
     "Planar Coil": "平面线圈",
     "Plant Breakdown Structure": "装置分解结构",
     "Plant System": "装置系统",
@@ -898,6 +900,7 @@
     "activated charcoal filter": "活性炭过滤器",
     "activated component transfer cask": "转运屏蔽容器",
     "activated corrosion product": "活化腐蚀产物",
+    "activated dust": "活化粉尘",
     "activated failure": "已发生失效",
     "activated waste": "活化废物",
     "activated-carbon-filter": "活性炭过滤器",
@@ -939,6 +942,7 @@
     "advection": "平流",
     "aerodynamic diameter": "空气动力学直径",
     "aerodynamic dispersion": "气载颗粒扩散",
+    "aerosol": "气溶胶",
     "afterheat": "衰变热",
     "ageing": "老化",
     "ageing degradation": "老化退化",
@@ -1856,8 +1860,10 @@
     "dust generation": "粉尘产生",
     "dust inventory": "粉尘存量",
     "dust limit": "粉尘存量",
+    "dust mobilization": "粉尘输运",
     "dust mobilization safety": "粉尘安全",
     "dust production": "粉尘产生",
+    "dust resuspension": "粉尘输运",
     "dust safety": "粉尘安全",
     "dust transport": "粉尘输运",
     "dust-safety": "粉尘安全",
@@ -3429,6 +3435,7 @@
     "omnigenity": "全向性",
     "omnigenous": "全向性",
     "on-site (area)": "场内",
+    "on-site emergency plan": "场内应急计划",
     "open field line": "开放磁力线",
     "open magnetic configuration": "开端磁位形",
     "open nuclear fuel cycle": "开式核燃料循环",
@@ -3960,8 +3967,10 @@
     "radio frequency wave": "射频波",
     "radio-frequency heating": "射频加热",
     "radioactive": "放射性的",
+    "radioactive aerosol": "气溶胶",
     "radioactive contents": "放射性内容物",
     "radioactive discharges": "放射性排放",
+    "radioactive dust": "活化粉尘",
     "radioactive equilibrium": "放射性平衡",
     "radioactive half-life": "放射性半衰期",
     "radioactive material": "放射性物质",
@@ -4067,6 +4076,8 @@
     "relative risk": "相对风险",
     "relativistic down-shifted radiation": "相对论频率下移辐射",
     "release": "释放",
+    "release fraction": "释放份额",
+    "release-fraction": "释放份额",
     "reliability": "可靠性",
     "reliability availability maintainability inspectability": "RAMI分析",
     "reliability centred maintenance (RCM)": "以可靠性为中心的维修",
@@ -4744,6 +4755,7 @@
     "triple product": "聚变三乘积",
     "triple-alpha process": "三阿尔法过程",
     "tritiated ammonia": "含氚氨",
+    "tritiated water": "含氚水",
     "tritium": "氚",
     "tritium accountancy": "氚衡算",
     "tritium accounting area": "氚衡算区域",
@@ -4876,6 +4888,7 @@
     "vacuum leak rate": "真空漏率",
     "vacuum pumping": "真空抽气",
     "vacuum vessel": "真空室",
+    "vacuum vessel breach": "失真空事故",
     "vacuum-leak": "真空泄漏",
     "vacuum-leak-rate": "真空漏率",
     "vacuum-vessel": "真空室",
@@ -5110,6 +5123,10 @@
     "BC": {
       "concept_id": "boundary-condition",
       "zh": "边界条件"
+    },
+    "BDBA": {
+      "concept_id": "beyond-design-basis-accidents",
+      "zh": "超设计基准事故"
     },
     "BDBE": {
       "concept_id": "beyond-design-basis-event",
@@ -5691,6 +5708,10 @@
       "concept_id": "helically-symmetric-experiment",
       "zh": "HSX"
     },
+    "HTO": {
+      "concept_id": "tritiated-water",
+      "zh": "含氚水"
+    },
     "HTS": {
       "concept_id": "high-temperature-superconductor",
       "zh": "高温超导体"
@@ -6099,6 +6120,10 @@
       "concept_id": "object-oriented-programming",
       "zh": "面向对象编程"
     },
+    "ORSEC": {
+      "concept_id": "orsec",
+      "zh": "ORSEC 计划"
+    },
     "OSCAR": {
       "concept_id": "oscar",
       "zh": "OSCAR程序"
@@ -6210,6 +6235,10 @@
     "PT": {
       "concept_id": "dye-penetrant",
       "zh": "渗透检测"
+    },
+    "PUI": {
+      "concept_id": "pui",
+      "zh": "场内应急计划"
     },
     "PWI": {
       "concept_id": "plasma-surface-interaction",
@@ -6786,9 +6815,9 @@
   },
   "metadata": {
     "generated_at": "2026-12-23",
-    "pairs_en2zh": 4997,
-    "pairs_en2zh_short": 446,
-    "pairs_zh2en": 3825
+    "pairs_en2zh": 5010,
+    "pairs_en2zh_short": 450,
+    "pairs_zh2en": 3842
   },
   "schema_version": 2,
   "zh2en": {
@@ -6826,6 +6855,7 @@
     "B5H9": "pentaborane(9)",
     "BAE": "beta-induced Alfvén eigenmode",
     "BC": "boundary condition",
+    "BDBA": "beyond-design-basis accidents",
     "BDBE": "Beyond Design Basis Event",
     "BES": "beam emission spectroscopy",
     "BLF": "Blue Laser Fusion",
@@ -7037,6 +7067,7 @@
     "HMI": "Human-Machine Interface",
     "HOR": "hands-on recycling",
     "HSX": "Helically Symmetric Experiment",
+    "HTO": "tritiated water",
     "HTS": "high-temperature superconductor",
     "HTS磁体": "HTS magnet",
     "HVAC": "HVAC",
@@ -7195,6 +7226,8 @@
     "ODS钢": "ODS steel",
     "OFC": "outer fuel cycle",
     "OOP": "object-oriented programming",
+    "ORSEC": "ORSEC plan",
+    "ORSEC 计划": "ORSEC plan",
     "OSCAR": "OSCAR",
     "OSCAR程序": "OSCAR",
     "PA": "Procurement Arrangement",
@@ -7225,6 +7258,7 @@
     "PSA": "probabilistic safety assessment",
     "PSAR": "Preliminary Safety Analysis Report",
     "PSI": "plasma-surface interaction",
+    "PUI": "on-site emergency plan",
     "PWI": "plasma-surface interaction",
     "P_S": "separatrix power",
     "P_sep": "separatrix power",
@@ -8118,6 +8152,7 @@
     "同轴螺旋度注入": "coaxial helicity injection",
     "后处理": "post-processing",
     "含氚氨": "tritiated ammonia",
+    "含氚水": "tritiated water",
     "含硼混凝土": "borated concrete",
     "启动氚投料量": "tritium startup inventory",
     "启动氚装量": "tritium startup inventory",
@@ -8178,6 +8213,7 @@
     "在役检查": "in-service inspection",
     "地质处置": "geological disposal",
     "地震分析": "Seismic Analysis",
+    "场内应急计划": "on-site emergency plan",
     "场反位形": "field-reversed configuration",
     "场反位形稳定性": "FRC stability",
     "场反寿命定标": "FRC lifetime scaling",
@@ -8463,6 +8499,7 @@
     "应变计": "strain gauge",
     "应急排风系统": "emergency exhaust system",
     "应急柴油发电机": "emergency diesel generator",
+    "应急计划": "emergency plan",
     "应急计划区": "emergency planning zone",
     "应用编程接口": "API",
     "底板": "basemat",
@@ -8686,6 +8723,7 @@
     "放射性废物": "radioactive waste",
     "放射性废物分类": "waste classification",
     "放射性控制区": "controlled area",
+    "放射性气溶胶": "aerosol",
     "放射性活化产物": "activation product",
     "放射性源项": "source term",
     "放能电阻": "Dump Resistor",
@@ -8961,6 +8999,7 @@
     "气体注入系统": "gas injection system",
     "气体注入（系统）": "gas injection system",
     "气动阱": "gas dynamic trap",
+    "气溶胶": "aerosol",
     "气球不稳定性": "ballooning instability",
     "气球模": "ballooning mode",
     "气相催化交换": "vapour phase catalytic exchange",
@@ -9009,6 +9048,7 @@
     "氚扩散": "permeation",
     "氚探测器": "tritium monitor",
     "氚提取": "tritium recovery",
+    "氚水": "tritiated water",
     "氚清除": "tritium removal",
     "氚渗透": "permeation",
     "氚渗透阻挡层": "tritium permeation barrier",
@@ -9081,6 +9121,7 @@
     "水泥固化处理": "cementation",
     "水活化": "water activation",
     "水载旁路": "wet bypass",
+    "水载旁路释放": "wet bypass",
     "水辐解": "water radiolysis",
     "水除氚系统": "water detritiation system",
     "水龙带不稳定性": "fire-hose instability",
@@ -9127,6 +9168,7 @@
     "活化废物": "activated waste",
     "活化箔": "activation foil",
     "活化箔片": "activation foil",
+    "活化粉尘": "activated dust",
     "活化腐蚀产物": "Activated Corrosion Product",
     "活化腐蚀产物源项": "ACP source term",
     "活化腐蚀产物源项分析程序": "CATE",
@@ -9493,6 +9535,7 @@
     "相对论频率下移辐射": "relativistic down-shifted radiation",
     "相对误差": "relative error",
     "相衬成像": "phase contrast imaging",
+    "省级民事安全应急响应计划": "ORSEC plan",
     "真空室": "vacuum vessel",
     "真空室内失冷事故": "in-vessel LOCA",
     "真空室内检测": "in-vessel inspection",
@@ -9502,6 +9545,7 @@
     "真空室外失冷事故": "ex-vessel LOCA",
     "真空室外部件": "Ex-Vessel Component",
     "真空室热屏蔽": "vessel thermal shield",
+    "真空室破损": "loss of vacuum accident",
     "真空抽气": "vacuum pumping",
     "真空抽气系统": "vacuum pumping",
     "真空泄漏": "vacuum leak",
@@ -9816,6 +9860,7 @@
     "米尔诺夫线圈": "Mirnov coil",
     "粉尘": "dust",
     "粉尘产生": "dust generation",
+    "粉尘再悬浮": "dust transport",
     "粉尘存量": "dust inventory",
     "粉尘安全": "dust safety",
     "粉尘安全性": "dust safety",
@@ -10356,6 +10401,7 @@
     "配置管理": "configuration management",
     "采购分担": "Procurement Sharing",
     "采购协议": "Procurement Arrangement",
+    "释放份额": "release fraction",
     "释气": "outgassing",
     "里程碑式开发": "milestone-based development",
     "里程碑驱动开发": "milestone-based development",
