@@ -6627,3 +6627,21 @@ gas-injection-system	zh	向真空室注入燃料气体或杂质气体的加料�
 gas-injection-system	en	Fuelling system that injects fuel or impurity gases into the vacuum vessel (GIS in BEST project usage).	corpus:terminology-report-2026-12-21
 nuclide	zh	具有特定质子数与中子数的一类原子核，是核素存量、嬗变与燃料循环计算的基本对象。	corpus:terminology-report-2026-12-21
 nuclide	en	Species of atomic nucleus specified by its proton and neutron numbers, the basic object for nuclide inventory, transmutation, and fuel-cycle calculations.	corpus:terminology-report-2026-12-21
+neutron-reflector	zh	将逸出聚变区的中子散射回反应区的材料层（如铍、石墨）。	internal:survey:2026-12-21
+neutron-reflector	en	Material layer that scatters escaping neutrons back into the fusion region (e.g. beryllium, graphite).	internal:survey:2026-12-21
+duty-cycle	zh	脉冲或循环运行中工作时间占运行周期的比例。	internal:survey:2026-12-21
+duty-cycle	en	Fraction of the operating period during which a pulsed or cyclic device is active.	internal:survey:2026-12-21
+throughput	zh	真空系统中单位时间通过管路的气体量（常以 Pa·m³/s 等表示）。	internal:survey:2026-12-21
+throughput	en	Amount of gas transported through a vacuum line per unit time (commonly in Pa·m³/s).	internal:survey:2026-12-21
+conductance	zh	真空管路传导气体的能力，U = Q/Δp。	internal:survey:2026-12-21
+conductance	en	Ability of a vacuum line to conduct gas, U = Q/Δp.	internal:survey:2026-12-21
+helical-reactor	zh	基于螺旋线圈/螺旋位形的聚变堆概念（heliotron、helias 等）。	internal:survey:2026-12-21
+helical-reactor	en	Fusion reactor concept based on helical coils or helical magnetic configuration (heliotron, helias, etc.).	internal:survey:2026-12-21
+poloidal-rotation	zh	等离子体在极向方向的整体旋转（与环向旋转相对）。	internal:survey:2026-12-21
+poloidal-rotation	en	Bulk rotation of the plasma in the poloidal direction (as opposed to toroidal rotation).	internal:survey:2026-12-21
+stochasticity	zh	磁扰动使磁力线或粒子轨道随机化的性质；为 stochastic-orbit 的上位概念。	internal:survey:2026-12-21
+stochasticity	en	Property by which magnetic perturbations randomize field lines or particle orbits; a parent concept to stochastic-orbit.	internal:survey:2026-12-21
+x-point-target-radiator	zh	用远离约束等离子体的次级 X 点形成强辐射区的运行模式（XPTR）；易于实现脱靶且对约束退化较小。	internal:survey:2026-12-21
+x-point-target-radiator	en	X-point target radiator (XPTR) regime using a secondary X point far from the confined plasma; facilitates detachment with reduced risk of confinement degradation.	internal:survey:2026-12-21
+penetration	zh	穿过真空室或屏蔽层的管道或构件（诊断、加热、窗口贯穿件等）。	internal:survey:2026-12-21
+penetration	en	Pipe or component penetrating the vacuum vessel or shield (diagnostic, heating, port penetrations, etc.).	internal:survey:2026-12-21

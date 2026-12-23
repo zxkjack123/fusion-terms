@@ -11995,6 +11995,7 @@ EHL-2	ehl-2	en	preferred	preferred en
 和龙二号	ehl-2	zh	alias	short zh
 B2H6	diborane	abbr	preferred	canonical abbr
 乙硼烷	diborane	zh	preferred	preferred zh
+二硼烷	diborane	zh	forbidden	本库行文统一为乙硼烷；ICSC 0432 亦列二硼烷为别名，引文保留原文
 diborane	diborane	en	preferred	preferred en
 NRA	nuclear-reaction-analysis	abbr	preferred	canonical abbr
 核反应分析	nuclear-reaction-analysis	zh	preferred	preferred zh
@@ -12293,3 +12294,41 @@ Deuterium-Tritium Operation	d-t-operation	en	alias	英文全称
 DT operation	d-t-operation	en	alias	缩写形式
 氘氚运行	d-t-operation	zh	alias	中文无连字符形式
 Bio-shield	bioshield	en	alias	连字符写法
+中子反射层	neutron-reflector	zh	preferred	preferred zh
+neutron reflector	neutron-reflector	en	preferred	preferred en
+占空比	duty-cycle	zh	preferred	preferred zh
+duty cycle	duty-cycle	en	preferred	preferred en
+抽气流量	throughput	zh	preferred	preferred zh
+throughput	throughput	en	preferred	preferred en
+流导	conductance	zh	preferred	preferred zh
+conductance	conductance	en	preferred	preferred en
+螺旋堆	helical-reactor	zh	preferred	preferred zh
+helical reactor	helical-reactor	en	preferred	preferred en
+极向旋转	poloidal-rotation	zh	preferred	preferred zh
+poloidal rotation	poloidal-rotation	en	preferred	preferred en
+随机性	stochasticity	zh	preferred	preferred zh
+stochasticity	stochasticity	en	preferred	preferred en
+X点靶板辐射器	x-point-target-radiator	zh	preferred	preferred zh
+X-point target radiator	x-point-target-radiator	en	preferred	preferred en
+XPTR	x-point-target-radiator	abbr	preferred	canonical abbr
+贯穿件	penetration	zh	preferred	preferred zh
+penetration	penetration	en	preferred	preferred en
+blob	filament	en	alias	SOL blob alias
+团块	filament	zh	alias	blob zh alias
+magnet quench	quench	en	alias	magnet quench phrase
+磁体失超	quench	zh	alias	magnet quench zh
+X点辐射器	x-point-radiator	zh	alias	X点辐射器 variant
+levelized cost of electricity	levelized-cost	en	alias	LCOE full expansion
+平准化度电成本	levelized-cost	zh	alias	LCOE zh form
+丢失锥	loss-cone	zh	forbidden	误译loss：正确为 损失锥
+通过粒子	passing-particle	zh	forbidden	误译passing：正确为 通行粒子
+主循环	primary-loop	zh	forbidden	误译loop：正确为 一回路
+次级循环	secondary-loop	zh	forbidden	误译loop：正确为 二回路
+盾块	shield-block	zh	forbidden	误译shield：正确为 屏蔽块
+生物盾	biological-shield	zh	forbidden	误译bioshield：正确为 生物屏蔽
+责任周期	duty-cycle	zh	forbidden	误译duty：工程应为 占空比
+能力因子	capacity-factor	zh	forbidden	误译capacity：正确为 容量因子
+用过的燃料	spent-fuel	zh	forbidden	误译spent：正确为 乏燃料
+地质处理	geological-disposal	zh	forbidden	误译disposal：正确为 地质处置
+再处理	reprocessing	zh	forbidden	误译re-：正确为 乏燃料后处理
+面向等离子体组件	plasma-facing-component	zh	forbidden	误译component：正确为 面向等离子体部件

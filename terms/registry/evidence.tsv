@@ -3417,6 +3417,7 @@ freegs	corpus:2026-12-20-enn-terms/立项技术评审/答辩专家意见答复.m
 torax	corpus:2026-12-20-enn-terms/TRICYS_physics_verification_report_en.md	TORAX↔pBurn 对照口径对齐（PM #4241）；TORAX 为 Google DeepMind 可微分输运程序	lead	2026-12-20
 ehl-2	corpus:2026-12-20-enn-terms/和龙二号痛点与合作方向_20261125.md	和龙二号（EHL-2）的痛点与合作方向	lead	2026-12-20
 diborane	corpus:2026-12-20-enn-terms/氢硼燃料循环项目数据需求单_20261116.md	B2H6 (30%B2H6+70%H2) 混气加料	lead	2026-12-20
+diborane	internal:user-ruling:2026-12-23	本库中文行文选用乙硼烷，不用二硼烷；与 ICSC 0432 所列别名的区别见本日审校笔记。	fix-fusion-terms	2026-12-23
 nuclear-reaction-analysis	corpus:2026-12-20-enn-terms/exl50u_experimental_measurement_requirements_enn_draft.md	热脱附谱（TDS）、核反应分析（NRA）、弹性反冲探测（ERDA）、二次离子质谱（SIMS）	lead	2026-12-20
 diamagnetic-stored-energy	corpus:2026-12-20-enn-terms/EXL50U_D8_P1e_wdia_PL_literature_note_20261220.md	W_dia 是抗磁环测得的总储能（含热等离子体储能与快离子的垂直能量）	lead	2026-12-20
 estimated-loss-power	corpus:2026-12-20-enn-terms/EXL50U_D8_P1e_wdia_PL_literature_note_20261220.md	JET/ITPA 0D 数据库：PL 是 Estimated Loss Power，PL = P_OH + P_NBI + P_ICRH − dW/dt（不扣辐射）	lead	2026-12-20
@@ -3538,3 +3539,13 @@ radiation-zoning	ITER-EBH-Vol1-Ch07-1	the detailed design of the nuclear buildin
 manufacturing-readiness-level	ITER-EBH-Vol1-Ch07-1	The issue of the detailed construction design at Manufacturing Readiness Review stage	lead	2026-12-22
 d-t-operation	ITER-EBH-Vol1-Ch04	First Deuterium-Tritium operation phase (DT-1): In this phase, DT plasma scenarios will be developed to demonstrate the atainment of the key project goal of 500 MW of fusion power	lead	2026-12-22
 bioshield	ITER-EBH-Vol1-Ch07-1	The bio-shield function would now be provided by the building concrete outside the cryostat.	lead	2026-12-22
+neutron-reflector	internal:survey:2026-12-21	第3期候选调研报告 §1 #21；2026-12-21 用户批准第二批入库	lead	2026-12-21
+duty-cycle	internal:survey:2026-12-21	第3期候选调研报告 §1 #23；2026-12-21 用户批准第二批入库	lead	2026-12-21
+throughput	internal:survey:2026-12-21	第3期候选调研报告 §1 #24；2026-12-21 用户批准第二批入库	lead	2026-12-21
+conductance	internal:survey:2026-12-21	第3期候选调研报告 §1 #25；2026-12-21 用户批准第二批入库	lead	2026-12-21
+helical-reactor	internal:survey:2026-12-21	第3期候选调研报告 §1 #26；2026-12-21 用户批准第二批入库	lead	2026-12-21
+poloidal-rotation	internal:survey:2026-12-21	第3期候选调研报告 §1 #27；2026-12-21 用户批准第二批入库	lead	2026-12-21
+stochasticity	internal:survey:2026-12-21	第3期候选调研报告 §1 #28；2026-12-21 用户批准第二批入库	lead	2026-12-21
+x-point-target-radiator	internal:survey:2026-12-21	第3期候选调研报告 §1 #29；2026-12-21 用户批准第二批入库	lead	2026-12-21
+penetration	internal:survey:2026-12-21	第3期候选调研报告 §1 #30；2026-12-21 用户批准第二批入库	lead	2026-12-21
+levelized-cost	internal:survey:2026-12-21	第3期候选调研报告 §1 #22：levelized cost of electricity / 平准化度电成本 并入既有 levelized-cost（已有 LCOE）	lead	2026-12-21

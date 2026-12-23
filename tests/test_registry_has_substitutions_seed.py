@@ -28,3 +28,24 @@ def test_repo_registry_has_at_least_one_deprecated_or_forbidden_alias() -> None:
         "so that artifacts/vale/terminology_substitute.yml and artifacts/terminology_substitutions.tsv "
         "are non-empty in release packs"
     )
+
+
+def test_diborane_mistranslation_is_forbidden_and_exported() -> None:
+    repo_root = Path(__file__).resolve().parents[1]
+    aliases_path = repo_root / "terms" / "registry" / "aliases.tsv"
+    substitutions_path = repo_root / "artifacts" / "terminology_substitutions.tsv"
+
+    alias_rows = {
+        tuple(raw.split("\t")[:4])
+        for raw in aliases_path.read_text("utf-8").splitlines()
+        if raw.strip() and not raw.lstrip().startswith("#")
+    }
+    assert ("乙硼烷", "diborane", "zh", "preferred") in alias_rows
+    assert ("二硼烷", "diborane", "zh", "forbidden") in alias_rows
+
+    substitution_rows = {
+        tuple(raw.split("\t")[:4])
+        for raw in substitutions_path.read_text("utf-8").splitlines()
+        if raw.strip() and not raw.lstrip().startswith("#")
+    }
+    assert ("二硼烷", "乙硼烷", "forbidden", "zh") in substitution_rows
