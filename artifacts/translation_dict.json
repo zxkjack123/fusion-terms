@@ -1727,11 +1727,13 @@
     "direct drive": "直接驱动",
     "direct energy conversion": "直接能量转换",
     "direct energy converter": "直接能量转换器",
+    "direct internal recycle ratio": "直接内循环比",
     "direct internal recycling": "直接内循环",
     "direct-drive": "直接驱动",
     "direct-energy-conversion": "直接能量转换",
     "direct-energy-converter": "直接能量转换器",
     "direct-internal-recycling": "直接内循环",
+    "direct-internal-recycling-ratio": "直接内循环比",
     "directional dose equivalent": "定向剂量当量",
     "discharge": "排放",
     "discharge monitoring": "流出物监测",
@@ -2162,6 +2164,8 @@
     "filamentary transport": "团块输运",
     "film boiling": "膜态沸腾",
     "film-boiling": "膜态沸腾",
+    "final clean-up": "终端净化单元",
+    "final clean-up unit": "终端净化单元",
     "final safety analysis report": "最终安全分析报告",
     "final-safety-analysis-report": "最终安全分析报告",
     "finite Larmor radius": "有限拉莫尔半径效应",
@@ -2271,6 +2275,7 @@
     "friction factor": "摩擦系数",
     "friction force": "摩擦力",
     "fringe jumps": "条纹跳变",
+    "front-end permeator": "前端渗透器",
     "frozen magnetic field": "磁场冻结",
     "frozen pellet": "低温弹丸",
     "fuel": "燃料物质",
@@ -2650,6 +2655,7 @@
     "impurity accumulation": "杂质积聚",
     "impurity confinement": "杂质约束",
     "impurity influx": "杂质流入",
+    "impurity processing": "杂质处理",
     "impurity radiation": "杂质辐射",
     "impurity screening": "杂质屏蔽",
     "impurity seeding": "杂质注入",
@@ -2657,6 +2663,7 @@
     "impurity spectroscopy": "杂质光谱",
     "impurity transport": "杂质输运",
     "impurity-confinement": "杂质约束",
+    "impurity-processing": "杂质处理",
     "impurity-screening": "杂质屏蔽",
     "impurity-seeding": "杂质注入",
     "impurity-transport": "杂质输运",
@@ -3136,6 +3143,7 @@
     "maximum potential magnitude": "最大潜在地震震级",
     "mcnp": "MCNP蒙特卡罗粒子输运程序",
     "mean free path": "平均自由程",
+    "mean residence time": "氚处理时间",
     "mean time between failures": "平均故障间隔时间",
     "mean-time-between-failures": "平均故障间隔时间",
     "mechanistic model": "机理模型",
@@ -3368,6 +3376,7 @@
     "non-inductive-operation": "非感应运行",
     "non-physical ageing": "非物理老化",
     "non-radiological consequences": "非放射性后果",
+    "non-recoverable tritium loss fraction": "不可回收氚损失份额",
     "non-return valve": "止回阀",
     "non-thermal plasma": "非热平衡等离子体",
     "non-thermal-plasma": "非热平衡等离子体",
@@ -3430,6 +3439,7 @@
     "ods-steel": "氧化物弥散强化钢",
     "off-normal event": "非正常事件",
     "off-normal-event": "非正常事件",
+    "off-pulse period": "脉冲间隙",
     "off-site (area)": "场外",
     "ohmic heating": "欧姆加热",
     "ohmic-heating": "欧姆加热",
@@ -4316,6 +4326,8 @@
     "self-sputtering": "自溅射",
     "senior management": "最高管理层",
     "sensitivity analysis": "灵敏度分析",
+    "separation factor": "分离因子",
+    "separation-factor": "分离因子",
     "separatrix": "分界面",
     "separatrix density": "分界面密度",
     "separatrix electron density": "分界面密度",
@@ -4669,6 +4681,8 @@
     "thorium series": "钍系",
     "thread": "线程",
     "three-alpha reaction": "三α反应",
+    "three-level containment": "三级包容",
+    "three-level-containment": "三级包容",
     "threshold displacement energy": "位移阈能",
     "through or into": "经由或进入",
     "throughput": "抽气流量",
@@ -4773,6 +4787,7 @@
     "tritium cleanup": "氚处理",
     "tritium confinement": "氚包容",
     "tritium containment": "氚包容",
+    "tritium decay constant": "衰变常数",
     "tritium detector": "氚监测仪",
     "tritium diffusion": "渗透",
     "tritium doubling time": "氚倍增时间",
@@ -4782,6 +4797,7 @@
     "tritium handling": "氚处理",
     "tritium inventory": "氚存量",
     "tritium inventory control": "氚存量控制",
+    "tritium loss fraction": "不可回收氚损失份额",
     "tritium monitor": "氚监测仪",
     "tritium permeation": "渗透",
     "tritium permeation barrier": "氚渗透阻挡层",
@@ -4811,6 +4827,7 @@
     "tritium-extraction-system": "增殖剂氚提取系统",
     "tritium-inventory": "氚存量",
     "tritium-inventory-control": "氚存量控制",
+    "tritium-loss-fraction": "不可回收氚损失份额",
     "tritium-monitor": "氚监测仪",
     "tritium-plant": "氚工厂",
     "tritium-processing-time": "氚处理时间",
@@ -4908,6 +4925,7 @@
     "variance-reduction": "方差缩减",
     "velocity distribution function": "速度分布函数",
     "velocity space instability": "速度空间不稳定性",
+    "ventilation detritiation system": "厂房去氚系统",
     "ventilation zone": "通风分区",
     "ventilation-zone": "通风分区",
     "venture capital": "风险投资",
@@ -5017,6 +5035,10 @@
     "λ_q": "SOL宽度"
   },
   "en2zh_short": {
+    "3LC": {
+      "concept_id": "three-level-containment",
+      "zh": "三级包容"
+    },
     "A": {
       "concept_id": "aspect-ratio",
       "zh": "纵横比"
@@ -5381,6 +5403,10 @@
       "concept_id": "dissolved-hydrogen",
       "zh": "溶解氢"
     },
+    "DIR": {
+      "concept_id": "direct-internal-recycling-ratio",
+      "zh": "直接内循环比"
+    },
     "DMW": {
       "concept_id": "dissimilar-metal-weld",
       "zh": "异种金属焊接"
@@ -5529,6 +5555,10 @@
       "concept_id": "flow-channel-insert",
       "zh": "流道插件"
     },
+    "FCU": {
+      "concept_id": "final-clean-up",
+      "zh": "终端净化单元"
+    },
     "FEAT": {
       "concept_id": "feat",
       "zh": "聚变能先进托卡马克"
@@ -5536,6 +5566,10 @@
     "FEM": {
       "concept_id": "finite-element-method",
       "zh": "有限元方法"
+    },
+    "FEP": {
+      "concept_id": "front-end-permeator",
+      "zh": "前端渗透器"
     },
     "FES": {
       "concept_id": "flywheel-energy-storage",
@@ -6033,6 +6067,10 @@
       "concept_id": "manufacturing-readiness-level",
       "zh": "制造就绪度"
     },
+    "MRT": {
+      "concept_id": "tritium-processing-time",
+      "zh": "氚处理时间"
+    },
     "MSE": {
       "concept_id": "motional-stark-effect",
       "zh": "运动斯塔克效应"
@@ -6397,6 +6435,10 @@
       "concept_id": "resistive-wall-mode",
       "zh": "电阻壁模"
     },
+    "R_loss": {
+      "concept_id": "tritium-loss-fraction",
+      "zh": "不可回收氚损失份额"
+    },
     "Ra": {
       "concept_id": "rayleigh-number",
       "zh": "瑞利数"
@@ -6709,6 +6751,10 @@
       "concept_id": "vertical-displacement-event",
       "zh": "垂直位移事件"
     },
+    "VDS": {
+      "concept_id": "atmosphere-detritiation-system",
+      "zh": "厂房去氚系统"
+    },
     "VMEC": {
       "concept_id": "vmec",
       "zh": "VMEC三维平衡程序"
@@ -6824,9 +6870,9 @@
   },
   "metadata": {
     "generated_at": "2026-12-23",
-    "pairs_en2zh": 5015,
-    "pairs_en2zh_short": 451,
-    "pairs_zh2en": 3846
+    "pairs_en2zh": 5033,
+    "pairs_en2zh_short": 458,
+    "pairs_zh2en": 3872
   },
   "schema_version": 2,
   "zh2en": {
@@ -6834,6 +6880,7 @@
     "\"有源\"环境": "\"active\" environment",
     "\"科第\"通路": "\"Cordey\" Pass",
     "14 MeV中子": "fusion neutron",
+    "3LC": "three-level containment",
     "95%磁通面安全因子": "q95",
     "ACE": "ACE format",
     "ACE格式": "ACE format",
@@ -6947,6 +6994,7 @@
     "DF": "detritiation factor",
     "DH": "dissolved hydrogen",
     "DIII-D 托卡马克": "DIII-D",
+    "DIR": "direct internal recycle ratio",
     "DMW": "dissimilar metal weld",
     "DN": "double-null",
     "DNB": "departure from nucleate boiling",
@@ -7013,8 +7061,10 @@
     "FAC": "flow-accelerated corrosion",
     "FAT": "factory acceptance test",
     "FCI": "flow channel insert",
+    "FCU": "final clean-up",
     "FEAT": "Fusion Energy Advanced Tokamak",
     "FEM": "finite element method",
+    "FEP": "front-end permeator",
     "FES": "Flywheel Energy Storage",
     "FIA": "Fusion Industry Association",
     "FIR": "far-infrared polarimetry",
@@ -7204,6 +7254,7 @@
     "MPS": "machine protection system",
     "MQP": "ITER Management and Quality Program",
     "MRL": "manufacturing readiness level",
+    "MRT": "tritium processing time",
     "MSE": "motional Stark effect",
     "MSM": "Master-Slave Manipulator",
     "MTF": "magneto-inertial fusion",
@@ -7316,6 +7367,7 @@
     "RSM": "response surface",
     "RTI": "Rayleigh-Taylor instability",
     "RWM": "resistive wall mode",
+    "R_loss": "non-recoverable tritium loss fraction",
     "Ra": "Rayleigh number",
     "Ra数": "Rayleigh number",
     "Re": "Reynolds number",
@@ -7421,6 +7473,7 @@
     "UTS": "ultimate tensile strength",
     "V-4Cr-4Ti": "vanadium alloy",
     "VDE": "vertical displacement event",
+    "VDS": "atmosphere detritiation system",
     "VMEC": "VMEC",
     "VNS": "volumetric neutron source",
     "VTK": "VTK",
@@ -7503,10 +7556,13 @@
     "一型ELM": "Type-I ELM",
     "丁硼烷(10)": "tetraborane(10)",
     "三α反应": "three-alpha reaction",
+    "三级包容": "three-level containment",
     "三重积": "fusion triple product",
     "三阿尔法过程": "triple-alpha process",
     "上临界磁场": "critical magnetic field",
     "上窗口": "Upper Port",
+    "不可回收氚损失份额": "non-recoverable tritium loss fraction",
+    "不可回收氚流失率": "non-recoverable tritium loss fraction",
     "不确定性量化": "uncertainty quantification",
     "不符合项": "Non-conformity",
     "不间断供电系统": "uninterruptible power supply",
@@ -7836,6 +7892,7 @@
     "内向粒子输运": "particle pinch",
     "内存带宽": "memory bandwidth",
     "内循环": "direct internal recycling",
+    "内循环比": "direct internal recycle ratio",
     "内感": "internal inductance",
     "内扭曲模": "internal kink mode",
     "内模": "internal mode",
@@ -7927,6 +7984,8 @@
     "分界面": "separatrix",
     "分界面密度": "Separatrix Density",
     "分界面电子密度": "Separatrix Density",
+    "分离因子": "separation factor",
+    "分离系数": "separation factor",
     "分辨共振区": "resolved resonance region",
     "切换网络": "Switching Network",
     "切槽": "castellation",
@@ -7947,6 +8006,7 @@
     "剂量约束": "dose constraint",
     "剂量转换系数": "dose conversion coefficient",
     "剂量限值": "dose limit",
+    "前端渗透器": "front-end permeator",
     "前级泵": "Roughing Pump",
     "前缘": "leading edge",
     "前馈": "feedforward",
@@ -8466,9 +8526,11 @@
     "干涉测量": "interferometry",
     "平准化度电成本": "levelized cost",
     "平准化成本": "levelized cost",
+    "平均停留时间": "tritium processing time",
     "平均故障间隔时间": "mean time between failures",
     "平均无故障时间": "mean time between failures",
     "平均极小B位形": "minimum average B configuration",
+    "平均滞留时间": "tritium processing time",
     "平均自由程": "mean free path",
     "平移": "translation",
     "平行冷却": "parallel cooling",
@@ -8860,6 +8922,7 @@
     "机械臂": "manipulator",
     "杂质光谱": "impurity spectroscopy",
     "杂质光谱诊断": "impurity spectroscopy",
+    "杂质处理": "impurity processing",
     "杂质屏蔽": "impurity screening",
     "杂质注入": "impurity seeding",
     "杂质注射": "impurity seeding",
@@ -9075,6 +9138,7 @@
     "氚自给倍增时间": "tritium doubling time",
     "氚衡算": "tritium accountancy",
     "氚衡算区域": "tritium accounting area",
+    "氚衰变常数": "decay constant, λ",
     "氚装量": "tritium inventory",
     "氚账目管理": "tritium accountancy",
     "氚贮存": "tritium storage",
@@ -9539,6 +9603,8 @@
     "监管框架": "regulatory framework",
     "直接一步法": "D1S",
     "直接内循环": "direct internal recycling",
+    "直接内循环比": "direct internal recycle ratio",
+    "直接回流量比": "direct internal recycle ratio",
     "直接能量转换": "direct energy conversion",
     "直接能量转换器": "direct energy converter",
     "直接驱动": "direct drive",
@@ -9752,6 +9818,7 @@
     "空位": "vacancy",
     "空位缺陷": "vacancy",
     "空区域": "void region",
+    "空气除氚系统": "atmosphere detritiation system",
     "空芯变压器": "air core transformer",
     "窗口室": "Port Cell",
     "窗口屏蔽塞": "shielding plug",
@@ -9940,6 +10007,7 @@
     "线谱辐射": "line radiation",
     "线辐射": "line radiation",
     "组织权重因子": "tissue weighting factor",
+    "终端净化单元": "final clean-up",
     "经典输运": "classical transport",
     "经验公式": "empirical correlation",
     "经验关联式": "empirical correlation",
@@ -10070,6 +10138,7 @@
     "脉冲极向电流驱动": "pulsed poloidal current drive",
     "脉冲电源": "Pulsed Power Supply",
     "脉冲重复率": "repetition rate",
+    "脉冲间隙": "off-pulse period",
     "脉冲非点火": "pulsed non-ignition",
     "脚本编程": "scripting",
     "脱碳": "decarbonization",
@@ -10397,6 +10466,8 @@
     "通行粒子": "passing particle",
     "通风分区": "ventilation zone",
     "通风区域": "ventilation zone",
+    "通风去氚系统": "atmosphere detritiation system",
+    "通风除氚系统": "atmosphere detritiation system",
     "速度分布函数": "velocity distribution function",
     "速度空间不稳定性": "velocity space instability",
     "速调器": "klystron",
@@ -10593,6 +10664,7 @@
     "非线性耦合": "nonlinear coupling",
     "非线性耦合效应": "nonlinear coupling",
     "非结构网格": "unstructured mesh",
+    "非脉冲期": "off-pulse period",
     "非蒸发型吸气剂": "non-evaporable getter",
     "非蒸散型吸气剂": "non-evaporable getter",
     "非计划停堆": "unscheduled outage",

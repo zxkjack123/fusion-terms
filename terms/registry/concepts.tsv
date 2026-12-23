@@ -3688,3 +3688,11 @@ orsec	doc	ORSEC 计划	ORSEC plan	ORSEC	active	法国省级民事安全应急响
 release-fraction	metric	释放份额	release fraction		active	事故情景中某一核素或物料释放到环境（或指定包容空间）的量与初始/可用库存之比。	corpus
 stellarator-symmetry	concept	仿星器对称性	stellarator symmetry		active	磁场的离散反射对称（柱坐标 (R,φ,Z)→(R,-φ,-Z)）；区别于准对称。	corpus
 divertor-primary-heat-transfer-system	system	偏滤器一回路传热系统	divertor primary heat transfer system	DV PHTS	active	偏滤器的一回路传热系统（DV PHTS）；用于等离子体运行期间冷却偏滤器并提供偏滤器烘烤。	corpus
+three-level-containment	concept	三级包容	three-level containment	3LC	active	三级氚包容与泄漏路径模型：真空工艺系统→手套箱密封间→反应堆厂房包络；与 confinement-barrier/confinement-system 不等同。	corpus
+off-pulse-period	concept	脉冲间隙	off-pulse period		active	两个燃烧脉冲之间、等离子体不进行聚变燃烧的阶段。	corpus
+separation-factor	metric	分离因子	separation factor		active	两股流（或相邻级）同位素丰度比之比（α），表征同位素分离能力。	corpus
+final-clean-up	system	终端净化单元	final clean-up	FCU	active	托卡马克排气处理系统（TEP）的末端净化单元，对含氚气流进行最终净化。	corpus
+front-end-permeator	device	前端渗透器	front-end permeator		active	托卡马克排气处理系统中用于前端氚/氢渗透分离的部件。	corpus
+impurity-processing	system	杂质处理	impurity processing		active	托卡马克排气处理系统中去除杂质、回收氚的工艺单元；不同于等离子体杂质输运。	corpus
+tritium-loss-fraction	metric	不可回收氚损失份额	non-recoverable tritium loss fraction		active	单位时间内离开燃料循环边界且不可回收的氚量与同期供料量之比；不含聚变燃烧消耗与氚放射性衰变。	corpus
+direct-internal-recycling-ratio	metric	直接内循环比	direct internal recycle ratio	DIR	active	TEP_FCU 出口直接旁路回 SDS 的流量占比（无量纲），衡量不经后续处理直接回流的燃料份额。	corpus

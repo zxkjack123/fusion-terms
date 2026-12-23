@@ -12417,3 +12417,47 @@ DV PHTS	divertor-primary-heat-transfer-system	abbr	preferred	canonical abbr
 Divertor PHTS	divertor-primary-heat-transfer-system	en	alias	英文简称展开
 极向磁链	poloidal-flux	zh	alias	poloidal flux linkage 译法；与极向磁通同义
 poloidal flux linkage	poloidal-flux	en	alias	flux linkage form
+三级包容	three-level-containment	zh	preferred	preferred zh
+three-level containment	three-level-containment	en	preferred	preferred en
+3LC	three-level-containment	abbr	preferred	canonical abbr
+three-level-containment	three-level-containment	en	alias	IME token-only form
+通风除氚系统	atmosphere-detritiation-system	zh	alias	项目口径；与 ADS 同指厂房通风除氚
+通风去氚系统	atmosphere-detritiation-system	zh	alias	异体写法
+空气除氚系统	atmosphere-detritiation-system	zh	alias	Air Detritiation System 译法
+ventilation detritiation system	atmosphere-detritiation-system	en	alias	VDS 全称
+VDS	atmosphere-detritiation-system	abbr	alias	项目常用缩写
+平均停留时间	tritium-processing-time	zh	alias	组件级停留时间
+平均滞留时间	tritium-processing-time	zh	alias	引用原文保留形式
+mean residence time	tritium-processing-time	en	alias	组件级停留时间英文
+MRT	tritium-processing-time	abbr	alias	项目常用缩写
+脉冲间隙	off-pulse-period	zh	preferred	preferred zh
+off-pulse period	off-pulse-period	en	preferred	preferred en
+非脉冲期	off-pulse-period	zh	alias	同义形式
+分离因子	separation-factor	zh	preferred	preferred zh
+separation factor	separation-factor	en	preferred	preferred en
+分离系数	separation-factor	zh	alias	同义形式
+separation-factor	separation-factor	en	alias	IME token-only form
+终端净化单元	final-clean-up	zh	preferred	preferred zh
+final clean-up	final-clean-up	en	preferred	preferred en
+final clean-up unit	final-clean-up	en	alias	全称形式
+FCU	final-clean-up	abbr	preferred	canonical abbr
+前端渗透器	front-end-permeator	zh	preferred	preferred zh
+front-end permeator	front-end-permeator	en	preferred	preferred en
+FEP	front-end-permeator	abbr	alias	TEP 语境缩写（非 globally preferred）
+杂质处理	impurity-processing	zh	preferred	preferred zh
+impurity processing	impurity-processing	en	preferred	preferred en
+impurity-processing	impurity-processing	en	alias	IME token-only form
+不可回收氚损失份额	tritium-loss-fraction	zh	preferred	preferred zh
+不可回收氚流失率	tritium-loss-fraction	zh	alias	同义形式
+non-recoverable tritium loss fraction	tritium-loss-fraction	en	preferred	preferred en
+tritium loss fraction	tritium-loss-fraction	en	alias	简称
+R_loss	tritium-loss-fraction	abbr	alias	项目符号；使用时应注明口径
+tritium-loss-fraction	tritium-loss-fraction	en	alias	IME token-only form
+直接内循环比	direct-internal-recycling-ratio	zh	preferred	preferred zh
+direct internal recycle ratio	direct-internal-recycling-ratio	en	preferred	preferred en
+内循环比	direct-internal-recycling-ratio	zh	alias	同义形式
+直接回流量比	direct-internal-recycling-ratio	zh	alias	同义形式
+DIR	direct-internal-recycling-ratio	abbr	preferred	canonical abbr
+direct-internal-recycling-ratio	direct-internal-recycling-ratio	en	alias	IME token-only form
+氚衰变常数	decay-constant	zh	alias	氚的衰变常数实例
+tritium decay constant	decay-constant	en	alias	tritium-specific form

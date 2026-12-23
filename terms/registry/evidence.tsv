@@ -3574,3 +3574,14 @@ stellarator-symmetry	https://ar5iv.labs.arxiv.org/html/1908.05360	An Introductio
 divertor-primary-heat-transfer-system	internal:rprs-2011-v3	ITER RPrS v3.0, Vol II §1.4.2.3: "Large DV PHTS ex-vessel pipe break" in the divertor primary heat transfer system coolant loop; "DV PHTS pump trip", "loss of DV PHTS pump".	lead	2026-12-23
 poloidal-flux	https://www.osti.gov/servlets/purl/10116194-Yx7bgC/native/	Jardin, Kessel & Pomphrey (1994), Poloidal Flux Linkage Requirements for ITER: total poloidal flux swing needed at a location in the plasma chamber to build up and sustain plasma current; reported as Absolute Total Flux Linkage (Wb).	lead	2026-12-23
 beyond-design-basis-accidents	internal:review:2026-12-23	BDBA 全称为 beyond design basis accident，语义对应本条「超设计基准事故」而非「超设计基准事件」（BDBE）；将历史 alias 从 event 条移入本条。	lead	2026-12-23
+three-level-containment	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-18：三级包容（Three-Level Containment, 3LC）——真空工艺系统→手套箱密封间→反应堆厂房包络的三级氚包容与泄漏路径模型；二级包容 DF=100，三级 HVAC DF≥1000。	lead	2026-12-23
+off-pulse-period	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-16：脉冲间隙（off-pulse period）——两个燃烧脉冲之间、等离子体不进行聚变燃烧的阶段（h）。	lead	2026-12-23
+separation-factor	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-17：分离因子（separation factor）——精馏塔相邻/进出口同位素丰度之比，无量纲；由 h2iso 返回。	lead	2026-12-23
+final-clean-up	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-37：TEP 含 TEP_FCU 终端净化单元；T-22 提及 TEP_FCU 出口直接旁路回 SDS。	lead	2026-12-23
+front-end-permeator	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-37：TEP 经前端渗透与杂质处理后回收氚并送回 ISS/SDS；附录 A 列 FEP（Front-End Permeator，前端渗透器）。	lead	2026-12-23
+impurity-processing	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-37：TEP 经前端渗透与杂质处理后回收氚；杂质处理（impurity processing）为 TEP 内的工艺单元。	lead	2026-12-23
+tritium-loss-fraction	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-01：氚滞留量（R_loss 口径）——单位时间内离开燃料循环边界且不可回收的氚量与同期供料量之比；不含 DT 聚变燃烧消耗与氚放射性衰变。定义式分子口径见 D7。	lead	2026-12-23
+direct-internal-recycling-ratio	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-22：直接内循环比（Direct Internal Recycle, DIR）——TEP_FCU 出口直接旁路回 SDS 的流量占比，无量纲。	lead	2026-12-23
+atmosphere-detritiation-system	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-21/§3.7：VDS（Ventilation Detritiation System，通风除氚系统）与 ADS（Air Detritiation System，空气除氚系统）同指处理厂房通风气流中氚的系统；项目待裁定 D2 选 VDS。	lead	2026-12-23
+tritium-processing-time	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-11：平均停留时间（Mean Residence Time, MRT, τ_i）——组件内氚存量与通过流量之比（h）；与既有 tritium-processing-time 定义相近。	lead	2026-12-23
+decay-constant	internal:tritium-cycle-glossary:2026-11-17	术语与名词定义表 V1.0 T-13：氚衰变常数（tritium decay constant, λ_T）——氚放射性衰变的一阶速率常数，6.42×10⁻⁶ h⁻¹（T1/2=12.32 a）。	lead	2026-12-23
