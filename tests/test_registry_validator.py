@@ -585,3 +585,41 @@ def test_validate_registry_rejects_conflicting_kinds_for_same_pair(
     assert p.returncode != 0
     combined = (p.stdout or "") + "\n" + (p.stderr or "")
     assert "conflicting kinds" in combined, combined
+
+
+def _scope_registry(tmp_path: Path, scope_text: str) -> Path:
+    terms_dir = tmp_path / "terms"
+    terms_dir.mkdir(parents=True, exist_ok=True)
+    (terms_dir / "allowlist_zh.txt").write_text("\n", encoding="utf-8")
+    (terms_dir / "allowlist_en.txt").write_text("\n", encoding="utf-8")
+    _write_registry_tables(
+        terms_dir,
+        concepts="iter\tdevice\t\tITER\tITER\tactive\t\t\n",
+        aliases=(
+            "# alias\tconcept_id\tlang\tkind\n"
+            "ITER\titer\tabbr\tpreferred\n"
+            "mhd pressure drop\titer\ten\tforbidden\n"
+        ),
+        evidence="iter\thttps://www.iter.org\t\t\t2026-02-04\n",
+    )
+    (terms_dir / "registry" / "scope_exceptions.tsv").write_text(scope_text, encoding="utf-8")
+    return terms_dir
+
+
+def test_validate_registry_accepts_scope_exception_with_case_variant(tmp_path: Path) -> None:
+    repo_root = Path(__file__).resolve().parents[1]
+    terms_dir = _scope_registry(
+        tmp_path,
+        "mhd pressure drop\tliquid-metal MHD pressure drop\treason\n",
+    )
+    p = _run_validator(repo_root, terms_dir)
+    assert p.returncode == 0, f"stdout:\n{p.stdout}\nstderr:\n{p.stderr}"
+
+
+def test_validate_registry_rejects_scope_exception_without_term(tmp_path: Path) -> None:
+    repo_root = Path(__file__).resolve().parents[1]
+    terms_dir = _scope_registry(tmp_path, "mhd pressure drop\tunrelated phrase\treason\n")
+    p = _run_validator(repo_root, terms_dir)
+    assert p.returncode != 0
+    combined = (p.stdout or "") + "\n" + (p.stderr or "")
+    assert "does not contain the bad term" in combined, combined

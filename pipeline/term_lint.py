@@ -422,14 +422,20 @@ def _in_allowed_context(line: str, start: int, end: int, contexts: list[str] | t
     for context in contexts:
         if not context:
             continue
-        pos = line.find(context)
+        if _ascii_only(context):
+            haystack = line.lower()
+            needle = context.lower()
+        else:
+            haystack = line
+            needle = context
+        pos = haystack.find(needle)
         while pos >= 0:
             if pos <= start and end <= pos + len(context):
                 # "不封闭磁面" must not be swallowed by the 封闭磁面 exemption.
                 prefix = line[max(0, pos - 2):pos]
                 if not any(ch in _NEGATION_CHARS for ch in prefix):
                     return True
-            pos = line.find(context, pos + 1)
+            pos = haystack.find(needle, pos + 1)
     return False
 
 

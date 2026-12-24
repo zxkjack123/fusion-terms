@@ -194,3 +194,77 @@ def test_audit_rejects_empty_or_malformed_input(tmp_path: Path) -> None:
         )
         assert proc.returncode == 2, (path, proc.stdout, proc.stderr)
         assert "audit_definition_terms:" in proc.stderr
+
+
+def test_curated_contexts_exempt_real_valid_uses() -> None:
+    reg = load_registry(REPO_ROOT)
+    samples = {
+        "回收": "永久处置废物是不可回收、需要地质处置的活化材料。",
+        "大半径": "环形等离子体的大半径与小半径之比。",
+        "错位": "该地质断层显示出具有重复性过去运动或多次运动（显著变形和/或错位）的证据。",
+        "监管批准": "在监管批准下被授权方之间的放射性物质转移。",
+        "质子": "等概率地生成氦核/中子、氚/质子的同时释放能量。",
+        "辅助功率": "它使加热等离子体至受控点火值所需的辅助功率最小。",
+    }
+    for term, text in samples.items():
+        hits = [
+            h
+            for h in lint_text(
+                text,
+                bad=reg.bad,
+                protected=reg.protected,
+                file="x.md",
+                audience="internal",
+                profile=None,
+                scope_exceptions=reg.scope_exceptions,
+            )
+            if h["term"] == term
+        ]
+        assert hits == [], (term, hits)
+
+
+def test_pending_strict_items_are_exact() -> None:
+    proc = subprocess.run(
+        [
+            sys.executable,
+            "scripts/audit_definition_terms.py",
+            "--format",
+            "json",
+            "--decision",
+            "strict",
+        ],
+        cwd=REPO_ROOT,
+        capture_output=True,
+        text=True,
+        timeout=120,
+    )
+    assert proc.returncode == 0, proc.stderr
+    data = json.loads(proc.stdout)
+    pending = {(f["concept_id"], f["term"]) for f in data["findings"]}
+    assert pending == {
+        ("current-drive", "中性束注入"),
+        ("pedestal-physics", "输运屏障"),
+        ("radiated-power", "同步加速器辐射"),
+        ("helias", "磁流体动力学"),
+        ("neutral-beam-current-drive", "中性束注入"),
+        ("beam-emission-spectroscopy", "中性束注入"),
+        ("laser-plasma-interaction", "参量不稳定性"),
+        ("nbtf", "中性束注入"),
+        ("pellet-ablation", "燃料弹丸"),
+        ("wall-loading", "热通量"),
+        ("island-divertor", "润湿面积"),
+    }
+    assert data["summary"]["strict"] == 11
+
+
+def test_ascii_allowed_context_matching_is_case_insensitive() -> None:
+    got = lint_text(
+        "Dimensionless group for LIQUID-METAL MHD PRESSURE DROP in the blanket.\n",
+        bad=[BadTerm(term="mhd pressure drop", kind="forbidden", suggestion="MHD压降", lang="en")],
+        protected=set(),
+        file="x.md",
+        audience="internal",
+        profile=None,
+        scope_exceptions={"mhd pressure drop": ["liquid-metal MHD pressure drop"]},
+    )
+    assert got == []

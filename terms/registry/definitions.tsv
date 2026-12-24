@@ -1602,7 +1602,7 @@ pedestal-height	zh	H模边缘输运垒顶部的等离子体压力（或温度/�
 h-mode-power-threshold	en	The minimum net heating power crossing the separatrix required to trigger the L-H transition, typically scaling with magnetic field, density, and plasma surface area.	internal:dict-improvements
 h-mode-power-threshold	zh	触发L-H转换所需的穿越分界面的最低净加热功率，通常随磁场、密度和等离子体表面积标度。	internal:dict-improvements
 squareness	en	A higher-order plasma shaping parameter (often denoted ζ or λ) that quantifies how rectangular the plasma cross-section is, complementing elongation and triangularity.	internal:dict-improvements
-squareness	zh	高阶等离子体整形参数（常记为 ζ 或 λ），量化等离子体截面的矩形程度，是伸长比和三角形变的补充。	internal:dict-improvements
+squareness	zh	高阶等离子体整形参数（常记为 ζ 或 λ），量化等离子体截面的矩形程度，是等离子体拉长比和三角形变的补充。	internal:dict-improvements
 separatrix-density	en	The electron density at the last closed flux surface (separatrix), a critical boundary condition governing scrape-off layer transport, divertor detachment onset, and H-mode access.	internal:dict-improvements
 separatrix-density	zh	最后闭合磁面（分界面）处的电子密度，是控制刮削层输运、偏滤器脱靶起始和H模进入的关键边界条件。	internal:dict-improvements
 fluence-limit	en	The maximum cumulative neutron fluence (n/m² or n/cm²) that a structural material or component can withstand while maintaining acceptable mechanical properties, as specified by design codes.	internal:dict-improvements
@@ -1966,11 +1966,11 @@ thermal-stress	zh	σ_th = E·α·ΔT/(1−ν)，由受约束的热膨胀或温�
 tissue-weighting-factor	en	w_T, ICRP-defined factor for organ-specific contribution to effective dose; Σw_T = 1.	internal:dict-improvements
 tissue-weighting-factor	zh	w_T，ICRP 定义的器官对有效剂量贡献的权重；Σw_T = 1。	internal:dict-improvements
 tritium-breeding-margin	en	TBR_eff − 1, excess tritium production above self-sufficiency requirement.	internal:dict-improvements
-tritium-breeding-margin	zh	TBR_eff − 1，超出自持要求的氚增殖余量。	internal:dict-improvements
+tritium-breeding-margin	zh	TBR_eff − 1，超出自持要求的氚增殖裕度。	internal:dict-improvements
 tritium-doubling-time	en	t_d, time required to accumulate enough tritium to start a second identical reactor.	internal:dict-improvements
 tritium-doubling-time	zh	t_d，积累足够氚以启动第二台同型反应堆所需的时间。	internal:dict-improvements
 tritium-inventory	en	I_T, total tritium quantity present in plant systems at any time, in g or kg.	internal:dict-improvements
-tritium-inventory	zh	I_T，电厂系统在任意时刻存在的氚总量，单位 g 或 kg。	internal:dict-improvements
+tritium-inventory	zh	I_T，电厂系统在任意时刻存在的氚存量，单位 g 或 kg。	internal:dict-improvements
 tritium-processing-time	en	τ_proc, residence time of tritium in fuel-cycle subsystems, in h or d.	internal:dict-improvements
 tritium-processing-time	zh	τ_proc，氚在燃料循环子系统中的停留时间，单位 h 或 d。	internal:dict-improvements
 tritium-production-rate	en	dN_T/dt, number of tritium atoms produced per unit time, in atoms/s or g/d.	internal:dict-improvements
@@ -2935,7 +2935,7 @@ breeding-zone	zh	包层中含锂材料的区域，通过Li-6/Li-7的(n,T)反应�
 cask-system	en	Family of shielded transport casks with docking interfaces, used for routine remote handling of activated parts.	internal:dict-improvements
 cask-system	zh	带对接接口的屏蔽转运容器系列，用于活化部件常规远程操作。	internal:dict-improvements
 center-column	en	Central structural assembly of spherical tokamak housing inner TF coil legs and central solenoid.	internal:dict-improvements
-center-column	zh	球形托卡马克的中心结构总成，容纳TF线圈内腿与中央螺线管。	internal:dict-improvements
+center-column	zh	球形托卡马克的中心结构总成，容纳TF线圈内腿与中心螺管。	internal:dict-improvements
 central-interlock-system	en	Hardwired logic system enforcing safety preconditions before enabling high-power systems (e.g., NBI, ECRH).	internal:dict-improvements
 central-interlock-system	zh	硬接线逻辑系统，在启用高功率系统（如NBI、ECRH）前强制执行安全前置条件。	internal:dict-improvements
 chilled-water-system	en	Plant utility supplying ~7 °C water to HVAC and equipment cooling loops via central refrigeration.	internal:dict-improvements
@@ -3019,7 +3019,7 @@ lithium-wall	zh	涂覆薄锂膜的第一壁概念，降低再循环与杂质流�
 machine-protection-system	en	MPS, hardwired and software safety system protecting the machine from damage by aborting faulty operations.	internal:dict-improvements
 machine-protection-system	zh	MPS，硬接线与软件安全系统，通过中止异常运行保护装置免受损伤。	internal:dict-improvements
 magnet-cooling	en	Cryogenic helium circuit removing AC and nuclear heating from superconducting magnet windings at ~4 K.	internal:dict-improvements
-magnet-cooling	zh	以约4 K低温氦回路带走超导磁体绕组中交流与核加热。	internal:dict-improvements
+magnet-cooling	zh	以约4 K低温氦回路带走超导磁体绕组中的交流损耗与核热。	internal:dict-improvements
 magnet-structure	en	Stainless-steel case and intercoil supports reacting Lorentz forces on superconducting magnet windings.	internal:dict-improvements
 magnet-structure	zh	不锈钢线圈盒与线圈间支撑，承受超导磁体绕组上的洛伦兹力。	internal:dict-improvements
 maintenance-port	en	Vessel penetration sized for remote-handling tool deployment, often equatorial or upper-port location.	internal:dict-improvements
@@ -3049,7 +3049,7 @@ swirl-tube	zh	带内置扭带的散热管，产生旋流以增强亚冷沸腾传
 target-injection	en	Mechanism delivering ICF target capsule to chamber center at high precision and velocity for laser shot.	internal:dict-improvements
 target-injection	zh	将ICF靶丸高精度高速送至腔室中心以接受激光发射的机构。	internal:dict-improvements
 thermal-barrier-coating	en	Ceramic coating (YSZ) reducing heat flux into substrate; used in turbines and divertor concepts.	internal:dict-improvements
-thermal-barrier-coating	zh	陶瓷涂层（YSZ），降低进入基底的热流，用于涡轮与偏滤器概念。	internal:dict-improvements
+thermal-barrier-coating	zh	陶瓷涂层（YSZ），降低进入基底的热流密度，用于涡轮与偏滤器概念。	internal:dict-improvements
 tokamak-cooling-water-system	en	TCWS, primary cooling water loop removing heat from blanket, divertor, and vacuum vessel.	internal:dict-improvements
 tokamak-cooling-water-system	zh	TCWS，从包层、偏滤器与真空室带走热量的一回路冷却水系统。	internal:dict-improvements
 tokamak-exhaust-processing-system	en	TEP, processes vacuum exhaust to recover D, T, He and impurities for fuel cycle.	internal:dict-improvements
@@ -3104,7 +3104,7 @@ f82h	en	Japanese RAFM steel (8Cr-2WVTa) developed by JAEA as candidate fusion st
 f82h	zh	日本JAEA研制的RAFM钢（8Cr-2WVTa），候选聚变结构材料。	internal:dict-improvements
 functional-material	en	Material with specific physical/chemical functions (insulator, multiplier, breeder) beyond structural role.	internal:dict-improvements
 functional-material	zh	具有特定物理/化学功能（绝缘、倍增、增殖）而非承载作用的材料。	internal:dict-improvements
-graphite	en	Crystalline carbon used historically as plasma-facing material; high thermal conductivity but high T retention.	internal:dict-improvements
+graphite	en	Crystalline carbon used historically as plasma-facing material; high thermal conductivity but high tritium retention.	internal:dict-improvements
 graphite	zh	结晶碳材料，历史上用作面向等离子体材料，导热好但氚滞留高。	internal:dict-improvements
 insulation-material	en	Dielectric material providing electrical isolation between conductors at operating voltages and temperatures.	internal:dict-improvements
 insulation-material	zh	在工作电压与温度下提供导体间电气隔离的介质材料。	internal:dict-improvements
@@ -3406,7 +3406,7 @@ zap-energy	en	US private fusion startup developing sheared-flow Z-pinch fusion.	
 zap-energy	zh	美国民营聚变创业公司，开发剪切流Z箍缩聚变。	internal:dict-improvements
 beam-emission-spectroscopy	en	Diagnostic measuring Doppler-shifted Dα emission from neutral-beam atoms to infer density fluctuations.	internal:dict-improvements
 bolometer	en	Detector measuring total radiated power (UV/X-ray/visible) from plasma via foil temperature rise.	internal:dict-improvements
-charge-exchange-recombination-spectroscopy	en	Diagnostic using neutral-beam injection to measure ion temperature, rotation, and impurity density via line emission.	internal:dict-improvements
+charge-exchange-recombination-spectroscopy	en	Diagnostic using neutral beam injection to measure ion temperature, rotation, and impurity density via line emission.	internal:dict-improvements
 diamagnetic-flux-signal	en	Magnetic signal from a diamagnetic loop measuring plasma stored perpendicular energy.	internal:dict-improvements
 diamagnetic-flux-signal	zh	抗磁环输出的磁信号，用于测量等离子体垂直方向储能。	internal:dict-improvements
 diamagnetic-loop	en	Coil enclosing the plasma column to measure diamagnetic flux change and infer perpendicular β.	internal:dict-improvements
@@ -4084,7 +4084,7 @@ dust-generation	zh	粉尘产生是等离子体侵蚀和剥落造成的粉尘生�
 dust-safety	en	Safety concerns arising from mobilization of radioactive or toxic dust in loss events.	corpus
 dust-safety	zh	粉尘安全：事故工况下放射性/有毒粉尘再悬浮带来的安全问题。	corpus
 dust-transport	en	Dust dynamics, mobilization and transport inside the vacuum vessel.	corpus
-dust-transport	zh	粉尘输运是真空容器内粉尘的动力学、可动化与输运。	corpus
+dust-transport	zh	粉尘输运是真空室内粉尘的动力学、可动化与输运。	corpus
 dynamo-effect	en	The self-organization process in a reversed-field pinch by which dynamo action sustains the reversed toroidal flux and the associated equilibrium against resistive decay.	corpus
 dynamo-effect	zh	反向场箍缩中的自组织过程，通过发电机作用维持反向环向磁通及相应平衡，抵抗电阻衰减。	corpus
 early-effect	zh	见 健康效应。	translated:IAEA-safety-glossary
@@ -4218,7 +4218,7 @@ exposure-due-to-radon	zh	见 照射。	translated:IAEA-safety-glossary
 exposure-pathway	zh	辐射或放射性核素得以到达人体并造成照射的途径。照射途径可以非常简单，例如来自气载放射性核素的外照射途径；也可以是一条更为复杂的链条，例如饮用食用了受沉积放射性核素污染的牧草的奶牛所产牛奶而造成的内照射途径。	translated:IAEA-safety-glossary
 exposure-situations	zh	! 照射情况由受照个人的受照情形所表明；例如，它不能用来表征某个管辖区或地理区域，尽管出于实际目的有时会作此类概括性假定。三类大范围照射情况被用作组织 GSR Part 3 [1] 中所确立安全要求的基础。以“情况”作出的这些界定（源自参考文献 [26]）并未清晰划界，也并非在概念上彼此区分，而且对这三类照射情况的描述并不总是足以明确判定某一特定情形适用哪一类照射情况。在安全标准中，针对特定情形最适宜的照射情况类型是在考虑实际因素后确定的。应急照射情况。因事故、恶意行为或其他意外事件而产生的照射情况，需要采取迅速行动以避免或减少不利后果。应急中的照射既可包括职业照射，也可包括公众照射，还可包括直接导致应急照射情况的非计划照射，以及在应急中采取行动以减轻应急后果的应急工作人员和援助人员所受的计划照射。应急中的照射只能通过防护行动和其他响应行动来减少。现存照射情况。在需要就控制必要性作出决定时已经存在的照射情况。现存照射情况包括可加以控制的天然本底辐射照射；来自从未受监管控制的以往实践所残留的放射性物质的照射；以及在宣布应急结束之后源自核应急或辐射应急的残留放射性物质所致的照射。见 GSR Part 3 [1] 第 5.1 段和要求 52。计划照射情况。因源的计划运行、或因导致某源所致照射的计划活动而产生的照射情况。由于可在开展有关活动之前就作出防护与安全安排，相关照射及其发生概率能够从一开始就受到限制。控制计划照射情况下照射的主要手段，是对设施、设备和运行程序进行良好设计。在计划照射情况下，预期会出现一定水平的照射。	translated:IAEA-safety-glossary
 extended-mhd	en	An MHD model that includes two-fluid, FLR and kinetic closure effects.	corpus
-extended-mhd	zh	扩展MHD是包含双流体、有限拉莫尔半径与动理学闭合效应的 MHD 模型。	corpus
+extended-mhd	zh	扩展MHD是包含双流体、有限拉莫尔半径效应与动理学闭合效应的 MHD 模型。	corpus
 extended-planning-distance	zh	见 应急计划距离。	translated:IAEA-safety-glossary
 external-event	zh	与设施运行或活动实施无关、但可能对设施或活动的安全产生影响的事件。核设施外部事件的典型例子包括地震、龙卷风、海啸和飞机坠撞。就废物管理中的长期安全安全评价而言，相关的外部事件是指可能对多重屏障的功能产生影响的事件。	translated:IAEA-safety-glossary
 external-exposure	zh	见 照射。	translated:IAEA-safety-glossary
@@ -4501,11 +4501,11 @@ impurity-source	zh	杂质源是壁上杂质的产额与空间分布。	corpus
 impurity-transport	en	Transport of impurity ions within the confined plasma.	corpus
 impurity-transport	zh	杂质离子在约束等离子体中的输运。	corpus
 in-vessel	en	Located inside the tokamak vacuum vessel; the in-vessel components comprise the blanket, the divertor, the fuelling and internal pumping systems, the port plugs, the in-vessel coils and diagnostic sensors mounted directly on the vessel.	ITER-glossary
-in-vessel	zh	堆内：位于托卡马克真空室内部；真空室内部件包括包层、偏滤器、加料与内部抽气系统、端口塞、真空室内线圈以及直接安装在真空室上的诊断传感器。	ITER-glossary
+in-vessel	zh	堆内：位于托卡马克真空室内部；真空室内部件包括包层、偏滤器、加料与内部抽气系统、窗口插件、真空室内线圈以及直接安装在真空室上的诊断传感器。	ITER-glossary
 in-vessel-component	en	A component mounted directly inside the vacuum vessel of a tokamak, such as the blanket, the divertor, part of the fuelling system, the internal pumping system, and diagnostic sensors.	GB/T-4960.9
 in-vessel-components	zh	真空室内构件包括包层、偏滤器、加料与内部抽气系统、窗口插件、真空室内线圈，以及直接安装在真空室上的诊断传感器。	translated:ITER-glossary
 in-vessel-inspection	en	Remote inspection of plasma-facing and structural components inside the vacuum vessel during maintenance windows.	corpus
-in-vessel-inspection	zh	真空室内检测：在维护窗口期对真空容器内面向等离子体部件与结构部件实施的遥控检查。	corpus
+in-vessel-inspection	zh	真空室内检测：在维护窗口期对真空室内面向等离子体部件与结构部件实施的遥控检查。	corpus
 in-vessel-loca	en	Loss-of-coolant accident caused by a coolant leak inside the vacuum vessel.	corpus
 in-vessel-loca	zh	冷却剂泄漏发生在真空室内的失冷事故。	corpus
 incident	zh	意外事件：指任何非预期的事件，包括操作失误、设备故障、始发事件、事故先兆、未遂事件或其他差错，或未经授权的行为（恶意或非恶意），从防护与安全的角度看其后果或潜在后果不可忽略。另见 event 和 INES。！意外事件一词有时（例如在 INES 2008 年手册 [8] 中）被用于描述实际上属于轻微事故的事件，即仅以严重程度较低而与事故相区分的事件。！这种区分在一般用法中几乎没有依据，在一般用法中意外事件可以是轻微的也可以是重大的，正如事故一样；然而与事故不同，意外事件可以由故意行为引起。此处给出的意外事件定义是依据 accident 和 event 两个条目以及 SF-1 [17] 中对该词的解释推导得出的。[nuclear incident]（核事件）。指具有同一来源的、造成核损害的任何单一事件或一系列事件，或（但仅就预防措施而言）造成此类损害的严重而紧迫威胁的情况。见参考文献 [35]。！这一用法为《核损害补充赔偿公约》[35] 所特有，且仅用于该公约之目的，在其他情况下应避免使用。另见 [nuclear damage]。	translated:IAEA-safety-glossary
@@ -4630,7 +4630,7 @@ late-effect	zh	见 健康效应。	translated:IAEA-safety-glossary
 latent-weakness	zh	见 原因。	translated:IAEA-safety-glossary
 lava	zh	由火山或喷发裂隙以溢流穹丘或熔岩流形式喷出地表的熔融岩石。熔岩刚从火山口喷出时是温度极高的液体，通常为 700–1200°C。熔岩流的黏度相差许多个数量级，这对其流动特性有强烈影响。[法人] 依国家立法指定、对任何具有防护与安全影响的行动负有责任和权力的任何组织、公司、合伙企业、商号、协会、信托、遗产、公共或私人机构、团体、政治或行政实体或其他人员。在法律文本中与「自然人」（即个人）相对。另见申请人、许可证件和登记。	translated:IAEA-safety-glossary
 lawson-criterion	en	The criterion derived by Lawson for achieving controlled deuterium-tritium fusion; it requires the plasma temperature to be greater than 100 million degrees (10 keV) and the product of the plasma density and the plasma energy confinement time to be greater than 2 x 10^20 m^-3 s.	GB/T-4960.9
-lawson-s-criteria	zh	1955 年，英国物理学家 John Lawson（1923-2008）证明聚变条件取决于三个关键参数：温度（T）、密度（n）和约束时间（τ）。（劳森判据）	translated:ITER-glossary
+lawson-s-criteria	zh	1955 年，英国物理学家 John Lawson（1923-2008）证明聚变条件取决于三个关键参数：温度（T）、密度（n）和能量约束时间（τ）。（劳森判据）	translated:ITER-glossary
 leading-edge	en	The exposed edge of a plasma-facing component tile that faces the upstream plasma flow and is critical for thermal loading.	corpus
 leading-edge	zh	前缘：面向等离子体部件瓦块朝向等离子体上游流的暴露边缘，对热负荷至关重要。	corpus
 lethargy	en	The logarithmic energy variable u = ln(E0/E).	corpus
@@ -5035,7 +5035,7 @@ plasma-confinement	en	The maintenance of a hot plasma within a bounded region so
 plasma-control	en	Active control of plasma parameters such as position, shape, current, and density.	corpus
 plasma-control	zh	对等离子体位置、形状、电流、密度等参数的主动控制。	corpus
 plasma-detachment	en	The regime of divertor operation in which volumetric losses in the plasma reduce the heat flux reaching the divertor target below the value that would arrive in attached operation.	corpus
-plasma-detachment	zh	偏滤器运行的一种区制，其中等离子体内的体积损失使到达偏滤器靶板的热流低于附着运行时到达的热流。	corpus
+plasma-detachment	zh	偏滤器运行的一种区制，其中等离子体内的体积损失使到达偏滤器靶板的热流密度低于附着运行时到达的热流密度。	corpus
 plasma-equilibrium	en	A plasma state in which, for a plasma of a given spatial distribution and geometric configuration, the electromagnetic forces and the thermal pressure forces are in balance.	GB/T-4960.9
 plasma-exhaust	en	The transport and removal of particles and power from the plasma edge to the divertor or wall.	corpus
 plasma-exhaust	zh	等离子体排出：把粒子与功率从等离子体边缘输运并导出至偏滤器/壁的过程。	corpus
@@ -5422,7 +5422,7 @@ severe-accident	zh	聚变/核工程术语，指“严重事故”这一技术概
 severe-accident-management	zh	见 事故管理。	translated:IAEA-safety-glossary
 severe-deterministic-effect	zh	见 确定性效应。	translated:IAEA-safety-glossary
 shape-control	en	Control of plasma elongation, triangularity, and squareness.	corpus
-shape-control	zh	对等离子体拉长比、三角度与方形度进行控制。	corpus
+shape-control	zh	对等离子体拉长比、三角形变与方形度进行控制。	corpus
 shared-library	en	A dynamically linked library, such as a .so or .dll file.	corpus
 shared-library	zh	共享库是动态链接的库（.so/.dll）。	corpus
 sheared-flow-z-pinch	en	A Z-pinch configuration stabilized by shear in the axial plasma flow.	corpus
@@ -5440,7 +5440,7 @@ shutdown-reactivity	zh	见 reactivity。	translated:IAEA-safety-glossary
 shutdown-time	zh	从燃烧结束到等离子体状态结束之间的时间跨度；属于运行时间的一部分。	translated:ITER-glossary
 side-reaction	en	A parasitic neutron-producing reaction channel in advanced fuels.	corpus
 side-reaction	zh	副反应是先进燃料中产生中子的寄生反应道。	corpus
-sievert	zh	等效剂量和有效剂量的 SI 单位，等于 1 J/kg。	translated:IAEA-safety-glossary
+sievert	zh	当量剂量和有效剂量的 SI 单位，等于 1 J/kg。	translated:IAEA-safety-glossary
 significant-transboundary-release	zh	放射性物质向环境的释放，该释放可能导致由该释放所致、超出国界的剂量或污染水平超过防护行动和其他响应行动（包括食品限制和贸易限制）的通用准则。	translated:IAEA-safety-glossary
 simulation	en	A situation in which a particular set of conditions is created artificially in order to study or experience something that could exist in reality.	https://www.oxfordlearnersdictionaries.com/definition/english/simulation
 simulation	zh	模拟是人为构造一组特定条件，以研究或体验现实中可能存在的情形。	https://www.oxfordlearnersdictionaries.com/definition/english/simulation
@@ -5523,7 +5523,7 @@ steam-turbine	zh	汽轮机是在朗肯循环中由蒸汽驱动的透平。	corpu
 steel	en	A strong, hard metal that is made of a mixture of iron and carbon.	https://www.oxfordlearnersdictionaries.com/definition/english/steel
 steel	zh	钢是铁与碳混合制成的一种坚硬金属。	https://www.oxfordlearnersdictionaries.com/definition/english/steel
 stellarator-optimization	en	The numerical optimization of three-dimensional stellarator plasma geometry, in which coil or boundary shapes are varied to improve confinement, stability and neoclassical transport.	corpus
-stellarator-optimization	zh	对三维仿星器等离子体几何的数值优化，通过改变线圈或边界形状以改善约束、稳定性与新古典输运。	corpus
+stellarator-optimization	zh	对三维仿星器等离子体几何的数值优化，通过改变线圈或边界形状以改善约束、稳定性与新经典输运。	corpus
 step-format	en	The ISO 10303 standard CAD exchange format.	corpus
 step-format	zh	STEP格式是 ISO 10303 标准 CAD 交换格式。	corpus
 stimulated-brillouin-scattering	en	A laser-plasma instability involving backward scattering of laser light from ion acoustic waves.	corpus
@@ -5678,7 +5678,7 @@ transient-population-group	zh	暂住人群。在可事先识别的地点（如�
 translation	en	The acceleration of a detached field-reversed plasmoid along a guide field and its subsequent merging with a target, used for plasma heating, fuelling and current drive.	corpus
 translation	zh	将分离的场反等离子体团沿引导磁场加速并随后与靶合并，用于等离子体加热、加料与电流驱动。	corpus
 transmutation	en	Nuclear transformation of one element into another under irradiation.	corpus
-transmutation	zh	在辐照下一种元素转变为另一种元素的核转变。	corpus
+transmutation	zh	在辐照下一种元素通过核反应转变为另一种元素的过程。	corpus
 transnational-emergency	zh	见 应急。	translated:IAEA-safety-glossary
 transport	zh	聚变/核工程术语，指“输运”这一技术概念。	internal:dict-improvements
 transport-barrier	en	Under a certain operating mode (for example, H-mode) there may exist a region of low transport, which corresponds to a steep pressure gradient; such a region is called a transport barrier.	GB/T-4960.9
@@ -5751,7 +5751,7 @@ unstructured-mesh	en	A mesh with an irregular, unstructured topology.	corpus
 unstructured-mesh	zh	非结构网格是拓扑不规则的非结构化网格。	corpus
 upper-port	en	One of the port classifications of a tokamak.	corpus
 upper-port	zh	上窗口是托卡马克窗口分类之一。	corpus
-upper-ports	zh	通往 ITER 真空容器的上部入口。18 个上部窗口将为远程操作、诊断、加热和真空系统提供进入容器的通道。	translated:ITER-glossary
+upper-ports	zh	通往 ITER 真空室的上部入口。18 个上部窗口将为远程操作、诊断、加热和真空系统提供进入容器的通道。	translated:ITER-glossary
 uptake	zh	1. 放射性核素从生物系统的一个部分进入另一部分的各种过程的通称。用于多种情形，尤其用于描述存在若干贡献过程时的总体效应；例如根部摄取，即放射性核素通过植物根系从土壤转移到植物。2. 放射性核素从呼吸道、胃肠道或经由皮肤进入体液的各种过程，或摄入量中通过这些过程进入体液的那一份额。也指从摄入部位转移到身体器官或组织的物质数量。	translated:IAEA-safety-glossary
 uranium	zh	贫化铀（depleted uranium）。235U 质量百分数低于天然铀中所含者的铀。（见 SSR-6（Rev. 1）[2]。）！此用法为《运输条例》[2] 所专有。富集铀（enriched uranium）。235U 质量百分数高于 0.72% 的铀。（见 SSR-6（Rev. 1）[2]。）！此用法为《运输条例》[2] 所专有。高富集铀（HEU）。含 20% 或更多同位素 235U 的铀。HEU 被视为特殊可裂变材料及直接使用材料。（见参考文献 [44]。）即按质量计含 20% 或更多同位素 235U。低富集铀（LEU）。含低于 20% 同位素 235U 的富集铀。LEU 被视为特殊可裂变材料及间接使用材料。（见参考文献 [45]。）即按质量计含低于 20% 同位素 235U。天然铀（natural uranium）。含天然存在的铀同位素分布（按质量计约 99.28% 238U 与 0.72% 235U）的铀（可以是经化学分离的）。（见 SSR-6（Rev. 1）[2]。）！此用法为《运输条例》[2] 所专有。在所有情形下，均存在极少量质量百分数的 234U。包括 234U 在内的天然存在铀同位素分布（按质量计约 99.285% 238U、0.710% 235U 与 0.005% 234U）对应约 48.9% 234U、2.2% 235U 与 48.9% 238U（按活度计）。	translated:IAEA-safety-glossary
 uranium-enriched-in-the-isotope-uranium-235-or-uranium-233	zh	含同位素 235U 或 233U 或两者，且其数量使这些同位素之和与同位素 238U 的丰度比高于自然界中同位素 235U 与 238U 之比的铀（见参考文献 [40–44]）。《核材料与核设施实物保护公约》的最后文件于 2005 年七月 8 日获得核准。	translated:IAEA-safety-glossary
@@ -5967,7 +5967,7 @@ hts-tape	zh	聚变/核工程术语，指“HTS tape”这一技术概念。	inte
 impurity-confinement	en	Fusion/nuclear engineering term corresponding to 'impurity confinement'.	internal:dict-improvements
 impurity-confinement	zh	聚变/核工程术语，指“impurity confinement”这一技术概念。	internal:dict-improvements
 in-vessel-transporter	en	A remote handling vehicle operating inside the vacuum vessel for blanket and divertor replacement.	corpus
-in-vessel-transporter	zh	真空室内转运装置：在真空容器内执行包层与偏滤器更换的遥控运输车辆。	corpus
+in-vessel-transporter	zh	真空室内转运装置：在真空室内执行包层与偏滤器更换的遥控运输车辆。	corpus
 in-wall-shielding	en	Fusion/nuclear engineering term corresponding to 'in-wall shielding'.	internal:dict-improvements
 in-wall-shielding	zh	聚变/核工程术语，指“in-wall shielding”这一技术概念。	internal:dict-improvements
 ion-source	en	Fusion/nuclear engineering term corresponding to 'ion source'.	internal:dict-improvements
@@ -6389,12 +6389,12 @@ mode-locking	en	The process by which a rotating magnetic island chain ceases to 
 rotation-braking	en	The slowing of plasma rotation, particularly at a rational surface (in the case treated here, driven by the electromagnetic braking torque from eddy currents induced in a conducting wall and opposed by a viscous restoring torque).	FITZPATRICK-tearing-book
 resonant-surface	zh	与特定螺旋扰动发生共振的磁面；扰动在该处与平衡磁场共振，可诱发屏蔽电流或磁岛。安全因子必为有理数，但并非所有有理面对给定扰动都共振。	FITZPATRICK-tearing-book
 magnetic-island-chain	zh	撕裂模使磁力线在有理面上断开并重联后，所形成的一条以该有理面为中心的磁岛链；在极向有 m 个周期、环向有 n 个周期，相邻磁岛之间以磁分界线（含 X 点）相隔，单个磁岛的岛宽以 W 表征。	FITZPATRICK-tearing-book
-magnetic-field-line	zh	处处与局域磁场相切的曲线；理想不稳定性不改变磁场拓扑，故不需要磁力线重联。	FITZPATRICK-tearing-book
+magnetic-field-line	zh	处处与局域磁场相切的曲线；理想不稳定性不改变磁场拓扑，故不需要磁重联。	FITZPATRICK-tearing-book
 inner-region	zh	在电阻撕裂模分析中，所研究扰动发生共振的那个有理面近旁的很薄的一层；在该层的内区方程中保留非理想效应，撕裂模的内区解与外区解在两者共同有效的渐近极限中匹配。	FITZPATRICK-tearing-book
 outer-region	zh	在电阻撕裂模分析中，所研究扰动共振面近旁薄电阻层以外的区域；撕裂模解在此按理想磁流体力学求得，再与内区解在两者共同有效的渐近极限中匹配。	FITZPATRICK-tearing-book
 growth-rate	zh	线性模振幅按 A(t)=A₀exp(γt) 增长时的系数 γ，量纲为时间的倒数，不是时间常数；撕裂模的增长率由渐近匹配得到的色散关系给出。	FITZPATRICK-tearing-book
 mode-locking	zh	转动的磁岛链停止转动的过程，即其在实验室系中变为静止的过程。	FITZPATRICK-tearing-book
-rotation-braking	zh	等离子体转动（尤其是有理面处的转动）减速的过程（本书所论情形中由导体壁涡流产生的电磁制动矩驱动，并与黏性恢复力矩相抗衡）。	FITZPATRICK-tearing-book
+rotation-braking	zh	等离子体旋转（尤其是有理面处的转动）减速的过程（本书所论情形中由导体壁涡流产生的电磁制动矩驱动，并与黏性恢复力矩相抗衡）。	FITZPATRICK-tearing-book
 data-card	zh	MCNP 输入文件中以卡名开头的输入单元，用于指定源、计数、材料等，如 SDEF、SI、SP、F 卡。	corpus:term-candidates-report-2026-12-14
 data-card	en	An input unit in an MCNP input file beginning with a card name (SDEF, SI, SP, F, ...) that specifies sources, tallies or materials.	corpus:term-candidates-report-2026-12-14
 shield-block	zh	构成屏蔽体的块状构件，用于衰减中子与伽马射线；与外屏蔽模块（shield block module）不是同一概念。	corpus:term-candidates-report-2026-12-14

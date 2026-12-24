@@ -7,3 +7,42 @@
 封闭	封闭磁力线	closed field line, not magnetic confinement
 扰动	电中性扰动	GB/T-4960.9 electrostatic-wave 定义中的固定搭配，非 disruption 义
 中性束注入	中性束注入器	neutral beam injector (device), not the injection process
+回收	回收和废物管理	IAEA 寿期管理：废物回收通用义，非等离子体再循环
+回收	不可回收	一般汉语“不可回收”，非 recycling
+回收	余热回收	waste heat recovery 通用义
+回收	源的回收	IAEA 核安保：脱离监管控制的源的回收，非再循环
+回收	回收材料	IAEA 核安保：材料回收通用义
+大半径	大半径与小半径	几何描述，非等离子体大半径术语
+大半径	环体的大半径	几何描述，非等离子体大半径术语
+质子	氚/质子	D-D 反应产物 p 为质子
+质子	质子与 ¹¹B	质子-硼聚变中的入射粒子
+质子	质子与带电	辐射权重因子表原文
+横截面	横截面内	几何截面义
+横截面	横截面上	几何截面义
+热核反应	参与热核反应的粒子	一般物理过程名
+约束时间	电流、约束时间	参数列举中的泛指
+扰动	扰动等离子体	动词“扰动”，非 disruption
+扰动	扰动或事故	工况扰动，非 disruption
+扰动	螺旋扰动	perturbation 义，非 disruption
+扰动	扰动在该处	perturbation 义，非 disruption
+最佳	最佳等离子体	形容词 optimal，非 BEST 装置名
+辅助功率	所需的辅助功率	auxiliary heating power，非厂用电
+转变温度	超导态的转变温度	超导 transition temperature 标准用法
+mhd pressure drop	liquid-metal MHD pressure drop	英文定义中的固定技术短语
+步骤	可视化的步骤	普通词 step，非 STEP 装置
+可用性	可靠性、可用性	RAMS 定性属性枚举
+可用性	可用性或价值	一般汉语“可用性”
+可用性	可靠性、可用性和安全性	IAEA dependability 属性枚举
+联合欧洲环	JET（联合欧洲环）	装置名后的中文意译说明
+封闭	封闭中性气体	动词“封闭”，非 magnetic confinement
+封闭	结构上封闭	IAEA containment 原文形容词
+封闭	「封闭」	IAEA 原文对比 confinement 译名
+监管批准	在监管批准下	regulatory approval 一般法律用语
+有效剂量值	有效剂量值都可以	“有效剂量+值”普通组合
+错位	变形和/或错位	地质断层位移义，非晶体位错
+转化	加工、转化、浓缩	核燃料循环中的铀转化环节，非嬗变
+供电	机械运动或供电	一般供电，非电源系统
+放射防护	辐射防护（或放射防护）	原文附带旧称说明
+水冷却	由水冷却	动宾短语“由水冷却”，非水冷属性
+远程维修	远程维修或更换	remote maintenance 一般做法
+回收	回收可用能量	余热回收过程中回收可用能量，一般汉语动词义

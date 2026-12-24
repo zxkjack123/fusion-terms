@@ -386,13 +386,13 @@ def validate_registry(terms_dir: Path) -> None:
             _fail(r.path, r.lineno, "term, allowed_context and reason must be non-empty")
         if term not in bad_aliases:
             _fail(r.path, r.lineno, f"scope exception term {term!r} is not a forbidden/deprecated alias")
-        if term not in context:
+        if term.lower() not in context.lower():
             _fail(
                 r.path,
                 r.lineno,
                 f"allowed_context {context!r} does not contain the bad term {term!r}",
             )
-        pair = (term, context)
+        pair = (term.lower(), context.lower())
         if pair in seen_scope_pairs:
             _fail(r.path, r.lineno, f"duplicate scope exception {pair!r}")
         seen_scope_pairs.add(pair)
