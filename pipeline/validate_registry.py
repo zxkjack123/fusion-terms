@@ -369,6 +369,34 @@ def validate_registry(terms_dir: Path) -> None:
                 f"en/preferred_en: {', '.join(extra)}",
             )
 
+    # ---- optional scope exceptions (context-aware scanner) ----
+    scope_path = registry_dir / "scope_exceptions.tsv"
+    scope_rows = _iter_tsv_rows(scope_path)
+    seen_scope_pairs: set[tuple[str, str]] = set()
+    bad_aliases = {b for b in forbidden_or_deprecated}
+    for r in scope_rows:
+        if len(r.fields) != 3:
+            _fail(
+                r.path,
+                r.lineno,
+                f"expected 3 columns: term, allowed_context, reason (got {len(r.fields)})",
+            )
+        term, context, reason = r.fields
+        if not term.strip() or not context.strip() or not reason.strip():
+            _fail(r.path, r.lineno, "term, allowed_context and reason must be non-empty")
+        if term not in bad_aliases:
+            _fail(r.path, r.lineno, f"scope exception term {term!r} is not a forbidden/deprecated alias")
+        if term not in context:
+            _fail(
+                r.path,
+                r.lineno,
+                f"allowed_context {context!r} does not contain the bad term {term!r}",
+            )
+        pair = (term, context)
+        if pair in seen_scope_pairs:
+            _fail(r.path, r.lineno, f"duplicate scope exception {pair!r}")
+        seen_scope_pairs.add(pair)
+
     # ---- bridge check: forbidden/deprecated shouldn't leak into IME allowlists ----
     allow_zh = load_simple_list(terms_dir / "allowlist_zh.txt")
     allow_en = load_simple_list(terms_dir / "allowlist_en.txt")

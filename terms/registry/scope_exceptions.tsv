@@ -1,0 +1,9 @@
+# term	allowed_context	reason
+# Curated allow-context phrases for the scanner's context-scope pass.
+# A bad term occurring inside its allowed_context is exempted; an unlisted
+# compound is reported as scope_decision="review" for manual adjudication.
+热流	热流密度	heat flux density is the preferred compound, not deprecated standalone 热流
+封闭	封闭磁面	closed magnetic surface (flux surface), not magnetic confinement
+封闭	封闭磁力线	closed field line, not magnetic confinement
+扰动	电中性扰动	GB/T-4960.9 electrostatic-wave 定义中的固定搭配，非 disruption 义
+中性束注入	中性束注入器	neutral beam injector (device), not the injection process

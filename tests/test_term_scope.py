@@ -1,0 +1,196 @@
+from __future__ import annotations
+
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+from pipeline.term_lint import BadTerm, lint_text, load_registry, load_scope_exceptions
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+
+
+def _bad(term: str, kind: str = "forbidden") -> BadTerm:
+    return BadTerm(
+        term=term,
+        kind=kind,
+        suggestion="X",
+        concept_id="c",
+        source="terms/registry/aliases.tsv:1",
+        lang="zh",
+    )
+
+
+def test_scope_exceptions_file_loads_real_terms() -> None:
+    exc = load_scope_exceptions(REPO_ROOT)
+    assert "封闭磁面" in exc["封闭"]
+    assert "热流密度" in exc["热流"]
+    assert "中性束注入器" in exc["中性束注入"]
+
+
+def test_allow_context_exempts_compound_and_standalone_stays_strict() -> None:
+    exc = {"封闭": ["封闭磁面"]}
+    text = "靠近最后一个封闭磁面。\n这是封闭实验。\n"
+    got = lint_text(
+        text,
+        bad=[_bad("封闭")],
+        protected=set(),
+        file="x.md",
+        audience="external",
+        profile=None,
+        scope_exceptions=exc,
+    )
+    # Only the second sentence is reported; the first is a registered context.
+    assert len(got) == 1
+    assert got[0]["line"] == 2
+    assert got[0]["scope_decision"] == "review"
+
+
+def test_standalone_bad_term_is_strict_error() -> None:
+    got = lint_text(
+        "端口插件在这里。\n",
+        bad=[_bad("端口插件")],
+        protected=set(),
+        file="x.md",
+        audience="external",
+        profile=None,
+    )
+    assert len(got) == 1
+    assert got[0]["scope_decision"] == "strict"
+    assert got[0]["severity"] == "error"
+
+
+def test_unknown_compound_is_review_warning() -> None:
+    got = lint_text(
+        "这是中性束注入器阵列。\n",
+        bad=[_bad("中性束注入", "deprecated")],
+        protected=set(),
+        file="x.md",
+        audience="external",
+        profile=None,
+    )
+    assert len(got) == 1
+    assert got[0]["scope_decision"] == "review"
+    assert got[0]["severity"] == "warning"
+
+
+def test_context_scope_can_be_disabled_for_legacy_behavior() -> None:
+    got = lint_text(
+        "这是中性束注入器阵列。\n",
+        bad=[_bad("中性束注入", "deprecated")],
+        protected=set(),
+        file="x.md",
+        audience="external",
+        profile=None,
+        context_scope=False,
+    )
+    assert got[0]["scope_decision"] == "strict"
+
+
+def test_real_corpus_nbtf_injector_is_not_strict() -> None:
+    reg = load_registry(REPO_ROOT)
+    lines = (REPO_ROOT / "terms/registry/definitions.tsv").read_text(encoding="utf-8").splitlines()
+    row = next(line for line in lines if line.startswith("nbtf\tzh\t"))
+    text = row.split("\t")[2]
+    got = lint_text(
+        text,
+        bad=reg.bad,
+        protected=reg.protected,
+        file="definitions.tsv",
+        audience="internal",
+        profile=None,
+        scope_exceptions=reg.scope_exceptions,
+    )
+    hits = [f for f in got if f["term"] == "中性束注入"]
+    assert hits, "nbtf should still surface the standalone process use"
+    assert any(f["scope_decision"] == "strict" for f in hits)
+    # The injector phrase is exempt and must not be reported at its position.
+    injector_col = text.index("中性束注入器") + 1
+    assert all(f["column"] != injector_col for f in hits)
+
+
+def test_audit_cli_reports_strict_and_review() -> None:
+    proc = subprocess.run(
+        [sys.executable, "scripts/audit_definition_terms.py", "--format", "json", "--decision", "strict"],
+        cwd=REPO_ROOT,
+        capture_output=True,
+        text=True,
+        timeout=120,
+    )
+    assert proc.returncode == 0, proc.stderr
+    data = json.loads(proc.stdout)
+    assert data["contract"] == "fusion-definition-term-audit/v1"
+    assert data["summary"]["strict"] == data["summary"]["findings"]
+    assert data["summary"]["strict"] > 0
+    assert all(f["scope_decision"] == "strict" for f in data["findings"])
+    assert all(f["line"] == f["definition_line"] for f in data["findings"])
+
+
+def test_negated_exemption_goes_to_review() -> None:
+    got = lint_text(
+        "不封闭磁面存在。\n",
+        bad=[_bad("封闭")],
+        protected=set(),
+        file="x.md",
+        audience="external",
+        profile=None,
+        scope_exceptions={"封闭": ["封闭磁面"]},
+    )
+    assert len(got) == 1
+    assert got[0]["scope_decision"] == "review"
+
+
+def test_negated_context_does_not_shield_an_earlier_hit() -> None:
+    # The prefix check must not disable the exemption for an unrelated hit.
+    got = lint_text(
+        "这是封闭实验，不封闭磁面存在。\n",
+        bad=[_bad("封闭")],
+        protected=set(),
+        file="x.md",
+        audience="external",
+        profile=None,
+        scope_exceptions={"封闭": ["封闭磁面"]},
+    )
+    assert len(got) == 2
+    assert [f["column"] for f in got] == [3, 9]
+    assert all(f["scope_decision"] == "review" for f in got)
+
+
+def test_audit_gate_counts_strict_even_when_filtered_out() -> None:
+    proc = subprocess.run(
+        [
+            sys.executable,
+            "scripts/audit_definition_terms.py",
+            "--format",
+            "json",
+            "--decision",
+            "review",
+            "--fail-on-strict",
+        ],
+        cwd=REPO_ROOT,
+        capture_output=True,
+        text=True,
+        timeout=120,
+    )
+    assert proc.returncode == 1, proc.stderr
+    data = json.loads(proc.stdout)
+    assert data["summary"]["strict"] > 0
+    assert data["summary"]["strict_total"] == data["summary"]["strict"]
+    assert data["summary"]["review"] == data["summary"]["findings"]
+
+
+def test_audit_rejects_empty_or_malformed_input(tmp_path: Path) -> None:
+    empty = tmp_path / "empty.tsv"
+    empty.write_text("", encoding="utf-8")
+    malformed = tmp_path / "bad.tsv"
+    malformed.write_text("bad\tonly-two-fields\n", encoding="utf-8")
+    for path in (empty, malformed):
+        proc = subprocess.run(
+            [sys.executable, "scripts/audit_definition_terms.py", "--definitions", str(path)],
+            cwd=REPO_ROOT,
+            capture_output=True,
+            text=True,
+            timeout=120,
+        )
+        assert proc.returncode == 2, (path, proc.stdout, proc.stderr)
+        assert "audit_definition_terms:" in proc.stderr

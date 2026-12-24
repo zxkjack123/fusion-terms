@@ -71,7 +71,9 @@ The four tables under `terms/registry/` are themselves a **graph data model**:
 | `aliases.tsv` | alias→concept edges | `alias, concept_id, lang, kind, comment` (`kind`: preferred / alias / deprecated / forbidden) |
 | `evidence.tsv` | concept→evidence edges | `concept_id, source, quote, added_by, added_at` |
 | `definitions.tsv` | definition attributes | `concept_id, lang, definition, source` |
+| `scope_exceptions.tsv` | scanner allow-context phrases | `term, allowed_context, reason` (context-scope exemption; not part of the alias graph) |
 
+- `terms/registry/scope_exceptions.tsv` — curated phrases where a forbidden/deprecated surface form is legitimate (e.g. `热流` inside `热流密度`, `封闭` inside `封闭磁面`). `pipeline/term_lint.py` exempts these, downgrades unlisted compounds to `scope_decision="review"` for human adjudication, and keeps standalone hits as `strict`.
 - `artifacts/registry_exports.json` — a one-stop export: concept and alias
   counts, `query_expansions`, `tag_rules`, `terminology_substitutions`, Vale
   accept/reject wordlists, and more. Feed it directly into a downstream

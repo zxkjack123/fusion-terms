@@ -16,19 +16,27 @@ Design notes
     - ``terms/registry`` GOOD entries (preferred / alias) shield their own
       occurrences, longest first, so ``ITER记账单位`` never fires ``记账``;
     - a bad term that is a substring of a longer GOOD term occurring at the
-      same position is not reported.
+      same position is not reported;
+    - an occurrence inside a curated allow-context phrase
+      (``terms/registry/scope_exceptions.tsv``) is exempted;
+    - an occurrence glued to an unknown neighbour character (a likely
+      compound such as 中性束注入器 or 封闭磁面) is downgraded to
+      ``scope_decision="review"`` instead of being reported as an error;
+      only a standalone occurrence is ``strict``.
 """
 
 from __future__ import annotations
 
 import json
 import re
+import unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
 
 DEFAULT_REGISTRY = "terms/registry"
 DEFAULT_SUBSTITUTIONS = "artifacts/terminology_substitutions.tsv"
 DEFAULT_PROFILES_DIR = "terms/profiles"
+DEFAULT_SCOPE_EXCEPTIONS = "scope_exceptions.tsv"
 
 TEXT_SUFFIXES = {".md", ".markdown", ".txt", ".rst"}
 
@@ -76,6 +84,7 @@ class BadTerm:
 class Registry:
     bad: list[BadTerm] = field(default_factory=list)
     protected: set[str] = field(default_factory=set)
+    scope_exceptions: dict[str, list[str]] = field(default_factory=dict)
 
 
 def _is_short_cjk(term: str) -> bool:
@@ -94,6 +103,48 @@ def _iter_tsv(path: Path) -> list[tuple[int, list[str]]]:
             continue
         rows.append((lineno, [c.strip() for c in line.split("\t")]))
     return rows
+
+
+def load_scope_exceptions(
+    root: Path,
+    registry_dir: str = DEFAULT_REGISTRY,
+    filename: str = DEFAULT_SCOPE_EXCEPTIONS,
+) -> dict[str, list[str]]:
+    """Load curated allow-context phrases keyed by the bad surface form.
+
+    Rows are ``term<TAB>allowed_context<TAB>reason``.  Blank lines and ``#``
+    comments are ignored.  A malformed row is ignored here; the registry gate
+    validates the file separately.
+    """
+    out: dict[str, list[str]] = {}
+    for _lineno, cols in _iter_tsv(root / registry_dir / filename):
+        if len(cols) < 2:
+            continue
+        term, context = cols[0], cols[1]
+        if not term or not context:
+            continue
+        contexts = out.setdefault(term, [])
+        if context not in contexts:
+            contexts.append(context)
+    return out
+
+
+def _context_needs_review(ch: str) -> bool:
+    """True when a neighbouring character makes the match a likely compound.
+
+    Whitespace, punctuation/symbols and a small set of grammatical particles
+    are safe boundaries.  Anything else (CJK content chars, ASCII letters or
+    digits) is treated as a compound/unknown context and routed to review.
+    """
+    if not ch:
+        return False
+    if ch.isspace():
+        return False
+    if unicodedata.category(ch)[0] in {"P", "S", "Z"}:
+        return False
+    if ch in "的在为是由将与及或被把对从于以等时中内上下来后前和但若则且并而也还都就才只更最很已会能可要应须需得使让令":
+        return False
+    return True
 
 
 def load_substitutions(root: Path, path: str = DEFAULT_SUBSTITUTIONS) -> list[BadTerm]:
@@ -169,6 +220,7 @@ def load_registry(root: Path, registry_dir: str = DEFAULT_REGISTRY) -> Registry:
 
     reg.bad = bad
     reg.protected = protected
+    reg.scope_exceptions = load_scope_exceptions(root, registry_dir)
     return reg
 
 
@@ -275,7 +327,19 @@ def lint_text(
     file: str,
     audience: str,
     profile: str | None,
+    scope_exceptions: dict[str, list[str]] | None = None,
+    context_scope: bool = True,
 ) -> list[dict]:
+    """Lint text; ``context_scope`` separates strict hits from review cases.
+
+    A bad term is exempted when it sits inside a curated allow-context phrase.
+    Otherwise, when ``context_scope`` is true and the match is glued to a
+    neighbouring content character (a likely compound whose sense cannot be
+    decided mechanically), it is reported with ``scope_decision="review"``
+    and warning severity.  A standalone occurrence stays ``strict`` and keeps
+    the entry's normal severity.
+    """
+    exceptions = scope_exceptions or {}
     findings: list[dict] = []
     in_fence = False
     for lineno, line in enumerate(text.splitlines(), start=1):
@@ -301,6 +365,16 @@ def lint_text(
                 if _covered(idx, end, spans):
                     start = idx + 1
                     continue
+                if _in_allowed_context(masked, idx, end, exceptions.get(term, ())):
+                    start = end
+                    continue
+                prev_ch = masked[idx - 1] if idx > 0 else ""
+                next_ch = masked[end] if end < len(masked) else ""
+                ambiguous = context_scope and (
+                    _context_needs_review(prev_ch) or _context_needs_review(next_ch)
+                )
+                decision = "review" if ambiguous else "strict"
+                severity = "warning" if ambiguous else entry.severity(audience)
                 findings.append(
                     {
                         "term": term,
@@ -309,13 +383,14 @@ def lint_text(
                         "concept_id": entry.concept_id,
                         "source": entry.source,
                         "scope": entry.scope,
+                        "scope_decision": decision,
                         "profile": profile,
                         "audience": audience,
                         "file": file,
                         "line": lineno,
                         "column": idx + 1,
                         "snippet": line.strip()[:200],
-                        "severity": entry.severity(audience),
+                        "severity": severity,
                     }
                 )
                 start = end
@@ -338,6 +413,24 @@ def _ascii_only(term: str) -> bool:
 
 def _covered(start: int, end: int, spans: list[tuple[int, int]]) -> bool:
     return any(s <= start and end <= e and (e - s) > (end - start) for s, e in spans)
+
+
+_NEGATION_CHARS = set("不非未无没")
+
+
+def _in_allowed_context(line: str, start: int, end: int, contexts: list[str] | tuple[str, ...]) -> bool:
+    for context in contexts:
+        if not context:
+            continue
+        pos = line.find(context)
+        while pos >= 0:
+            if pos <= start and end <= pos + len(context):
+                # "不封闭磁面" must not be swallowed by the 封闭磁面 exemption.
+                prefix = line[max(0, pos - 2):pos]
+                if not any(ch in _NEGATION_CHARS for ch in prefix):
+                    return True
+            pos = line.find(context, pos + 1)
+    return False
 
 
 def lint_paths(
@@ -377,6 +470,7 @@ def lint_paths(
                 file=rel,
                 audience=audience,
                 profile=profile,
+                scope_exceptions=reg.scope_exceptions,
             )
         )
     return findings

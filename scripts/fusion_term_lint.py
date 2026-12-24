@@ -101,6 +101,7 @@ def main(argv: list[str] | None = None) -> int:
             file="<stdin>",
             audience=args.audience,
             profile=args.profile,
+            scope_exceptions=reg.scope_exceptions,
         )
     else:
         missing = [str(p) for p in paths if not p.exists()]
