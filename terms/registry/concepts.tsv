@@ -1026,7 +1026,7 @@ filament	concept	等离子体丝状体	filament		active	Coherent field-aligned d
 divertor-leg	concept	偏滤器腿	divertor leg		active	Magnetic flux path from X-point to divertor target (inner/outer)	corpus
 flux-tube	concept	磁通管	flux tube		active	Tube-shaped region bounded by magnetic field lines	corpus
 connection-length	metric	连接长度	connection length		active	Field-line length from outboard midplane to divertor target	corpus
-wetted-area	metric	湿润面积	wetted area		active	Divertor target area receiving significant heat flux	corpus
+wetted-area	metric	润湿面积	wetted area		active	Divertor target area receiving significant heat flux	corpus
 # ==== Batch 51 P0: Fuel cycle ====
 fuel-cycle	concept	燃料循环	fuel cycle		active	Closed loop of fuel supply, burn, exhaust, and reprocessing in a fusion plant	corpus
 isotope-separation	concept	同位素分离	isotope separation		active	Process to separate hydrogen isotopes (H, D, T)	corpus

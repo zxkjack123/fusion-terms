@@ -4848,7 +4848,7 @@ connection length	connection-length	en	preferred
 L_c	connection-length	en	alias	symbol
 场线连接长度	connection-length	zh	alias	full zh form
 wetted area	wetted-area	en	preferred
-湿润面积	wetted-area	zh	preferred	preferred zh
+湿润面积	wetted-area	zh	deprecated	用字：应为 润湿面积（wetted 为被液体润湿）
 wetted surface area	wetted-area	en	alias	expanded form
 # ==== Batch 51 P0: Fuel cycle ====
 fuel cycle	fuel-cycle	en	preferred
@@ -4963,9 +4963,9 @@ target plate	divertor-target	en	alias	short form
 连通长度	connection-length	zh	forbidden	误译connection(连接≠连通)：正确为 连接长度
 联系长度	connection-length	zh	forbidden	误译connection(连接≠联系)：正确为 连接长度
 连线长度	connection-length	zh	forbidden	误译connection(连接≠连线)：正确为 连接长度
-润湿面积	wetted-area	zh	deprecated	语序：应为 湿润面积
-浸湿面积	wetted-area	zh	forbidden	误译wetted(湿润≠浸湿)：正确为 湿润面积
-沾湿面积	wetted-area	zh	forbidden	误译wetted(湿润≠沾湿)：正确为 湿润面积
+润湿面积	wetted-area	zh	preferred	preferred zh
+浸湿面积	wetted-area	zh	forbidden	误译wetted(湿润≠浸湿)：正确为 润湿面积
+沾湿面积	wetted-area	zh	forbidden	误译wetted(湿润≠沾湿)：正确为 润湿面积
 # ==== Batch 51F: Forbidden — Fuel cycle ====
 燃料周期	fuel-cycle	zh	forbidden	误译cycle(循环≠周期)：正确为 燃料循环
 燃料回路	fuel-cycle	zh	forbidden	误译cycle(循环≠回路)：正确为 燃料循环

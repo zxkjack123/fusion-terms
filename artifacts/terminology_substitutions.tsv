@@ -1142,7 +1142,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 汤普逊散射	汤姆逊散射	forbidden	zh	音译错(Thompson≠Thomson)：正确为 汤姆逊散射
 沉淀	沉积	forbidden	zh	误混化学义：正确为 沉积
 沙弗拉诺夫偏移	沙弗拉诺夫位移	forbidden	zh	误译shift：正确为 沙弗拉诺夫位移
-沾湿面积	湿润面积	forbidden	zh	误译wetted(湿润≠沾湿)：正确为 湿润面积
+沾湿面积	润湿面积	forbidden	zh	误译wetted(湿润≠沾湿)：正确为 润湿面积
 泊松常数	泊松比	forbidden	zh	internal:dict-improvements
 泊松系数	泊松比	deprecated	zh	internal:dict-improvements
 法拉弟旋转	法拉第旋转	forbidden	zh	误音译Faraday(法拉第≠法拉弟)：正确为 法拉第旋转
@@ -1179,7 +1179,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 测地声模式	测地声模	deprecated	zh	非标准：应为 测地声模
 测试包层模块	实验包层模块	forbidden	zh	误译test+blanket：正确为 产氚模块
 海伦娜	HELENA	forbidden	zh	AI translates code name as person name
-浸湿面积	湿润面积	forbidden	zh	误译wetted(湿润≠浸湿)：正确为 湿润面积
+浸湿面积	润湿面积	forbidden	zh	误译wetted(湿润≠浸湿)：正确为 润湿面积
 涂层侵蚀	涂层退化	deprecated	zh	非标准：应为 涂层退化
 消融前沿	烧蚀前沿	forbidden	zh	误译ablation：正确为 烧蚀前沿
 消融器	烧蚀层	forbidden	zh	误译ablator：正确为 烧蚀层
@@ -1187,8 +1187,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 涡流管	旋流管	forbidden	zh	误译swirl：正确为 旋流管
 涡电流	涡流	deprecated	zh	非标准：应为 涡流
 涡轮泵	涡轮分子泵	deprecated	zh	缺"分子"：应为 涡轮分子泵
-润湿面积	湿润面积	deprecated	zh	语序：应为 湿润面积
-润湿面积值	湿润面积	deprecated	zh	internal:dict-improvements
+润湿面积值	润湿面积	deprecated	zh	internal:dict-improvements
 液体金属偏滤器	液态金属偏滤器	forbidden	zh	误译liquid：正确为 液态金属偏滤器
 液体金属冷却剂	液态金属冷却剂	forbidden	zh	误译liquid：正确为 液态金属冷却剂
 液态金属分流器	液态金属偏滤器	forbidden	zh	误译divertor(偏滤器≠分流器)：正确为 液态金属偏滤器
@@ -1222,6 +1221,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 湍流扩散系数	湍流扩散输运	deprecated	zh	非标准：应为 湍流扩散输运
 湍流蔓延	湍流扩展	forbidden	zh	误译spreading：正确为 湍流扩展
 湍流运输	湍流输运	forbidden	zh	误译transport：正确为 湍流输运
+湿润面积	润湿面积	deprecated	zh	用字：应为 润湿面积（wetted 为被液体润湿）
 溅射产率	溅射产额	deprecated	zh	internal:dict-improvements
 溅射收率	溅射产额	forbidden	zh	误译yield(产额≠收率)：正确为 溅射产额
 溅射率	溅射产额	forbidden	zh	率暗示时间量纲：正确为 溅射产额

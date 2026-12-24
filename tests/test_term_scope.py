@@ -252,9 +252,8 @@ def test_pending_strict_items_are_exact() -> None:
         ("nbtf", "中性束注入"),
         ("pellet-ablation", "燃料弹丸"),
         ("wall-loading", "热通量"),
-        ("island-divertor", "润湿面积"),
     }
-    assert data["summary"]["strict"] == 11
+    assert data["summary"]["strict"] == 10
 
 
 def test_ascii_allowed_context_matching_is_case_insensitive() -> None:
