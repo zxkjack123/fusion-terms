@@ -4333,7 +4333,7 @@
     "separatrix density": "分界面密度",
     "separatrix electron density": "分界面密度",
     "separatrix points": "分界线点",
-    "separatrix power": "过圈功率",
+    "separatrix power": "分界面功率",
     "septum": "隔板",
     "serialization": "序列化",
     "service baseline inspection": "役前检查",
@@ -6294,11 +6294,11 @@
     },
     "P_S": {
       "concept_id": "separatrix-power",
-      "zh": "过圈功率"
+      "zh": "分界面功率"
     },
     "P_sep": {
       "concept_id": "separatrix-power",
-      "zh": "过圈功率"
+      "zh": "分界面功率"
     },
     "Pnet": {
       "concept_id": "net-electric-power",
@@ -6870,10 +6870,10 @@
     }
   },
   "metadata": {
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "pairs_en2zh": 5034,
     "pairs_en2zh_short": 458,
-    "pairs_zh2en": 3873
+    "pairs_zh2en": 3874
   },
   "schema_version": 2,
   "zh2en": {
@@ -7983,6 +7983,7 @@
     "分段磁体": "jointed magnet",
     "分界线点": "separatrix points",
     "分界面": "separatrix",
+    "分界面功率": "separatrix power",
     "分界面密度": "Separatrix Density",
     "分界面电子密度": "Separatrix Density",
     "分离因子": "separation factor",

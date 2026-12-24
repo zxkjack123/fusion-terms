@@ -17,6 +17,7 @@
 
 ### Added
 
+- registry：2026-12-24 按用户裁定将 `separatrix-power` 中文首选名由「过圈功率」改为「分界面功率」（与上位概念 `separatrix` 的「分界面」构词一致），「过圈功率」保留为别名；同批确认 `diamagnetic-stored-energy`、`estimated-loss-power`、`taudia` 三条首选名不变。定义措辞同步为「穿过分界面的功率」，公式与 P_rad 口径未变。审阅由 Kimi/Qwen/Claude 三家族完成。 #T-6764
 - registry / tooling：2026-12-24 清理规则债：明确英文 allowlist 短语名口径并补齐 807 条 hyphenated concept id（跳过 deprecated `port-plugs`）；回填 106 条中文首选词到 `allowlist_zh` 并修正空/短语 `preferred_zh` 与 deprecated 概念的门禁判定；采集器 `registry_status` 同时查询建议写法 `right` 并增加领域闸（保留全量明细，统计过滤行数）；修正 2 条定义中把过程写成 deprecated「中性束注入」的用法。审阅由 Kimi/Qwen/Claude 三家族完成，GLM 审阅失败记入裁定记录。明细见[规则债修复裁定记录](docs/notes/规则债修复裁定记录-20261224.md)。#T-6442 #T-6471 #T-6196
 - registry：2026-12-24 明确 VDS/ADS 命名分工：`atmosphere-detritiation-system` 的 preferred 保持「厂房去氚系统 / ADS」（依 ITER EBH），项目侧（tritium-cycle）沿用「通风除氚系统（VDS）」；VDS/通风除氚系统等继续保留为 alias，并在 notes 记录项目口径。明细见[命名对齐说明](docs/notes/通风除氚系统与厂房去氚系统命名对齐-20261224.md)。#T-6764
 - registry：2026-12-23 补「渗透器」上位概念 `permeator`（渗透器 / permeator，device），并将 `front-end-permeator`（前端渗透器）标注为其下位概念；复核「年均供料速率」后不并入 `fueling-rate`（项目派生指标，口径不同）。明细见[渗透器上下位补充记录](docs/notes/聚变术语补充-渗透器上下位-20261223.md)。#T-6764

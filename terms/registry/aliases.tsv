@@ -12011,7 +12011,7 @@ PL	estimated-loss-power	abbr	preferred	canonical abbr
 estimated loss power	estimated-loss-power	en	preferred	preferred en
 P_sep	separatrix-power	abbr	preferred	canonical abbr
 P_S	separatrix-power	abbr	alias	variant symbol
-过圈功率	separatrix-power	zh	preferred	preferred zh
+过圈功率	separatrix-power	zh	alias	synonym
 separatrix power	separatrix-power	en	preferred	preferred en
 TAUDIA	taudia	abbr	preferred	canonical abbr
 抗磁能量约束时间	taudia	zh	preferred	preferred zh
@@ -12463,3 +12463,4 @@ direct-internal-recycling-ratio	direct-internal-recycling-ratio	en	alias	IME tok
 tritium decay constant	decay-constant	en	alias	tritium-specific form
 渗透器	permeator	zh	preferred	preferred zh
 permeator	permeator	en	preferred	preferred en
+分界面功率	separatrix-power	zh	preferred	preferred zh

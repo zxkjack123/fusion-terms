@@ -6455,7 +6455,7 @@ diamagnetic-stored-energy	zh	由抗磁环/抗磁通量测得的等离子体总�
 diamagnetic-stored-energy	en	Plasma stored energy measured by a diamagnetic loop/diamagnetic flux, including thermal and fast-ion perpendicular energy; not the TS electron thermal energy.	corpus
 estimated-loss-power	zh	损失功率：JET/ITPA 0D 数据库 PL = P_OH + P_NBI + P_ICRH − dW/dt（不扣辐射）；EXL-50U 供方口径为扣 P_rad 的装置口径。不得当作辐射功率 P_rad。	corpus
 estimated-loss-power	en	Estimated loss power: JET/ITPA 0D database definition PL = P_OH + P_NBI + P_ICRH − dW/dt (no radiation subtraction); the EXL-50U provider definition subtracts P_rad. Not the radiated power P_rad.	corpus
-separatrix-power	zh	过最外闭合磁面的功率：P_sep = P_heat − dW/dt − P_rad（扣芯部辐射）；与 P_loss 差一项 P_rad。	corpus
+separatrix-power	zh	穿过分界面的功率：P_sep = P_heat − dW/dt − P_rad（扣芯部辐射）；与 P_loss 差一项 P_rad。	corpus
 separatrix-power	en	Power crossing the separatrix: P_sep = P_heat − dW/dt − P_rad (core radiation subtracted); differs from P_loss by P_rad.	corpus
 taudia	zh	EXL-50U 数据列名，TAUDIA = W_dia / PL（PL 为该装置口径）；与 τ_E 不是同一算式。	corpus
 taudia	en	EXL-50U data column, TAUDIA = W_dia / PL (device-specific PL definition); not the same formula as tau_E.	corpus
