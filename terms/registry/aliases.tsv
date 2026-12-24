@@ -4771,10 +4771,10 @@ brazed joint	braze-joint	en	alias	past participle
 绕组包体	winding-pack	zh	alias	body form
 # ==== Batch 51 P0: Transport / micro-instabilities ====
 gyro-Bohm scaling	gyro-bohm-scaling	en	preferred
-旋回Bohm标度	gyro-bohm-scaling	zh	preferred	preferred zh
+旋回Bohm标度	gyro-bohm-scaling	zh	forbidden	误译gyro(旋回≠回旋)：正确为 回旋玻姆标度
 gyroBohm scaling	gyro-bohm-scaling	en	alias	no-hyphen variant
 gyro-Bohm transport scaling	gyro-bohm-scaling	en	alias	expanded form
-旋回玻姆标度	gyro-bohm-scaling	zh	alias	full-Chinese transliteration
+旋回玻姆标度	gyro-bohm-scaling	zh	forbidden	误译gyro(旋回≠回旋)：正确为 回旋玻姆标度
 turbulent diffusion	turbulent-diffusion	en	preferred
 湍流扩散输运	turbulent-diffusion	zh	preferred	preferred zh (distinguishes from 湍流扩展)
 turbulent diffusivity	turbulent-diffusion	en	alias	coefficient form
@@ -4903,11 +4903,12 @@ power fall-off length	sol-width	en	alias	synonym
 target plate	divertor-target	en	alias	short form
 靶板	divertor-target	zh	alias	short zh form
 # ==== Batch 51F: Forbidden — Transport / micro-instabilities ====
-回旋Bohm标度	gyro-bohm-scaling	zh	forbidden	误译gyro(旋回≠回旋)：正确为 旋回Bohm标度
-陀螺Bohm标度	gyro-bohm-scaling	zh	forbidden	误译gyro：正确为 旋回Bohm标度
-旋回波姆标度	gyro-bohm-scaling	zh	forbidden	误音译Bohm(玻姆≠波姆)：正确为 旋回玻姆标度
-旋回玻尔姆标度	gyro-bohm-scaling	zh	forbidden	误音译Bohm(玻姆≠玻尔姆)：正确为 旋回玻姆标度
-回旋玻姆缩放	gyro-bohm-scaling	zh	forbidden	误译gyro+scaling(标度≠缩放)：正确为 旋回Bohm标度
+回旋Bohm标度	gyro-bohm-scaling	zh	alias	mixed-script variant
+回旋玻姆标度	gyro-bohm-scaling	zh	preferred	preferred zh
+陀螺Bohm标度	gyro-bohm-scaling	zh	forbidden	误译gyro：正确为 回旋玻姆标度
+旋回波姆标度	gyro-bohm-scaling	zh	forbidden	误音译Bohm(玻姆≠波姆)：正确为 回旋玻姆标度
+旋回玻尔姆标度	gyro-bohm-scaling	zh	forbidden	误音译Bohm(玻姆≠玻尔姆)：正确为 回旋玻姆标度
+回旋玻姆缩放	gyro-bohm-scaling	zh	forbidden	误译scaling(标度≠缩放)：正确为 回旋玻姆标度
 紊流扩散	turbulent-diffusion	zh	forbidden	误译turbulent(湍流≠紊流)：正确为 湍流扩散输运
 湍流弥散	turbulent-diffusion	zh	forbidden	误译diffusion(扩散≠弥散)：正确为 湍流扩散输运
 湍流扩散系数	turbulent-diffusion	zh	deprecated	非标准：应为 湍流扩散输运

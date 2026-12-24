@@ -551,8 +551,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 回收	再循环	forbidden	zh	误用废品义：等离子体壁义应为 再循环
 回收率	再循环系数	forbidden	zh	误译recycling(再循环≠回收)：正确为 再循环系数
 回收系数	再循环系数	forbidden	zh	误译recycling：正确为 再循环系数
-回旋Bohm标度	旋回Bohm标度	forbidden	zh	误译gyro(旋回≠回旋)：正确为 旋回Bohm标度
-回旋玻姆缩放	旋回Bohm标度	forbidden	zh	误译gyro+scaling(标度≠缩放)：正确为 旋回Bohm标度
+回旋玻姆缩放	回旋玻姆标度	forbidden	zh	误译scaling(标度≠缩放)：正确为 回旋玻姆标度
 回旋频	回旋频率	deprecated	zh	缺'率'字：应为 回旋频率
 回旋频率值	回旋频率	deprecated	zh	internal:dict-improvements
 回流功率	循环功率	forbidden	zh	误译recirculating：正确为 循环功率
@@ -904,8 +903,10 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 方差降低	方差缩减	forbidden	zh	误译reduction：正确为 方差缩减
 施工时间表	建造进度	forbidden	zh	误译construction+schedule：正确为 建造进度
 旅行波直接能量转换器	行波直接能量转换器	forbidden	zh	误译traveling(行波≠旅行波)：正确为 行波直接能量转换器
-旋回波姆标度	旋回Bohm标度	forbidden	zh	误音译Bohm(玻姆≠波姆)：正确为 旋回玻姆标度
-旋回玻尔姆标度	旋回Bohm标度	forbidden	zh	误音译Bohm(玻姆≠玻尔姆)：正确为 旋回玻姆标度
+旋回Bohm标度	回旋玻姆标度	forbidden	zh	误译gyro(旋回≠回旋)：正确为 回旋玻姆标度
+旋回波姆标度	回旋玻姆标度	forbidden	zh	误音译Bohm(玻姆≠波姆)：正确为 回旋玻姆标度
+旋回玻姆标度	回旋玻姆标度	forbidden	zh	误译gyro(旋回≠回旋)：正确为 回旋玻姆标度
+旋回玻尔姆标度	回旋玻姆标度	forbidden	zh	误音译Bohm(玻姆≠玻尔姆)：正确为 回旋玻姆标度
 旋转不稳定	旋转不稳定性	deprecated	zh	缺字'性'：应为 旋转不稳定性
 旋转倒置	旋转反转	forbidden	zh	误译reversal：正确为 旋转反转
 旋转动理学模拟	回旋动理学模拟	forbidden	zh	旋转=rotation, not gyro
@@ -2117,7 +2118,7 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 阿尔芬连续体	Alfvén连续谱	forbidden	zh	误译continuum：正确为 Alfvén连续谱
 阿拉拉	合理可行尽量低	forbidden	zh	误音译缩写：正确展开为 合理可行尽量低
 阿斯特拉	ASTRA	forbidden	zh	AI transliteration of code token
-陀螺Bohm标度	旋回Bohm标度	forbidden	zh	误译gyro：正确为 旋回Bohm标度
+陀螺Bohm标度	回旋玻姆标度	forbidden	zh	误译gyro：正确为 回旋玻姆标度
 陀螺动力学模拟	回旋动理学模拟	forbidden	zh	陀螺动力学=gyroscopic dynamics
 陀螺动理学	回旋动理学	forbidden	zh	误译gyro：正确为 回旋动理学
 陀螺管	回旋管	forbidden	zh	误译gyro：正确为 回旋管

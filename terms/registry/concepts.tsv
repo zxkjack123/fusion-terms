@@ -1008,7 +1008,7 @@ power-conversion-system	system	能量转换系统	power conversion system	PCS	ac
 maintenance-period	metric	维护周期	maintenance period		active	Scheduled maintenance interval for fusion plant	corpus
 gyrokinetic-simulation	method	回旋动理学模拟	gyrokinetic simulation		active	First-principles simulation of plasma micro-turbulence	corpus
 # ==== Batch 51 P0: Transport / micro-instabilities ====
-gyro-bohm-scaling	concept	旋回Bohm标度	gyro-Bohm scaling		active	Turbulent transport scaling stronger than Bohm (gyro-radius dependent)	corpus
+gyro-bohm-scaling	concept	回旋玻姆标度	gyro-Bohm scaling		active	Turbulent transport scaling stronger than Bohm (gyro-radius dependent)	corpus
 turbulent-diffusion	concept	湍流扩散输运	turbulent diffusion		active	Enhanced particle/heat diffusion due to plasma turbulence	corpus
 particle-pinch	concept	粒子箍缩	particle pinch		active	Inward convective particle transport in tokamak plasmas	corpus
 thermodiffusion	concept	热扩散	thermodiffusion		active	Temperature-gradient-driven particle flux (Soret effect in plasmas)	corpus
