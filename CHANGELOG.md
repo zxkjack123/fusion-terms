@@ -17,6 +17,7 @@
 
 ### Added
 
+- cli：`fusion-term-lint` 取得可执行权限并安装到 `~/.local/bin/fusion-term-lint`（系统 PATH 软链）；`pipeline/term_lint.py` 新增 `merge_substitutions`——每次运行从 registry 现读术语，派生 substitutions 表只补建议、不能复活已删除词（防止陈旧产物报错）；新增 2 条回归测试（陈旧 substitutions、可执行入口/异目录运行）。 #T-6196
 - terms：按用户裁决将 `gyro-bohm-scaling` 首选中文由「旋回Bohm标度」改为「回旋玻姆标度」，旧写法降为 forbidden，「回旋Bohm标度」转为 alias，定义/白名单/导出件同步。 #T-6196
 - terms：按用户裁决将 `wetted-area` 首选中文由「湿润面积」改为「润湿面积」，旧词降为 deprecated，同步 allowlist/导出件；定义 4585 采用新首选词。 #T-6196
 - definitions/scope：按四家族审阅方案处理 74 条定义严格错误——修正 22 条高共识措辞（端口塞→窗口插件、三角度→三角形变、等效剂量→当量剂量、真空容器→真空室等），`scope_exceptions.tsv` 扩到 44 条窄语境，strict 从 74 降到 11；剩余 11 条为 GB/T/IAEA 引文或领域口径挂起项。 #T-6196

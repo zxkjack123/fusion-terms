@@ -74,6 +74,31 @@ The four tables under `terms/registry/` are themselves a **graph data model**:
 | `scope_exceptions.tsv` | scanner allow-context phrases | `term, allowed_context, reason` (context-scope exemption; not part of the alias graph) |
 
 - `terms/registry/scope_exceptions.tsv` — curated phrases where a forbidden/deprecated surface form is legitimate (e.g. `热流` inside `热流密度`, `封闭` inside `封闭磁面`). `pipeline/term_lint.py` exempts these, downgrades unlisted compounds to `scope_decision="review"` for human adjudication, and keeps standalone hits as `strict`.
+
+
+### Terminology lint CLI
+
+`fusion-term-lint` is installed on `PATH` as `~/.local/bin/fusion-term-lint` →
+`/home/gw/opt/fusion-terms/scripts/fusion_term_lint.py` (the script is executable
+and resolves the repository root from its real path). Recreate the link with
+`ln -sf "$(pwd)/scripts/fusion_term_lint.py" ~/.local/bin/fusion-term-lint`.
+
+```bash
+# check a draft or a directory; JSON is the default
+fusion-term-lint --format text draft.md
+fusion-term-lint --profile pB-Fuel-Cycle --audience external draft.md
+
+# stdin is supported; exit 0=clean, 1=findings, 2=usage/IO error
+printf '端口插件是禁用词。\n' | fusion-term-lint --format json
+```
+
+Every invocation loads `terms/registry/aliases.tsv`, `concepts.tsv` and
+`scope_exceptions.tsv` fresh — there is no cache. `artifacts/terminology_substitutions.tsv`
+is advisory only: rows for terms that are no longer bad aliases in the current
+registry are ignored (it can fill a missing suggestion, but cannot resurrect a
+removed term). To refresh the derived export files, run `python -m
+pipeline.export_registry --query-expansions --tag-rules --substitutions
+--vale-substitute --translation-dict`.
 - `artifacts/registry_exports.json` — a one-stop export: concept and alias
   counts, `query_expansions`, `tag_rules`, `terminology_substitutions`, Vale
   accept/reject wordlists, and more. Feed it directly into a downstream

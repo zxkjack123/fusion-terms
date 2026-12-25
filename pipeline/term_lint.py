@@ -30,7 +30,7 @@ from __future__ import annotations
 import json
 import re
 import unicodedata
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 DEFAULT_REGISTRY = "terms/registry"
@@ -168,6 +168,29 @@ def load_substitutions(root: Path, path: str = DEFAULT_SUBSTITUTIONS) -> list[Ba
                 lang=f[3] if len(f) > 3 else "zh",
             )
         )
+    return out
+
+
+def merge_substitutions(
+    root: Path,
+    bad: list[BadTerm],
+    path: str = DEFAULT_SUBSTITUTIONS,
+) -> list[BadTerm]:
+    """Fill missing suggestions from the generated substitution table.
+
+    ``aliases.tsv`` is the source of truth for which terms are bad.  The
+    generated TSV can lag behind a registry edit, so a row whose term is no
+    longer a current bad term is ignored rather than resurrected.
+    """
+    suggestions: dict[str, str] = {}
+    for entry in load_substitutions(root, path):
+        if entry.term and entry.suggestion:
+            suggestions.setdefault(entry.term, entry.suggestion)
+    out: list[BadTerm] = []
+    for entry in bad:
+        if not entry.suggestion and entry.term in suggestions:
+            entry = replace(entry, suggestion=suggestions[entry.term])
+        out.append(entry)
     return out
 
 
@@ -453,10 +476,7 @@ def lint_paths(
     reg = load_registry(root, registry_dir)
     bad = list(reg.bad)
     if include_substitutions:
-        seen = {b.term for b in bad}
-        for b in load_substitutions(root, substitutions):
-            if b.term not in seen:
-                bad.append(b)
+        bad = merge_substitutions(root, bad, substitutions)
     protected = set(reg.protected)
 
     if profile:

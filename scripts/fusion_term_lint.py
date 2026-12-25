@@ -76,17 +76,13 @@ def main(argv: list[str] | None = None) -> int:
         from pipeline.term_lint import (  # local import
             lint_text,
             load_registry,
-            load_substitutions,
+            merge_substitutions,
         )
 
         reg = load_registry(root, args.registry_dir)
         bad = list(reg.bad)
-        seen = {b.term for b in bad}
         if not args.no_substitutions:
-            for b in load_substitutions(root, args.substitutions):
-                if b.term not in seen:
-                    bad.append(b)
-                    seen.add(b.term)
+            bad = merge_substitutions(root, bad, args.substitutions)
         protected = set(reg.protected)
         if args.profile:
             from pipeline.term_lint import load_profile

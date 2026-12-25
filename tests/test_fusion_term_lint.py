@@ -297,3 +297,47 @@ def test_short_cjk_downgraded_but_long_stays_error() -> None:
     by_term = {f["term"]: f for f in found}
     assert by_term["扰动"]["severity"] == "warning"
     assert by_term["端口插件"]["severity"] == "error"
+
+
+def test_stale_substitution_row_does_not_resurrect_removed_alias(tmp_path: Path) -> None:
+    """The generated substitutions TSV must never outvote the current registry."""
+    from pipeline.term_lint import load_registry, merge_substitutions
+
+    reg_dir = tmp_path / "terms" / "registry"
+    reg_dir.mkdir(parents=True)
+    (tmp_path / "terms").mkdir(exist_ok=True)
+    (tmp_path / "artifacts").mkdir(exist_ok=True)
+    (reg_dir / "concepts.tsv").write_text(
+        "iter\tdevice\t\tITER\tITER\tactive\t\t\n",
+        encoding="utf-8",
+    )
+    (reg_dir / "aliases.tsv").write_text(
+        "ITER\titer\tabbr\tpreferred\n",
+        encoding="utf-8",
+    )
+    (tmp_path / "artifacts" / "terminology_substitutions.tsv").write_text(
+        "# alias\tpreferred\tstatus\tlang\tnote\n"
+        "端口插件\t窗口插件\tforbidden\tzh\tstale row\n",
+        encoding="utf-8",
+    )
+    reg = load_registry(tmp_path)
+    merged = merge_substitutions(tmp_path, list(reg.bad))
+    assert [b.term for b in merged] == []
+    assert all(b.term != "端口插件" for b in merged)
+
+
+def test_script_is_executable_and_runs_from_another_cwd(tmp_path: Path) -> None:
+    assert SCRIPT.stat().st_mode & 0o111
+    sample = tmp_path / "sample.md"
+    sample.write_text("端口插件是禁用词。\n", encoding="utf-8")
+    proc = subprocess.run(
+        [str(SCRIPT), "--format", "json", str(sample)],
+        cwd=tmp_path,
+        capture_output=True,
+        text=True,
+        timeout=120,
+    )
+    assert proc.returncode == 1, proc.stderr
+    data = json.loads(proc.stdout)
+    assert data["count"] == 1
+    assert data["findings"][0]["term"] == "端口插件"
