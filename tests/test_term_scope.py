@@ -102,11 +102,10 @@ def test_real_corpus_nbtf_injector_is_not_strict() -> None:
         scope_exceptions=reg.scope_exceptions,
     )
     hits = [f for f in got if f["term"] == "中性束注入"]
-    assert hits, "nbtf should still surface the standalone process use"
-    assert any(f["scope_decision"] == "strict" for f in hits)
-    # The injector phrase is exempt and must not be reported at its position.
-    injector_col = text.index("中性束注入器") + 1
-    assert all(f["column"] != injector_col for f in hits)
+    # The process use was normalized to 中性粒子束注入; the device phrase
+    # 中性束注入器 stays in the text and is covered by its allow-context.
+    assert "中性束注入器" in text
+    assert hits == []
 
 
 def test_audit_cli_reports_strict_and_review() -> None:
@@ -242,18 +241,14 @@ def test_pending_strict_items_are_exact() -> None:
     data = json.loads(proc.stdout)
     pending = {(f["concept_id"], f["term"]) for f in data["findings"]}
     assert pending == {
-        ("current-drive", "中性束注入"),
         ("pedestal-physics", "输运屏障"),
         ("radiated-power", "同步加速器辐射"),
         ("helias", "磁流体动力学"),
-        ("neutral-beam-current-drive", "中性束注入"),
-        ("beam-emission-spectroscopy", "中性束注入"),
         ("laser-plasma-interaction", "参量不稳定性"),
-        ("nbtf", "中性束注入"),
         ("pellet-ablation", "燃料弹丸"),
         ("wall-loading", "热通量"),
     }
-    assert data["summary"]["strict"] == 10
+    assert data["summary"]["strict"] == 6
 
 
 def test_ascii_allowed_context_matching_is_case_insensitive() -> None:

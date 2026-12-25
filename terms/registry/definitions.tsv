@@ -1016,7 +1016,7 @@ anomalous-diffusion	zh	等离子体中由非经典输运引起的等离子体粒
 anomalous-electron-thermal-conduction	zh	与等离子体中经典输运理论相比，在实验中测量到更大电子热传导损失的现象。参见反常输运(2.1.17)。	GB/T-4960.9
 anomalous-transport	zh	与等离子体中经典输运理论相比，在实验中测量到更大输运损失的现象。	GB/T-4960.9
 aspect-ratio	zh	环形等离子体的大半径与小半径之比。参见等离子体几何位形(2.1.220)。	GB/T-4960.9
-auxiliary-heating-additional-heating	zh	除等离子体自身效应加热之外的附加加热，主要包括中性束注入和射频波加热等。	GB/T-4960.9
+auxiliary-heating-additional-heating	zh	除等离子体自身效应加热之外的附加加热，主要包括中性粒子束注入和射频波加热等。	GB/T-4960.9
 ballooning-instability	zh	环形等离子体中，由压强梯度在环外侧驱动的局部磁流体动力学不稳定性。	GB/T-4960.9
 banana-orbit	zh	环形等离子体中，磁场中的俘获粒子导向中心的一种常见运行轨迹，因其形似香蕉而得名。	GB/T-4960.9
 bernstein-mode	zh	在高温等离子体中垂直于磁场传播的准静电性质的波动模式。	GB/T-4960.9
@@ -1039,7 +1039,7 @@ h-factor	zh	等离子体高约束模式与低约束模式的约束时间之比�
 confinement-time	zh	表征能量(或粒子)从等离子体中损失的特征时间。 注：处于热平衡态的等离子体中，能量约束时间被定义为总储能与总加热功率之比。	GB/T-4960.9
 controlled-thermonuclear-fusion	zh	在一个有限的空间内将很轻的原子核加热到极高温度，使其在受控条件下进行聚变反应的过程。	GB/T-4960.9
 core-confinement	zh	靠近等离子体中心的高温、高密度区域的能量和粒子约束。	GB/T-4960.9
-current-drive	zh	由外部注入动量(例如，用射频波或中性束注入)驱动等离子体电流的过程。可帮助实现托卡马克 (2.1.284) 稳态运行，并应用于优化等离子体位形以控制不稳定性和改善等离子体约束。	GB/T-4960.9
+current-drive	zh	由外部注入动量(例如，用射频波或中性粒子束注入)驱动等离子体电流的过程。可帮助实现托卡马克 (2.1.284) 稳态运行，并应用于优化等离子体位形以控制不稳定性和改善等离子体约束。	GB/T-4960.9
 cusped-geometry	zh	磁力线处处凸向位形中心的磁场位形。这种位形有利于稳定磁流体不稳定性。	GB/T-4960.9
 cyclotron-frequency	zh	在磁场中，带电粒子在洛伦兹力作用下围绕磁力线做回旋运动的固有频率，其大小与带电粒子的质量及磁场的强度有关。	GB/T-4960.9
 cyclotron-instability	zh	在均匀的各向异性等离子体中，由于粒子的回旋运动同与等离子体振荡相联系的静电波之间的耦合激发的静电微观不稳定性。	GB/T-4960.9
@@ -1384,7 +1384,7 @@ nbti-alloy-superconductor	zh	用铌钛合金制成的柔性超导体，适合在
 negative-ion-neutral-injector	zh	由负离子源提供的中性束注入器。	GB/T-4960.9
 negative-ion-source	zh	产生负离子的离子源。	GB/T-4960.9
 neutral-beam	zh	中性粒子束 neutral particle beam;NPB 由离子源引出的快离子束经过中性化后形成的高能中性粒子束。	GB/T-4960.9
-neutral-beam-current-drive	zh	使用高能中性束注入而产生的非感应电流驱动。	GB/T-4960.9
+neutral-beam-current-drive	zh	使用高能中性粒子束注入而产生的非感应电流驱动。	GB/T-4960.9
 neutral-beam-injection	zh	将能量足够高的中性粒子束注入装置的约束区域，这些注入的高能中性粒子由于被电离和电荷交换而被俘获，然后再与本底离子和电子碰撞把能量交给这些电子和离子，使这些粒子获得能量，加热等离子体。	GB/T-4960.9
 neutron-wall-loading	zh	进入包围等离子体的第一物理边界的聚变中子所携带的能量通量。	GB/T-4960.9
 ohmic-heating	zh	焦耳加热 Joule heating 电流流过电阻不等于零的等离子体，由于焦耳效应而加热等离子体的方法。等离子体电阻率随着等离子体电子温度升高而很快降低，欧姆加热效率也变得很小，因此只用欧姆加热不能将等离子体加热到很高的温度。	GB/T-4960.9
@@ -1443,7 +1443,7 @@ vapour-phase-catalytic-exchange	zh	水蒸气与装填在垂直柱体中的催化
 vertical-stability-control	zh	垂直位置控制 vertical position control 截面拉长的等离子体在垂直方向上是不稳定的，如果等离子体开始运动，用等离子体位置传感器信号反馈控制产生水平磁场的极向场线圈电流或者是通过靠近等离子体的无源导体感应的涡流产生的水平磁场就可以抑制等离子体的运动。	GB/T-4960.9
 wall-etch	zh	真空室第一壁遭到等离子体中高能粒子轰击而受到的损伤。	GB/T-4960.9
 yin-yang-coil	zh	由两个独立的跑道型线圈弯成C型后交错地合在一起构成的，能够产生类似于网球缝线型线圈产生的极小B位形的线圈。其优点是：所产生磁场的磁镜要比网球缝线型线圈产生的更大，而且可变，消耗功率很小，装置有较大灵活性。	GB/T-4960.9
-beam-emission-spectroscopy	zh	使用低能中性束注入等离子体产生的发射光谱对等离子体进行诊断的技术。	GB/T-4960.9
+beam-emission-spectroscopy	zh	使用低能中性粒子束注入等离子体产生的发射光谱对等离子体进行诊断的技术。	GB/T-4960.9
 bolometer	zh	利用广谱辐射探测器来测量全波长区域总电磁辐射能量的仪器，也称为辐射量热计。	GB/T-4960.9
 brewster-angle	zh	电介质的极化角，它等于平行于入射平面的偏振波完全透射(不反射)时的入射角。因此，以这个角入射的非偏振波被分解为部分偏振的透射分量和完全偏振的反射分量。	GB/T-4960.9
 charge-coupled-device	zh	利用电荷耦合探测光的传感器件。	GB/T-4960.9
@@ -4833,7 +4833,7 @@ natural-source	zh	见 源。	translated:IAEA-safety-glossary
 natural-uranium	zh	见 铀。	translated:IAEA-safety-glossary
 naturally-occurring-radioactive-material	zh	除天然放射性核素外不含显著数量其他放射性核素的放射性物质。「显著数量」的确切定义属于监管决定。其天然放射性核素的活度浓度已因某种过程而改变的物质，纳入天然放射性物质（NORM）之列。除非明确指涉各种不同的物质，天然放射性物质或 NORM 应使用单数形式。	translated:IAEA-safety-glossary
 naturally-occurring-radionuclides	zh	见 天然来源放射性核素。	translated:IAEA-safety-glossary
-nbtf	zh	在位于意大利帕多瓦（Padua）的 Consorzio RFX 中性束测试设施（NBTF）中，ITER 中性束注入将在投入运行之前，在两个试验台上进行测试：SPIDER（一个 ITER-尺度的负离子源）和 MITICA（一台全尺寸的 ITER 中性束注入器）。参见该 ITER 网页。	translated:ITER-glossary
+nbtf	zh	在位于意大利帕多瓦（Padua）的 Consorzio RFX 中性束测试设施（NBTF）中，ITER 中性粒子束注入将在投入运行之前，在两个试验台上进行测试：SPIDER（一个 ITER-尺度的负离子源）和 MITICA（一台全尺寸的 ITER 中性束注入器）。参见该 ITER 网页。	translated:ITER-glossary
 nbti-conductor	zh	铌钛超导导体，指由铌钛化合物制成的柔性超导体，适用于在 4.5 K 的氦冷却剂条件下使用至 10T。	translated:ITER-glossary
 near-field	zh	处置设施中与废物包邻近或与之相接触的开挖区域，包括填充或密封材料，以及其特性已经或可能因该处置设施或其内容物而改变的主体介质／岩石的相应部分。另见远场。	translated:IAEA-safety-glossary
 near-miss	zh	本可能由一系列实际发生的事件连锁导致、但因当时的条件而未发生的潜在重要事件。另见事件、意外事件和安全。	translated:IAEA-safety-glossary
