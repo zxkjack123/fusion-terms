@@ -120,3 +120,37 @@ mhd pressure drop	liquid-metal MHD pressure drop	英文定义中的固定技术�
 供电	或由备用交流电源供电的母线所损失的可用交流电	供电动词/通用电源义，非 power-supply 系统名
 供电	把超导磁体回路与其供电电源和低温供给连接起来的系统	供电动词/通用电源义，非 power-supply 系统名
 供电	经逆变器由厂内蓄电池供电的母线	供电动词/通用电源义，非 power-supply 系统名
+封闭	2. 通常指容纳核燃料芯块并提供裂变过程中产生的放射性核素包容（封闭手段）的材料管	closed/封闭动词义或 IAEA 术语对照，非约束
+封闭	「稳定碘预防」「甲状腺阻断」或「碘封闭」等术语有时被用来描述同一概念	closed/封闭动词义或 IAEA 术语对照，非约束
+封闭	使与壁相交的磁力线(开放力线)和不与壁相交的封闭磁力线(封闭线)分开的边界	closed/封闭动词义或 IAEA 术语对照，非约束
+封闭	围绕被测电流形成封闭的环	closed/封闭动词义或 IAEA 术语对照，非约束
+封闭	带挡板与穹顶将打击点封闭以提升中性气体压缩与抽气效率的偏滤器位形	closed/封闭动词义或 IAEA 术语对照，非约束
+封闭	而与「封闭系统」（confinement system）和「封闭」（confinement）不同	closed/封闭动词义或 IAEA 术语对照，非约束
+封闭	通过线圈端部测得的感应电压与流过封闭环的电流的变化率成正比	closed/封闭动词义或 IAEA 术语对照，非约束
+碰撞频率	其有效库仑碰撞频率等于或大于极向渡越频率	collision frequency 物理量，非碰撞率
+碰撞频率	碰撞频率低的俘获粒子区(香蕉区)和两者之间的过渡区	collision frequency 物理量，非碰撞率
+碰撞频率	磁泵抽运的频率远低于离子碰撞频率	collision frequency 物理量，非碰撞率
+碰撞频率	等离子体依照带电粒子碰撞频率分为碰撞频率高的流体区	collision frequency 物理量，非碰撞率
+碰撞频率	输运系数与碰撞频率无关	collision frequency 物理量，非碰撞率
+腐蚀	BWR一回路加氢以抑制辐解氧并降低结构材料应力腐蚀的水化学	corrosion 材料腐蚀义，非 plasma erosion
+腐蚀	为补偿运行期腐蚀造成的材料损失而在结构设计中额外增加的壁厚	corrosion 材料腐蚀义，非 plasma erosion
+腐蚀	在金属表面形成小孔坑的局部腐蚀	corrosion 材料腐蚀义，非 plasma erosion
+腐蚀	流动加速腐蚀是高温高速水流导致保护氧化膜加速溶解的腐蚀机制	corrosion 材料腐蚀义，非 plasma erosion
+腐蚀	用以在化学反应性条件下提供保护（例如在铁素体材料上包覆以防腐蚀）	corrosion 材料腐蚀义，非 plasma erosion
+腐蚀	腐蚀释放的金属离子在冷却剂回路中被中子通量活化后产生的放射性核素	corrosion 材料腐蚀义，非 plasma erosion
+转化	(d) 用于生成六氟化铀 (UF6) 的转化设施	conversion 转化义，非嬗变
+转化	以静电减速将带电聚变产物动能直接转化为电能的装置	conversion 转化义，非嬗变
+转化	将废材料转化为新产品的过程	conversion 转化义，非嬗变
+转化	转化设施	conversion 转化义，非嬗变
+转化	通过汽轮发电机组将包层热量转化为电能	conversion 转化义，非嬗变
+转化	通过电荷交换将加速离子转化为中性粒子	conversion 转化义，非嬗变
+流量	TEP_FCU 出口直接旁路回 SDS 的流量占比（无量纲）	flow rate 流量义，非 mass flow 专用
+流量	冷却剂流量下降的事故情景	flow rate 流量义，非 mass flow 专用
+流量	吸收瞬态流量或成分波动以维持稳定运行的存储区域	flow rate 流量义，非 mass flow 专用
+流量	流量分配是冷却剂流量在并联通道或支路之间的分配	flow rate 流量义，非 mass flow 专用
+流量	流量控制或其他技术目的并作为堆芯要素处理的工具	flow rate 流量义，非 mass flow 专用
+流量	温度或流体流量的变化	flow rate 流量义，非 mass flow 专用
+热通量	热通量工程分析工具包（Heat flux Engineering Analysis Toolkit）	HEAT 工具包专名，非 heat-flux 误用
+通过粒子	通过粒子漂移轨道	动词「通过」+粒子漂移轨道，非 passing particle
+环形磁场	环形磁场系统中捕获粒子效应	环形（环状位形）磁约束系统，非环向磁场
+靴带电流	亦称靴带电流	GB/T 2.1.27 旧称说明，非误用

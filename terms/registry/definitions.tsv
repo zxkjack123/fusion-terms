@@ -1053,21 +1053,21 @@ debye-length	zh	德拜球半径 Debye sphere radius 一个电子受到一个给�
 degenerate-configuration	zh	由简并磁力线形成的闭合磁位形，即磁力线在绕位形有限次数之后本身正好闭合的位形。	GB/T-4960.9
 density-limit	zh	稳定运行的磁约束装置中等离子体所能达到的最高密度。	GB/T-4960.9
 dd-reaction	zh	D-D反应 氘核间的聚变反应。反应式为： D + D → n + ³He D + D → p + T 等概率地生成氦核/中子、氚/质子的同时释放能量。	GB/T-4960.9
-d-he3-reaction	zh	氘与氦之间发生的受控聚变反应，反应式为： D + ³He → p + ⁴He + 18.4 MeV 注：因燃料没有放射性，且不直接产生中子，这种反应比氘-氚反应更具有安全和环保的优点。但聚变条件更高。	GB/T-4960.9
+d-he3-reaction	zh	氘与氦之间发生的受控聚变反应，反应式为： D + ³He → p + ⁴He + 18.4 MeV 注：因燃料没有放射性，且不直接产生中子，这种反应比D-T反应更具有安全和环保的优点。但聚变条件更高。	GB/T-4960.9
 deuterium-tritium-plasma	zh	由氘和氚混合物形成的等离子体。	GB/T-4960.9
 dt-reaction	zh	目前最有希望实现聚变能应用的反应： D + T → n + ⁴He + 17.6 MeV 又称D-T反应(D-T reaction)或氘-氚燃烧(D-T burn)。	GB/T-4960.9
 diamagnetic-effect	zh	逆磁电流产生的磁场与原来的磁场方向相反，使通过等离子体的磁场强度减弱的效应。	GB/T-4960.9
 diamagnetic-plasma	zh	当磁通量穿过等离子体时，由于产生的感应电流形成一个反方向的磁通量，而使等离子体的磁通量减少。	GB/T-4960.9
 dispersion-relation	zh	等离子体波动或不稳定性的频率和波矢量之间的关系。	GB/T-4960.9
 displacement-of-plasma	zh	等离子体偏离宏观平衡位置的移动。	GB/T-4960.9
-disruption	zh	等离子体的温度陡然下降并使等离子体放电在短时间出现瞬间淬灭的现象，它导致放电中断并严重损坏核聚变装置。也称为等离子体破裂(plasma disruption)。	GB/T-4960.9
+disruption	zh	等离子体的温度陡然下降并使等离子体放电在短时间出现瞬间猝灭的现象，它导致放电中断并严重损坏核聚变装置。也称为等离子体破裂(plasma disruption)。	GB/T-4960.9
 disruptive-instability	zh	托卡马克(2.1.284)装置等离子体中最常见的宏观不稳定性。主要特征是：磁通量突变，电流通道迅速(几十微秒内)膨胀，等离子体环显著地向环内侧移动，等离子体环电压波形图上出现负尖脉冲，同时等离子体电流波形图上出现正尖脉冲，能量和粒子输运增强(温度、密度、杂质浓度分布发生突变，软X射线信号也发生相应变化)。破裂不稳定性依其特征可分为内破裂和外破裂。内破裂主要表现为由 等离子体中心区软X射线发射强度波形图上的锯齿振荡，可用 m = 1 的撕裂模不稳定性来解释。外破裂又依其电压波形图上负尖脉冲幅值大小分为大破裂和小破裂。破裂不稳定性的发生不仅限制其等离子体参数的进一步提高，约束性能变坏，甚至引起等离子体电流突然中断。	GB/T-4960.9
 dissociative-recombination	zh	电子同正的分子离子相结合，随之是分子离解的过程。所形成的原子带走过剩能量。如： H ₂ ⁺ + e → H ₂ * → H + H	GB/T-4960.9
 divertor-physics	zh	与偏滤器有关的物理问题。	GB/T-4960.9
 double-null-equilibrium	zh	有两个极向磁场零点存在的等离子体平衡位形。	GB/T-4960.9
 drift-cyclotron-resonance-instability	zh	在绝热不变性遭到破坏的某个频率范围内(包括粒子回旋频率)的静电漂移不稳定性。当横向漂移波和离子回旋运动发生共振时，这种不稳定性具有最高的增长速率。	GB/T-4960.9
 drift-dissipative-instability	zh	一组类似于无碰撞漂移不稳定性的静电不稳定性，但其增长率同碰撞有关，而不是同共振粒子有关。	GB/T-4960.9
-drift-instability	zh	由垂直于磁场方向的空间密度梯度或温度梯度引起的等离子体逆磁漂移所形成的一类微观不稳定性。又称为普适不稳定性。	GB/T-4960.9
+drift-instability	zh	由垂直于磁场方向的空间密度梯度或温度梯度引起的等离子体抗磁漂移所形成的一类微观不稳定性。又称为普适不稳定性。	GB/T-4960.9
 drift-kinetic-theory	zh	描述粒子导向中心分布函数的动理学理论。	GB/T-4960.9
 drift-orbits	zh	在横向电场和非均匀磁场中带电粒子的运动轨道。	GB/T-4960.9
 drift-surface	zh	根据绝热不变性定律，粒子导向中心被限制在某个面上运动。	GB/T-4960.9
@@ -1189,7 +1189,7 @@ multipole-geometry-configuration	zh	由固定在支架上或漂浮于环中的�
 negative-mass-instability	zh	由磁场不均匀性引起的静电微观不稳定性。如果粒子的角向运动中馈入能量，其轨道直径和旋转周期都增大。因此，正角向方向的力，使粒子产生相位滞后和角向聚束。粒子的行为，好像它们具有负的质量一样，在外力的相反方向上产生位移。	GB/T-4960.9
 neoclassical-tearing-mode	zh	由撕裂模产生的磁岛扰动使自举电流发生改变，这进一步放大磁岛并使约束变坏，甚至导致破裂。	GB/T-4960.9
 neo-classical-theory	zh	加入环形效应修正的经典碰撞等离子体输运理论。	GB/T-4960.9
-neoclassical-transport	zh	在环形磁约束系统中，考虑了等离子体环效应的经典输运理论。由于环效应的存在，等离子体依照带电粒子碰撞频率分为碰撞频率高的流体区、碰撞频率低的俘获粒子区(香蕉区)和两者之间的过渡区，即平台区。新经典理论确定输运系数时，考虑到磁场的环形位形并包括库仑碰撞效应，输运系数一般是对磁面平均后的等效输运系数。	GB/T-4960.9
+neoclassical-transport	zh	在环形磁约束系统中，考虑了等离子体环效应的经典输运理论。由于环效应的存在，等离子体依照带电粒子碰撞频率分为碰撞频率高的流体区、碰撞频率低的俘获粒子区(香蕉区)和两者之间的过渡区，即坪区。新经典理论确定输运系数时，考虑到磁场的环形位形并包括库仑碰撞效应，输运系数一般是对磁面平均后的等效输运系数。	GB/T-4960.9
 neutral-drag-instability	zh	由下述原因产生的静电宏观不稳定性：运动着的等离子体，与周围的中性气体之间的摩擦，使作用在离子和电子上的拖曳力有所不同。这种差异又导致电荷分离。它产生的横向电场，使等离子体横越磁场偏转。	GB/T-4960.9
 neutralized-plasma	zh	没有净电荷的等离子体。	GB/T-4960.9
 non-circular-cross-section	zh	垂直高度比水平宽度大的等离子体截面。	GB/T-4960.9
@@ -1232,15 +1232,15 @@ plateau-regime	zh	等离子体碰撞的一个区间，其有效库仑碰撞频�
 poloidal-beta-beta-poloidal	zh	等离子体极向比压值 (β_p) 是等离子体压强与极向磁压强之比。通常作为电流对等离子体约束能力的量度。	GB/T-4960.9
 poloidal-direction	zh	在等离子体横截面上环绕磁轴的方向。	GB/T-4960.9
 poloidal-field	zh	由环向电流产生的沿极向方向的磁场。主要用于等离子体的平衡和约束。	GB/T-4960.9
-power-threshold	zh	通常指发生低约束模到高约束模(L-H)转换所需要的最低加热功率值。	GB/T-4960.9
-profile	zh	等离子体参数在横截面上随磁通量面的变化。	GB/T-4960.9
+power-threshold	zh	通常指发生低约束模到高约束模(L-H)转换所需要的最低加热功率。	GB/T-4960.9
+profile	zh	等离子体参数在横截面上随磁面的变化。	GB/T-4960.9
 project-sherwood	zh	20世纪50年代和60年代期间美国受控聚变规划。	GB/T-4960.9
 pseudosonic-waves	zh	离子和电子位移速度几乎相等时的低频离子波其相速度与频率无关，即没有色散。这些波类似于普通介质中的声波，但不同的是，非中性化形成的空间电荷电场会使离子和电子的集体运动之间产生耦合。	GB/T-4960.9
 q-limit	zh	q 极限 保证托卡马克(2.1.284)稳定运行所需要的边界安全因子的最低值。在托卡马克中，这个值通常大于2。	GB/T-4960.9
 radiated-power	zh	等离子体中通过多种机制辐射出的功率，包括线辐射、轫致辐射和同步辐射等。	GB/T-4960.9
 radio-frequency-wave	zh	RF波 频率范围主要在 20MHzsim 200GHz 之间的电磁波。射频波常用于提供等离子体辅助加热和电流驱动。参见射频加热(2.2.118)。	GB/T-4960.9
-ramp-down-time	zh	停止等离子体并熄火所需的时间，包括等离子电流的减小和随后的等离子体温度降低。	GB/T-4960.9
-ramp-up-time	zh	启动等离子体并加热到点火温度所需的时间。包括等离子体温度的升高和随后的等离子电流增大。	GB/T-4960.9
+ramp-down-time	zh	停止等离子体并熄火所需的时间，包括等离子体电流的减小和随后的等离子体温度降低。	GB/T-4960.9
+ramp-up-time	zh	启动等离子体并加热到点火温度所需的时间。包括等离子体温度的升高和随后的等离子体电流增大。	GB/T-4960.9
 recombination-coefficient	zh	单位体积中正离子与电子或负离子的复合率除以正离子密度和电子(或负离子)密度之积。	GB/T-4960.9
 recombination-radiation	zh	离子与电子复合时产生的辐射。	GB/T-4960.9
 recycling	zh	等离子体中逃逸出来的粒子会进入面向等离子体的材料，并再次放出，返回等离子体的过程。	GB/T-4960.9
@@ -1282,7 +1282,7 @@ transport-matrix-coefficient	zh	描述等离子体各种输运过程的系数。
 transport-scaling	zh	用经验的或理论的方法将输运系数表示成若干等离子体参数的函数。	GB/T-4960.9
 trapped-particle	zh	环形磁约束装置中，由于能量和磁矩守恒，不能沿环向通行，被限制在一定的区域内往返运动的粒子。	GB/T-4960.9
 trapped-particle-instability	zh	在环形位形中，由俘获粒子效应引起的不稳定性。	GB/T-4960.9
-plasma-triangularity	zh	等离子体截面的三角变形程度的一种量度。参见等离子体几何位形(2.1.220)。	GB/T-4960.9
+plasma-triangularity	zh	等离子体截面的三角形变程度的一种量度。参见等离子体几何位形(2.1.220)。	GB/T-4960.9
 triple-alpha-process	zh	将3个氦核(阿尔法粒子)结合成一个碳核的聚变反应。	GB/T-4960.9
 troyon-limit	zh	参见 β 极限(2.1.24)。	GB/T-4960.9
 turbulent-heating	zh	通过湍流效应使将粒子的定向有序运动能量转换成无规运动的热能，而使等离子体加热的方法。其能量转换过程是由于激发各种微观不稳定性所致，湍流加热过程很快，但也可能引起粒子和能量的反常损失。	GB/T-4960.9
@@ -1307,7 +1307,7 @@ beamlines	zh	特指一段位于中性束源与等离子体圆环面间的输运�
 bitter-coil	zh	以发明人比特命名的，能建立强磁场的一种特殊结构的线圈。由匝间相间以绝缘材料的铜板经一开缝串联而构成一线圈绕组。线圈材料为常规铜合金，线圈有水冷及液氮冷却等形式。通常也称为比特板线圈。	GB/T-4960.9
 boronization	zh	把含硼的化合物升华、沉积到真空室内表面以帮助降低杂质辐射的技术。参见辉光放电清洗(2.2.47)。	GB/T-4960.9
 bumper-limiters	zh	在托卡马克中，为了避免真空室内表面直接暴露于等离子体的部分受到等离子体带电粒子的轰击，而在无第一壁材料的部分空间设置的缓冲孔栏(如石墨块)。	GB/T-4960.9
-bumpy-torus	zh	美国国家航空和航天局刘易斯的波纹环有12个超导线圈环向排列在大型真空容器中。目的是要在闭合磁场几何形态中将强电场加于等离子体，使得稳态等离子体加热和约束最佳化。	GB/T-4960.9
+bumpy-torus	zh	美国国家航空和航天局刘易斯的波纹环有12个超导线圈环向排列在大型真空室中。目的是要在闭合磁场几何形态中将强电场加于等离子体，使得稳态等离子体加热和约束最佳化。	GB/T-4960.9
 bundle-divertor	zh	环向、纵向或束偏滤器，它引出一束抽出环向通量从而在环向场内形成分界面。	GB/T-4960.9
 carbon-fiber-composite	zh	由择优取向的碳纤维及沉积的碳组成的合成材料，以提高耐热及机械强度。	GB/T-4960.9
 central-solenoid	zh	位于离托卡马克装置中轴线最近的极向线圈。用于产生并维持等离子体电流的部件、加热并控制等离子体形状。	GB/T-4960.9
@@ -1351,7 +1351,7 @@ halo-current	zh	在垂直位移事件期间，等离子体与真空室壁接触�
 hard-core-pinch-device	zh	早期的聚变研究装置，其中间插有一根固态回流导体。放电发生在导体四周的环形区中。	GB/T-4960.9
 helias	zh	先进的螺旋仿星器其英文全称为helical advanced stellarator,具有变形的非平面环向场线圈的仿星器位形,不用连续的螺旋线圈或者类托卡马克的极向场。Helias是电站最有希望的仿星器概念,它具有模块式工程设计和最佳等离子体,以及磁流体力学和磁场特性。Wendelstein VI-X装置是基于5个场周期的先进的螺旋仿星器位形。	GB/T-4960.9
 helicity-injection	zh	把螺旋磁波传入到等离子体的方法。用以产生驱动电流，对维持环形和球形装置有潜在的价值。环向等离子体的螺旋量是与环向和极向磁场的链合有关的，并且在放电过程中近似地守恒。如果可以注入外加的螺旋量，那么等离子体电流可以维持，甚至提高。	GB/T-4960.9
-helicity-injection-current-drive	zh	利用螺旋注入非感应电流驱动技术。	GB/T-4960.9
+helicity-injection-current-drive	zh	利用螺旋度注入非感应电流驱动技术。	GB/T-4960.9
 heliotron	zh	该仿星器位形中螺旋线圈用于约束等离子体，同时有一对PF线圈提供垂直场。TF线圈有时也用于控制磁面特性。	GB/T-4960.9
 high-field-ecrh-launch	zh	电子回旋共振微波从等离子体大环的内侧(强环场侧)发射，可用于加热较高密度等离子体。	GB/T-4960.9
 high-heat-flux	zh	由等离子体传导或辐射出的功率负载大于 0.5MW / m^2 。	GB/T-4960.9
@@ -1361,14 +1361,14 @@ inductively-driven-plasmas	zh	在托卡马克等离子体放电中，根据变�
 in-vessel-component	zh	直接安装于托卡马克真空室内的部件，如包层、偏滤器、部分加料系统、内部抽气系统、诊断传感器等。	GB/T-4960.9
 iron-core-transformer	zh	磁路部件用硅钢片制作的变压器。在托卡马克中铁芯使欧姆线圈与等离子体成为紧耦合的原边绕组和副边绕组，漏磁通明显减少，因而大大减少了欧姆线圈的安匝数及其供电电源的功率。	GB/T-4960.9
 joffe-s-bar	zh	在早期的聚变实验装置上，为了克服磁流体不稳定性，苏联科学家约飞提出的用固体载流导体置于装置外侧，形成会切形磁场的载流棒。	GB/T-4960.9
-l-h-threshold-power	zh	在等离子体加热过程中，为了克服传导损耗，需要采用一定功率的外部加热来建立H模内部输运屏障，将等离子体芯部置于一个更好的能量约束模式中，为产生这种约束模式转换所要求的外部加热的功率称为L-H转换阀值功率。	GB/T-4960.9
+l-h-threshold-power	zh	在等离子体加热过程中，为了克服传导损耗，需要采用一定功率的外部加热来建立H模内输运垒，将等离子体芯部置于一个更好的能量约束模式中，为产生这种约束模式转换所要求的外部加热的功率称为L-H转换阀值功率。	GB/T-4960.9
 limiter	zh	孔栏 安装在托卡马克真空室内用于限制等离子体边界的部件。多数装置采用极向布置，同时也有环向布置。	GB/T-4960.9
 limiter-system	zh	限制器及其操控机构的组合体。	GB/T-4960.9
 linear-pinch	zh	在开端位形中等离子体的箍缩，特点是等离子体电流为轴向，而电流产生的磁场方向为角向，箍缩为径向。又称 Z -箍缩。	GB/T-4960.9
 lining	zh	置于聚变装置的真空室内的金属护套(壳)。	GB/T-4960.9
 lip-seal	zh	在聚变装置中，采用的一种特殊的密封工艺。它是沿金属件边缘或部件周长方向延伸的多次可拆的密封连接。	GB/T-4960.9
 low-aspect-ratio	zh	小环径比 small aspect ratio 大半径与小半径的比值小于2。	GB/T-4960.9
-lower-hybrid-current-drive	zh	用低混杂波产生的非感应电流驱动。	GB/T-4960.9
+lower-hybrid-current-drive	zh	用低杂波产生的非感应电流驱动。	GB/T-4960.9
 lower-hybrid-heating	zh	使用频率为离子回旋与电子回旋混杂频率的波对等离子体进行加热的方法。	GB/T-4960.9
 magnetic-axis	zh	在等离子体的平衡位形中，磁面半径为零的点沿大环方向形成一条圆形轨迹。	GB/T-4960.9
 magnetic-field-component	zh	托卡马克的磁场主要是由两部分组成的。其中，第一部分是环向磁场，它是由沿着大环方向均匀布置的一组环向场线圈所产生的，并且是关于装置中心轴对称的。第二个部分是极向磁场，它是由等离子体电流及极向场线圈电流共同产生的。	GB/T-4960.9
@@ -1388,7 +1388,7 @@ neutral-beam-current-drive	zh	使用高能中性粒子束注入而产生的非�
 neutral-beam-injection	zh	将能量足够高的中性粒子束注入装置的约束区域，这些注入的高能中性粒子由于被电离和电荷交换而被俘获，然后再与本底离子和电子碰撞把能量交给这些电子和离子，使这些粒子获得能量，加热等离子体。	GB/T-4960.9
 neutron-wall-loading	zh	进入包围等离子体的第一物理边界的聚变中子所携带的能量通量。	GB/T-4960.9
 ohmic-heating	zh	焦耳加热 Joule heating 电流流过电阻不等于零的等离子体，由于焦耳效应而加热等离子体的方法。等离子体电阻率随着等离子体电子温度升高而很快降低，欧姆加热效率也变得很小，因此只用欧姆加热不能将等离子体加热到很高的温度。	GB/T-4960.9
-ohmic-heating-system	zh	OH系统 托卡马克中使用感应线圈进行电阻加热的系统，包括欧姆加热线圈、电源等。	GB/T-4960.9
+ohmic-heating-system	zh	OH系统 托卡马克中使用感应线圈进行欧姆加热的系统，包括欧姆加热线圈、电源等。	GB/T-4960.9
 operating-margins	zh	极限值与标称值之差。	GB/T-4960.9
 operating-parameter	zh	表征托卡马克装置或某部件运行状态性质的量。例如：温度 (T) 、聚变功率 (P) 、电流 (I) 和磁场 (B) 等。	GB/T-4960.9
 overturning-moment	zh	在等离子体放电过程中，托卡马克环向场线圈的顶部和底部受到垂直磁场的作用而在大环方向倾倒的力矩。	GB/T-4960.9
@@ -1408,7 +1408,7 @@ profile-control	zh	通过控制压强、密度和电流的径向变化控制不�
 pumped-divertor	zh	磁力线进入环绕靶板的抽气室的偏滤器。	GB/T-4960.9
 quench	zh	超导磁体由超导态到常规态的不可控和不可逆的转变。	GB/T-4960.9
 radiative-divertor	zh	能使大部分功率在到达靶板之前被辐射掉的一种偏滤器。	GB/T-4960.9
-radio-frequency-and-microwave-plasma-arc	zh	由射频和微波产生的等离子体电弧，是加热等离子的手段。	GB/T-4960.9
+radio-frequency-and-microwave-plasma-arc	zh	由射频和微波产生的等离子体电弧，是加热等离子体的手段。	GB/T-4960.9
 radio-frequency-heating	zh	RF加热 在等离子体中利用射频波(电磁波)在传播过程中将能量传递给等离子体，从而使等离子体得到加热的手段。参见射频波(2.1.246)。	GB/T-4960.9
 residual-resistance-ratio	zh	超导体基体材料室温电阻与低温剩余电阻率之比。取略高于临界温度处的电阻值为剩余电阻率。	GB/T-4960.9
 resonant-ions-electrons	zh	当等离子体中粒子运动的特征频率之一(例如，回旋频率)与某些外加扰动频率(例如，射频波)匹配时发生共振的离子/电子。	GB/T-4960.9
@@ -1501,7 +1501,7 @@ compliant-material	zh	相互接触但并不发生化学反应的材料。	GB/T-4
 conceptual-design-activity	zh	为达到确定的研究目标所进行的一系列基本框架设计研究活动。在ITER(2.4.47)上特指1988年～1990年所进行的活动。	GB/T-4960.9
 confinement-system	zh	限制放射性物质和有害物质的最大泄漏率不超过规定限值的系统。	GB/T-4960.9
 cordey-pass	zh	运行密度与温度中的一个点，它使加热等离子体至受控点火值所需的辅助功率最小。	GB/T-4960.9
-critical-heat-flux	zh	偏离泡核沸腾且泡沫结成绝热层时的热通量值。	GB/T-4960.9
+critical-heat-flux	zh	偏离泡核沸腾且泡沫结成绝热层时的热流密度值。	GB/T-4960.9
 cryoplant	zh	用于生产液氨和液氮等冷却剂的工厂。	GB/T-4960.9
 demo	zh	商用聚变堆前用于演示商用堆功能的聚变堆。	GB/T-4960.9
 design-basis-accident	zh	按照确定的设计准则在设计中可采取针对性措施的事故工况。	GB/T-4960.9
@@ -1527,7 +1527,7 @@ iter-units-of-account	zh	一个ITER记账单位，等价于1998年的1000美元�
 international-tokamak-reactor	zh	在国际原子能机构(International Atomic Energy Agency,IAEA)组织下的，由美国、日本和欧洲共 同体设计的大型托卡马克装置，后被ITER取代。	GB/T-4960.9
 mockup	zh	可以将真实应用于装置上部件的某些或全部特性复制出来的样件。例如，ITER部件试验样件。	GB/T-4960.9
 model-coil	zh	用于反映ITER磁体线圈关键特性的测试线圈。	GB/T-4960.9
-port-plugs	zh	ITER真空室的上部、中部及下部包含了大量的端口，在运行中端口中均安装有用于等离子体诊断、加热、抽真空的部件，以及限制器和与示范堆(DEMO)相关的试验包层模块。每一个设备均安装于一个特定的窗口插座上，为它们提供与邻近室、包层、屏蔽层的坚固接口，同时还将外部供应与端口插件服务连接。	GB/T-4960.9
+port-plugs	zh	ITER真空室的上部、中部及下部包含了大量的端口，在运行中端口中均安装有用于等离子体诊断、加热、抽真空的部件，以及限制器和与示范堆(DEMO)相关的试验包层模块。每一个设备均安装于一个特定的窗口插座上，为它们提供与邻近室、包层、屏蔽层的坚固接口，同时还将外部供应与窗口插件服务连接。	GB/T-4960.9
 remote-handling	zh	通过机电设备控制在聚变堆中远距离操作的活动。	GB/T-4960.9
 remote-handling-class	zh	等级I为例行的远距离计划维修，等级Ⅱ为在电厂的生命周期内进行的远程维修或更换，等级Ⅲ为不必在电厂的生命周期内进行的远距离维修或更换，等级IV为不要求任何远距离维修或更换。	GB/T-4960.9
 remote-maintenance	zh	使用远距离控制的机器和工具对聚变堆中的放射性单元和部件进行维护与改造。	GB/T-4960.9
@@ -1547,7 +1547,7 @@ thermonuclear-reactor-blanket	zh	在未来的聚变反应堆中，围绕着等�
 tritium-breeding-ratio	zh	聚变堆增殖包层中单位时间氚产量相对氚消耗量的比值。	GB/T-4960.9
 tritium-processing	zh	从载氚流体、装置排出气体和泄漏含氚气体中提取氚，并安全收储或成为等离子体燃料的过程。参见氚工厂(2.4.71)。	GB/T-4960.9
 tritium-plant	zh	从聚变堆的燃料系统及其他含氚材料中收集、储藏、循环利用、提取及净化氚的设施。	GB/T-4960.9
-vacuum-vessel	zh	在聚变装置中为获得等离子体而提供的高真空容器。	GB/T-4960.9
+vacuum-vessel	zh	在聚变装置中为获得等离子体而提供的高真空室。	GB/T-4960.9
 wall-loading	zh	第一壁或偏滤器靶板上单位面积的热流密度，即聚变堆热输出功率除以面向等离子体的面积。	GB/T-4960.9
 plasma-start-up	en	Initial phase of tokamak operation involving gas breakdown, plasma formation, and current ramp-up to reach the target plasma parameters.	internal:dict-improvements
 plasma-start-up	zh	托卡马克运行初始阶段，包括气体击穿、等离子体形成和电流爬升至目标参数。	internal:dict-improvements
@@ -1602,7 +1602,7 @@ pedestal-height	zh	H模边缘输运垒顶部的等离子体压力（或温度/�
 h-mode-power-threshold	en	The minimum net heating power crossing the separatrix required to trigger the L-H transition, typically scaling with magnetic field, density, and plasma surface area.	internal:dict-improvements
 h-mode-power-threshold	zh	触发L-H转换所需的穿越分界面的最低净加热功率，通常随磁场、密度和等离子体表面积标度。	internal:dict-improvements
 squareness	en	A higher-order plasma shaping parameter (often denoted ζ or λ) that quantifies how rectangular the plasma cross-section is, complementing elongation and triangularity.	internal:dict-improvements
-squareness	zh	高阶等离子体整形参数（常记为 ζ 或 λ），量化等离子体截面的矩形程度，是等离子体拉长比和三角形变的补充。	internal:dict-improvements
+squareness	zh	高阶等离子体成形参数（常记为 ζ 或 λ），量化等离子体截面的矩形程度，是等离子体拉长比和三角形变的补充。	internal:dict-improvements
 separatrix-density	en	The electron density at the last closed flux surface (separatrix), a critical boundary condition governing scrape-off layer transport, divertor detachment onset, and H-mode access.	internal:dict-improvements
 separatrix-density	zh	最后闭合磁面（分界面）处的电子密度，是控制刮削层输运、偏滤器脱靶起始和H模进入的关键边界条件。	internal:dict-improvements
 fluence-limit	en	The maximum cumulative neutron fluence (n/m² or n/cm²) that a structural material or component can withstand while maintaining acceptable mechanical properties, as specified by design codes.	internal:dict-improvements
@@ -1624,7 +1624,7 @@ auxiliary-power	zh	机组自耗的厂用电功率（泵、低温、控制等）�
 availability-factor	en	Ratio of time a plant is available to produce at full capacity to total reference time, typically annual.	internal:dict-improvements
 availability-factor	zh	电厂可全功率运行时间与参照时间（通常为一年）之比。	internal:dict-improvements
 base-pressure	en	Ultimate pressure achievable in a vacuum vessel after baking and pumping with no gas load, typically below 1e-6 Pa.	internal:dict-improvements
-base-pressure	zh	真空容器经烘烤抽气、无外加气载下可达的极限压力，典型 <1e-6 Pa。	internal:dict-improvements
+base-pressure	zh	真空室经烘烤抽气、无外加气载下可达的极限压力，典型 <1e-6 Pa。	internal:dict-improvements
 beta-n	en	Normalized beta β_N = β·a·B/I_p (units %·m·T/MA); figure of merit for MHD-stability margin.	internal:dict-improvements
 beta-n	zh	归一化比塔 β_N = β·a·B/I_p（单位 %·m·T/MA），衡量 MHD 稳定裕度的品质因子。	internal:dict-improvements
 bootstrap-fraction	en	Fraction of the total plasma current carried by neoclassical bootstrap current driven by pressure gradients.	internal:dict-improvements
@@ -1908,7 +1908,7 @@ reaction-rate-coefficient	zh	<σv>，麦克斯韦分布下截面与相对速度�
 recirculating-power	en	P_recirc, electrical power required to operate plant auxiliaries (heating, cryogenics, pumping), in MW(e).	internal:dict-improvements
 recirculating-power	zh	P_recirc，运行电厂辅助系统（加热、低温、抽气等）所需的电功率，单位 MW(e)。	internal:dict-improvements
 recirculating-power-fraction	en	f_recirc = P_recirc / P_gross, fraction of gross electric output consumed by plant auxiliaries; target <30%.	internal:dict-improvements
-recirculating-power-fraction	zh	f_recirc = P_recirc / P_gross，被电厂辅助系统消耗的毛电功率占比；目标 <30%。	internal:dict-improvements
+recirculating-power-fraction	zh	f_recirc = P_recirc / P_gross，被电厂辅助系统消耗的总电功率占比；目标 <30%。	internal:dict-improvements
 recycling-coefficient	en	R_recyc = Γ_returned / Γ_incident, fraction of plasma particles returning to plasma after wall interaction.	internal:dict-improvements
 recycling-coefficient	zh	R_recyc = Γ_returned / Γ_incident，等离子体粒子与壁面相互作用后返回等离子体的份额。	internal:dict-improvements
 recycling-limit	en	Maximum sustainable recycling coefficient (often R_recyc → 1) before density runaway or dilution occurs.	internal:dict-improvements
@@ -1954,7 +1954,7 @@ tally-reliability	zh	基于相对误差、VOV、FOM 稳定性的蒙特卡罗记�
 target-gain	en	G_target = E_fusion/E_laser-on-target, ratio of fusion yield to driver energy delivered to the target in IFE.	internal:dict-improvements
 target-gain	zh	G_target = E_fusion/E_laser-on-target，惯性聚变中聚变产能与到靶驱动能之比。	internal:dict-improvements
 technology-readiness-level	en	TRL 1–9, scale assessing maturity of a technology from basic principles to system flight-proven.	internal:dict-improvements
-technology-readiness-level	zh	TRL 1–9，评估技术成熟度的等级（基本原理 → 系统经飞行/工程验证）。	internal:dict-improvements
+technology-readiness-level	zh	TRL 1–9，评估技术就绪度的等级（基本原理 → 系统经飞行/工程验证）。	internal:dict-improvements
 thermal-conductivity	en	k or λ, material property quantifying heat conduction, in W/(m·K).	internal:dict-improvements
 thermal-conductivity	zh	k 或 λ，表征材料导热能力的属性，单位 W/(m·K)。	internal:dict-improvements
 thermal-efficiency	en	η_th = W_net / Q_in, ratio of net work output to heat input in a thermodynamic cycle.	internal:dict-improvements
@@ -2619,7 +2619,7 @@ particle-splitting	zh	将一个粒子复制为N个权重为w/N的子粒子以增
 pipe-cutting	en	Remote-handling operation cutting activated pipes for replacement, using orbital or laser cutters.	internal:dict-improvements
 pipe-cutting	zh	以轨道式或激光切割机对活化管道进行远程切割以便更换的操作。	internal:dict-improvements
 plasma-spray-coating	en	Thermal spray process depositing molten powder using plasma jet at ~10 kK.	internal:dict-improvements
-plasma-spray-coating	zh	以约10 kK等离子炬熔化粉末并喷涂沉积涂层的热喷涂工艺。	internal:dict-improvements
+plasma-spray-coating	zh	以约10 kK等离子体炬熔化粉末并喷涂沉积涂层的热喷涂工艺。	internal:dict-improvements
 plasma-sprayed-tungsten	en	PFC armor produced by atmospheric plasma spraying of tungsten powder onto cooled substrate.	internal:dict-improvements
 plasma-sprayed-tungsten	zh	以大气等离子喷涂将钨粉沉积在冷却基板上形成的PFC装甲。	internal:dict-improvements
 plasma-state-estimation	en	Real-time inference of internal plasma state (kinetic profiles, MHD modes) from diagnostic measurements.	internal:dict-improvements
@@ -2693,7 +2693,7 @@ surrogate-model	zh	以输入-输出对训练的廉价代理模型，用于近似
 synthetic-diagnostics	en	Forward model computing what a real diagnostic would measure given simulated plasma state.	internal:dict-improvements
 synthetic-diagnostics	zh	由仿真等离子体状态正向计算真实诊断将测得信号的前向模型。	internal:dict-improvements
 tcap	en	Thermal Cycling Absorption Process for hydrogen isotope separation by sequential adsorption and desorption.	internal:dict-improvements
-tcap	zh	通过周期性吸附与解吸进行氢同位素分离的热循环吸收工艺（TCAP）。	internal:dict-improvements
+tcap	zh	通过周期性吸附与脱附进行氢同位素分离的热循环吸收工艺（TCAP）。	internal:dict-improvements
 tensile-test	en	Standard mechanical test pulling specimen until fracture, giving stress-strain curve and yield/UTS.	internal:dict-improvements
 tensile-test	zh	标准力学试验，将试样拉伸至断裂得到应力-应变曲线及屈服强度/UTS。	internal:dict-improvements
 thermal-hydraulic-analysis	en	Computation of coolant flow, heat transfer, and pressure drop in reactor systems.	internal:dict-improvements
@@ -2737,7 +2737,7 @@ spheromak	en	Compact toroid configuration with comparable poloidal and toroidal 
 tandem-mirror	en	Mirror device with end plug cells producing electrostatic confinement potentials to plug ions in central cell.	internal:dict-improvements
 z-pinch	en	Linear pinch confining plasma column by self-magnetic field of axial current; subject to m=0 sausage and m=1 kink instabilities.	internal:dict-improvements
 asdex-upgrade	zh	ASDEX Upgrade，德国IPP的中型偏滤器托卡马克，设有钨壁，开展边缘等离子体与H模物理研究。	internal:dict-improvements
-diii-d	zh	DIII-D，美国通用原子公司的中型偏滤器托卡马克，开展形状、剖面与控制研究。	internal:dict-improvements
+diii-d	zh	DIII-D，美国通用原子能公司的中型偏滤器托卡马克，开展形状、剖面与控制研究。	internal:dict-improvements
 east	zh	EAST，中国合肥的实验先进超导托卡马克，超导磁体支持长脉冲稳态运行研究。	internal:dict-improvements
 gyrotron	zh	回旋管，工作于电子回旋频率（~100-200 GHz）的高功率毫米波源，用于ECRH/ECCD。	internal:dict-improvements
 jet	zh	JET（联合欧洲环），世界最大的氘氚托卡马克，1997年与2021年完成D-T实验，2023年关停。	internal:dict-improvements
@@ -2840,7 +2840,7 @@ lipac	zh	日本六所村IFMIF原型加速器，验证IFMIF氘加速器设计达�
 magnetron-injection-gun	en	MIG, electron gun in gyrotron producing hollow rotating beam matched to RF cavity.	internal:dict-improvements
 magnetron-injection-gun	zh	回旋管中的电子枪，产生与RF谐振腔匹配的空心旋转电子束（MIG）。	internal:dict-improvements
 mast-u	en	MAST Upgrade, UK CCFE spherical tokamak studying super-X divertor and ST physics.	internal:dict-improvements
-mast-u	zh	英国CCFE的MAST升级球形托卡马克，研究super-X偏滤器与ST物理。	internal:dict-improvements
+mast-u	zh	英国CCFE的MAST-U球形托卡马克，研究super-X偏滤器与ST物理。	internal:dict-improvements
 master-slave-manipulator	en	Tele-operated manipulator pair where operator-side master controls remote slave for hot-cell or in-vessel work.	internal:dict-improvements
 master-slave-manipulator	zh	遥操作机械手对，操作员侧主臂控制远端从臂用于热室或真空室内作业。	internal:dict-improvements
 metal-hydride-bed	en	Vessel filled with hydride-forming metal (U, ZrCo, depleted Pd) for tritium storage and delivery.	internal:dict-improvements
@@ -2892,7 +2892,7 @@ torsatron	zh	仿星器变体，连续螺旋绕组中电流方向一致，无单�
 transfer-cask	en	Shielded container transporting activated components between in-vessel position and hot cell.	internal:dict-improvements
 transfer-cask	zh	在真空室内位置与热室间转运活化部件的屏蔽容器。	internal:dict-improvements
 transformer	en	Magnetic device transferring electrical energy between circuits via mutual induction; central solenoid acts as ohmic transformer in tokamaks.	internal:dict-improvements
-transformer	zh	通过互感在电路间传递电能的磁性装置；托卡马克中央螺线管充当欧姆变压器。	internal:dict-improvements
+transformer	zh	通过互感在电路间传递电能的磁性装置；托卡马克中心螺管充当欧姆变压器。	internal:dict-improvements
 turbomolecular-pump	en	High-vacuum pump using bladed rotor at ~30 kRPM imparting momentum to gas molecules.	internal:dict-improvements
 turbomolecular-pump	zh	以约30 kRPM叶片转子向气体分子赋予动量的高真空泵。	internal:dict-improvements
 uninterruptible-power-supply	en	UPS, battery-backed inverter providing seamless power to critical loads during grid disturbance.	internal:dict-improvements
@@ -3027,7 +3027,7 @@ maintenance-port	zh	真空室上为部署遥操作工具开设的穿件，常位
 multi-module-segment	en	MMS, blanket sector composed of several independent modules attached to a common back-supporting structure.	internal:dict-improvements
 multi-module-segment	zh	MMS，由若干独立模块附着于共同背支撑结构组成的包层扇区。	internal:dict-improvements
 pellet-guide-tube	en	Curved tube guiding cryogenic pellets from injector to plasma launch point with controlled friction.	internal:dict-improvements
-pellet-guide-tube	zh	带受控摩擦的弯曲导管，引导冷冻弹丸从注入器到等离子体发射位置。	internal:dict-improvements
+pellet-guide-tube	zh	带受控摩擦的弯曲导管，引导低温弹丸从注入器到等离子体发射位置。	internal:dict-improvements
 plant-control-system	en	Top-level supervisory system orchestrating all plant subsystems for coordinated operation and shot scheduling.	internal:dict-improvements
 plant-control-system	zh	顶层监控系统，协调全厂子系统实现联调运行与放电调度。	internal:dict-improvements
 port-plug	en	Heavy modular insert filling vacuum vessel port; carries diagnostics, heating launchers, or shielding.	internal:dict-improvements
@@ -3055,7 +3055,7 @@ tokamak-cooling-water-system	zh	TCWS，从包层、偏滤器与真空室带走�
 tokamak-exhaust-processing-system	en	TEP, processes vacuum exhaust to recover D, T, He and impurities for fuel cycle.	internal:dict-improvements
 tokamak-exhaust-processing-system	zh	TEP，处理真空排气以回收D、T、He与杂质供燃料循环使用。	internal:dict-improvements
 tritium-accounting-area	en	Designated zone subject to formal tritium inventory measurement and material balance per safeguards rules.	internal:dict-improvements
-tritium-accounting-area	zh	按保障措施规则进行正式氚库存测量与物料衡算的指定区域。	internal:dict-improvements
+tritium-accounting-area	zh	按保障措施规则进行正式氚存量测量与物料衡算的指定区域。	internal:dict-improvements
 tritium-permeation-barrier	en	Coating or oxide layer on structural metal reducing T permeation by 1-3 orders of magnitude.	internal:dict-improvements
 tritium-permeation-barrier	zh	结构金属上的涂层或氧化层，将氚渗透率降低1-3个数量级。	internal:dict-improvements
 tritium-storage	en	Engineered storage of T in metal hydride beds (e.g., U, ZrCo) at controlled temperature and pressure.	internal:dict-improvements
@@ -3131,7 +3131,7 @@ lithium-rich-zirconate	zh	富锂锆酸盐相Li8ZrO6，锂密度高于Li2ZrO3，�
 lithium-titanate	en	Li2TiO3 lithium titanate ceramic; alternative naming for lithium metatitanate.	internal:dict-improvements
 lithium-titanate	zh	Li2TiO3钛酸锂陶瓷，是偏钛酸锂的另一称谓。	internal:dict-improvements
 nb3sn	en	Niobium-tin A15 superconductor with T_c=18 K, used in high-field magnets (>10 T) such as ITER central solenoid.	internal:dict-improvements
-nb3sn	zh	铌三锡A15超导体（T_c=18 K），用于高场磁体（>10 T），如ITER中央螺线管。	internal:dict-improvements
+nb3sn	zh	铌三锡A15超导体（T_c=18 K），用于高场磁体（>10 T），如ITER中心螺管。	internal:dict-improvements
 nbti	en	Niobium-titanium ductile superconductor with T_c=9.2 K, used in low-field magnets (<8 T) such as ITER PF coils.	internal:dict-improvements
 nbti	zh	铌钛延性超导体（T_c=9.2 K），用于低场磁体（<8 T），如ITER极向场线圈。	internal:dict-improvements
 ods-steel	en	Oxide-Dispersion-Strengthened steel with nano Y2O3 particles improving high-temperature creep and irradiation resistance.	internal:dict-improvements
@@ -4042,7 +4042,7 @@ disruption-mitigation-system	zh	破裂缓解系统：通过大量物质注入或
 disruption-prediction	en	Early warning of plasma disruptions based on machine-learning or physics-based models.	corpus
 disruption-prediction	zh	基于机器学习或物理模型的等离子体破裂早期预警。	corpus
 disruption-runaway	en	Relativistic electrons generated during the current quench phase of a disruption, which can damage PFCs.	corpus
-disruption-runaway	zh	破裂逃逸电子：破裂电流淬灭阶段产生的、可能损伤面向等离子体部件的相对论电子。	corpus
+disruption-runaway	zh	破裂逃逸电子：破裂电流猝灭阶段产生的、可能损伤面向等离子体部件的相对论电子。	corpus
 disused-sealed-source	zh	见 废弃源。	translated:IAEA-safety-glossary
 disused-source	zh	见 源。	translated:IAEA-safety-glossary
 diversity	zh	为执行某一已确定的功能而设置两个或更多相互独立（冗余）的系统或部件，且这些不同的系统或部件具有不同的属性，以降低包括共模失效在内的共因失效的可能性。此类属性的例子有：不同的运行工况、不同的工作原理或不同的设计团队（提供功能多样性），以及不同尺寸的设备、不同的制造商和设备类型（提供设备多样性），这些设备采用不同的物理方法（提供实体多样性）。功能多样性。在过程工程应用中于功能层面上应用多样性（例如使跳闸动作同时由压力限值和温度限值触发）。	translated:IAEA-safety-glossary
@@ -5139,7 +5139,7 @@ prompt-redeposition	zh	即时再沉积是磁约束下溅射粒子的近场再沉
 protection	zh	聚变/核工程术语，指“防护”这一技术概念。	internal:dict-improvements
 protection-and-safety	zh	保护人员免受过电离辐射照射或因放射性物质所致照射，以及源的安全，包括实现这一点的手段，以及预防事故和在事故确实发生时减轻其后果的手段。安全主要关注对源保持控制，而（辐射）防护主要关注控制辐射照射及其效应。显然二者密切相关：如果所涉源处于受控状态，辐射防护（或放射防护）就简单得多，因此安全必然有助于防护。源有许多不同类型，因此安全可称为核设施安全、辐射安全、放射性废物管理安全或放射性物质运输安全，但（此意义上的）防护主要关注保护人员免遭照射，无论源为何，因此始终是辐射防护。就 IAEA 安全标准而言，防护与安全包括保护人员免遭电离辐射以及安全；它不包括与辐射无关的安全方面。防护与安全既涉及正常情况下的辐射风险，也涉及事件所致辐射风险，还涉及对反应堆堆芯、核链式反应、放射源或任何其他辐射源失去控制可能造成的其他直接后果。安全措施包括预防事件的行动，以及为在事件发生时减轻其后果所作的安排。	translated:IAEA-safety-glossary
 protection-of-the-environment	zh	对以下方面的保护与养护：非人类物种，包括动物和植物，及其生物多样性；环境商品与服务，如食物和饲料的生产；用于农业、林业、渔业和旅游业的资源；用于精神、文化和娱乐活动的舒适性资源；土壤、水和空气等介质；以及碳、氮、水循环等自然过程。另见环境。	translated:IAEA-safety-glossary
-protection-quantities	zh	为放射防护目的而制定的剂量量，可量化人体受电离的照射程度。	translated:IAEA-safety-glossary
+protection-quantities	zh	为辐射防护目的而制定的剂量量，可量化人体受电离的照射程度。	translated:IAEA-safety-glossary
 protection-system	zh	见 电厂设备。	translated:IAEA-safety-glossary
 protective-action	zh	1. 为避免或减少在应急照射情况或现有照射情况下本来可能受到的剂量而采取的行动。另见补救行动。这与辐射防护有关（见防护（1）以及防护与安全）。早期防护行动。核或放射紧急情况下可在数日至数周内实施且仍然有效的防护行动。最常见的早期防护行动是搬迁以及对可能受污染影响的食品实行较长期限的消费限制。减轻行动。营运者或其他方的即时行动：（1）降低出现会导致需要场内或场外应急响应行动的照射或放射性物质释放的状况的可能性；或（2）改善源的状态，该状态可能导致需要场内或场外应急响应行动的照射或放射性物质释放。紧急防护行动。核或放射紧急情况下必须迅速（通常在数小时至一天内）采取才能有效的防护行动，若延迟则其有效性将明显降低。紧急防护行动包括碘甲状腺阻断、撤离、短期隐蔽、减少意外食入的行动、对个人的去污，以及防止食入可能受到污染的食品、牛奶和饮用水。预防性紧急防护行动是在放射性物质释放或照射之前或之后不久，依据当时情况采取的紧急防护行动，以避免或尽量减少严重确定性效应。2. 要求操作某一特定安全致动装置的保护系统行动。这与防护的定义（2）有关。	translated:IAEA-safety-glossary
 protective-task	zh	至少生成那些为确保完成某一给定始发事件所要求的安全任务而必需的防护行动。	translated:IAEA-safety-glossary
@@ -5186,7 +5186,7 @@ quench-protection	zh	使超导磁体免受失超后果影响的各项措施，�
 queue	en	A job scheduling queue, also referred to as a partition.	corpus
 queue	zh	队列是用于作业调度的队列，也称作分区。	corpus
 quiescent-h-mode	en	ELM-free H-mode regime characterized by an edge harmonic oscillation.	corpus
-quiescent-h-mode	zh	无边缘局域模、伴随边缘谐振荡的 H 模运行状态。	corpus
+quiescent-h-mode	zh	无边缘局域模、伴随边缘谐波振荡的 H 模运行状态。	corpus
 radiation	zh	聚变/核工程术语，指“辐射”这一技术概念。	internal:dict-improvements
 radiation-barrier	en	An edge radiation zone that forms an energy shielding layer.	corpus
 radiation-barrier	zh	辐射垒是边界辐射区形成的能量屏蔽层。	corpus
@@ -5261,7 +5261,7 @@ recrystallization	zh	再结晶是高温退火过程中新晶粒的形核与长�
 recuperator	en	A heat exchanger that recovers exhaust heat for reuse in a Brayton cycle.	corpus
 recuperator	zh	回热器：在布雷顿循环中回收排气流热量的换热器。	corpus
 redeposition	en	The deposition again of material that has previously been eroded from a surface, so that eroded material is returned to the surfaces instead of being permanently removed.	corpus
-redeposition	zh	先前已从表面被侵蚀的材料重新沉积下来的过程，使被侵蚀的材料返回表面而不是被永久去除。	corpus
+redeposition	zh	先前已从表面被侵蚀的材料再沉积下来的过程，使被侵蚀的材料返回表面而不是被永久去除。	corpus
 reduced-activation	en	Applies to materials whose neutron activation leaves waste that becomes recyclable after a shorter period; ITER states that the timetable of 100 years for recycling activated material could be reduced for future devices through the continued development of low activation materials.	https://www.iter.org/machine/safety-and-environment
 reduced-activation	zh	低活化：描述材料经中子活化后其活化产物能在更短时间内达到可回收水平的一种属性；ITER 指出，通过持续开发低活化材料，未来装置的活化材料回收时间表有望缩短。	https://www.iter.org/machine/safety-and-environment
 reduced-mhd	en	A simplified MHD model valid for low-beta, large-aspect-ratio plasmas.	corpus
@@ -6254,7 +6254,7 @@ progress-in-the-iter-physics-basis	zh	国际托卡马克物理活动组织发布
 beta-induced-alfven-acoustic-eigenmode	en	A beta-induced Alfvén-acoustic mode belonging to the low-frequency energetic-particle-driven instabilities near the diamagnetic frequency, generally more stable than low-frequency Alfvén modes under typical experimental conditions.	corpus:callaghan2025-ch1-en-sec05
 beta-induced-alfven-acoustic-eigenmode	zh	一种比压诱导的阿尔芬与声学耦合本征模，属于频率接近抗磁频率的低频高能粒子驱动不稳定性，在典型实验条件下通常比低频阿尔芬模更稳定。	corpus:callaghan2025-ch1-zh-sec08
 gamma-ray-spectroscopy	en	A diagnostic technique that measures gamma-ray spectra to characterize energetic particles, using resolved Doppler-broadened spectral shapes to infer their velocity distribution and bremsstrahlung to diagnose runaway electrons.	corpus:callaghan2025-ch1-en-sec05
-gamma-ray-spectroscopy	zh	一种通过测量γ射线谱表征高能粒子的诊断技术，可利用分辨出的多普勒展宽谱形推断高能粒子速度分布，并利用韧致辐射诊断逃逸电子。	corpus:callaghan2025-ch1-zh-sec08
+gamma-ray-spectroscopy	zh	一种通过测量γ射线谱表征高能粒子的诊断技术，可利用分辨出的多普勒展宽谱形推断高能粒子速度分布，并利用轫致辐射诊断逃逸电子。	corpus:callaghan2025-ch1-zh-sec08
 neutron-emission-spectroscopy	en	A diagnostic technique measuring emitted-neutron energy spectra, with high-resolution deuterium-tritium neutron spectra providing direct characterization of fusion reactions.	corpus:callaghan2025-ch1-en-sec05
 neutron-emission-spectroscopy	zh	一种测量发射中子能谱的诊断技术，其中高分辨率氘氚中子能谱可直接表征聚变反应。	corpus:callaghan2025-ch1-zh-sec08
 dynamic-error-field-correction	en	Time-dependent compensation of error fields intended to address residual effects such as plasma-rotation braking while maintaining sufficient correction to avoid destructive locked modes.	corpus:callaghan2025-ch1-en-sec05
@@ -6555,7 +6555,7 @@ design-integration	zh	协调各系统设计接口、布置与配置，使整体�
 design-integration	en	Engineering activity that coordinates design interfaces, layout, and configuration across systems to meet project requirements.	corpus:iter-ebh-vol1
 non-conformity	zh	产品、过程或文件不满足规定要求的情形，需记录并采取纠正措施。	corpus:iter-ebh-vol1
 non-conformity	en	Situation in which a product, process, or document does not meet specified requirements and requires recording and corrective action.	corpus:iter-ebh-vol1
-first-wall-armour	zh	覆盖在第一壁面向等离子体表面的抗高热负荷材料层（如钨装甲）。	corpus:iter-ebh-vol1
+first-wall-armour	zh	覆盖在第一壁面向等离子体表面的抗高热负荷材料层（如钨铠甲）。	corpus:iter-ebh-vol1
 first-wall-armour	en	Plasma-facing armour layer on the first wall, such as tungsten tiles, designed to withstand high heat loads.	corpus:iter-ebh-vol1
 compact-stellarator	zh	尺寸接近先进托卡马克的紧凑型仿星器概念，旨在降低造价但增加部件制造与装配复杂度。	corpus:iter-ebh-vol1
 compact-stellarator	en	Stellarator concept with compact dimensions comparable to advanced tokamaks, intended to reduce capital cost but increasing component complexity.	corpus:iter-ebh-vol1
