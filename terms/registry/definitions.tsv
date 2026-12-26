@@ -1201,7 +1201,7 @@ optimized-shear	zh	通过调节电流分布可以改善托卡马克(2.1.284)约�
 parametric-instability	zh	在等离子体中，振幅超过某一阈值的调制波通过模耦合相互作用而使另外的波出现的非线性不稳定性。	GB/T-4960.9
 particle-confinement-time	zh	表征参与热核反应的粒子在特定区域约束性能的特性参量，在数量级上它等于当源项不存在时粒子数损失到它的(1/e)倍时所需要的时间。	GB/T-4960.9
 passing-particle	zh	环形磁约束装置中，未进入"香蕉轨道"而被捕获的粒子。	GB/T-4960.9
-pedestal-physics	zh	出现在H模中磁分界面之内的输运屏障，其边界等离子体的陡峭压强剖面呈现类似建筑物支柱的台基形状。	GB/T-4960.9
+pedestal-physics	zh	出现在H模中磁分界面之内的输运垒，其边界等离子体的陡峭压强剖面呈现类似建筑物支柱的台基形状。	GB/T-4960.9
 peeling-mode	zh	当等离子体边缘处的电流密度为非零时存在的边缘MHD不稳定性。与ELM也有关系。	GB/T-4960.9
 pfirsch-schulueter-regime	zh	托卡马克(2.1.284)等离子体中的一种输运状态，其特征是平均自由程比连接长度短。在此状态中扩散系数为经典值的 q^2 倍(此处安全因子 q 大于或等于1)。	GB/T-4960.9
 pinch-effect	zh	当等离子体中沿轴向通过电流时，产生极向磁场，该磁场向内的径向电动力使等离子体在径向受到压缩的效应。	GB/T-4960.9
@@ -1237,7 +1237,7 @@ profile	zh	等离子体参数在横截面上随磁通量面的变化。	GB/T-496
 project-sherwood	zh	20世纪50年代和60年代期间美国受控聚变规划。	GB/T-4960.9
 pseudosonic-waves	zh	离子和电子位移速度几乎相等时的低频离子波其相速度与频率无关，即没有色散。这些波类似于普通介质中的声波，但不同的是，非中性化形成的空间电荷电场会使离子和电子的集体运动之间产生耦合。	GB/T-4960.9
 q-limit	zh	q 极限 保证托卡马克(2.1.284)稳定运行所需要的边界安全因子的最低值。在托卡马克中，这个值通常大于2。	GB/T-4960.9
-radiated-power	zh	等离子体中通过多种机制辐射出的功率，包括线辐射、轫致辐射和同步加速器辐射等。	GB/T-4960.9
+radiated-power	zh	等离子体中通过多种机制辐射出的功率，包括线辐射、轫致辐射和同步辐射等。	GB/T-4960.9
 radio-frequency-wave	zh	RF波 频率范围主要在 20MHzsim 200GHz 之间的电磁波。射频波常用于提供等离子体辅助加热和电流驱动。参见射频加热(2.2.118)。	GB/T-4960.9
 ramp-down-time	zh	停止等离子体并熄火所需的时间，包括等离子电流的减小和随后的等离子体温度降低。	GB/T-4960.9
 ramp-up-time	zh	启动等离子体并加热到点火温度所需的时间。包括等离子体温度的升高和随后的等离子电流增大。	GB/T-4960.9
@@ -1349,7 +1349,7 @@ glow-discharge-cleaning	zh	用气体辉光放电的方式清洗聚变装置真�
 glow-discharge-plasma	zh	在 10^-2Pa sim 10^-1Pa 气压下，两电极间施加电压形成的放电等离子体。 注：通常由正柱区和阴极、阳极区构成。在正柱区是准中性的，即电子密度与离子密度基本相等而无净电荷，通常电子密度为 10^15m^-3sim 10^16m^-3 ，电子温度为 1eVsim 2eV ，而且电场很低，约 1V / cm 。正柱区通常占放电管长度的绝大部分。正常辉光放电的电流密度在 50mAcdot cm^-2 以下，端电压几乎与电流无关。	GB/T-4960.9
 halo-current	zh	在垂直位移事件期间，等离子体与真空室壁接触，被刮削后流到约束等离子体区域外侧沿磁力线流动的电流。注：电流路径与材料表面相交，引起材料的强加热和变形，晕电流的效应不是轴对称的，可引起大的损伤，并对装置也有潜在的威胁。	GB/T-4960.9
 hard-core-pinch-device	zh	早期的聚变研究装置，其中间插有一根固态回流导体。放电发生在导体四周的环形区中。	GB/T-4960.9
-helias	zh	先进的螺旋仿星器其英文全称为helical advanced stellarator,具有变形的非平面环向场线圈的仿星器位形,不用连续的螺旋线圈或者类托卡马克的极向场。Helias是电站最有希望的仿星器概念,它具有模块式工程设计和最佳等离子体,以及磁流体动力学和磁场特性。Wendelstein VI-X装置是基于5个场周期的先进的螺旋仿星器位形。	GB/T-4960.9
+helias	zh	先进的螺旋仿星器其英文全称为helical advanced stellarator,具有变形的非平面环向场线圈的仿星器位形,不用连续的螺旋线圈或者类托卡马克的极向场。Helias是电站最有希望的仿星器概念,它具有模块式工程设计和最佳等离子体,以及磁流体力学和磁场特性。Wendelstein VI-X装置是基于5个场周期的先进的螺旋仿星器位形。	GB/T-4960.9
 helicity-injection	zh	把螺旋磁波传入到等离子体的方法。用以产生驱动电流，对维持环形和球形装置有潜在的价值。环向等离子体的螺旋量是与环向和极向磁场的链合有关的，并且在放电过程中近似地守恒。如果可以注入外加的螺旋量，那么等离子体电流可以维持，甚至提高。	GB/T-4960.9
 helicity-injection-current-drive	zh	利用螺旋注入非感应电流驱动技术。	GB/T-4960.9
 heliotron	zh	该仿星器位形中螺旋线圈用于约束等离子体，同时有一对PF线圈提供垂直场。TF线圈有时也用于控制磁面特性。	GB/T-4960.9
@@ -1548,7 +1548,7 @@ tritium-breeding-ratio	zh	聚变堆增殖包层中单位时间氚产量相对氚
 tritium-processing	zh	从载氚流体、装置排出气体和泄漏含氚气体中提取氚，并安全收储或成为等离子体燃料的过程。参见氚工厂(2.4.71)。	GB/T-4960.9
 tritium-plant	zh	从聚变堆的燃料系统及其他含氚材料中收集、储藏、循环利用、提取及净化氚的设施。	GB/T-4960.9
 vacuum-vessel	zh	在聚变装置中为获得等离子体而提供的高真空容器。	GB/T-4960.9
-wall-loading	zh	第一壁或偏滤器靶板上单位面积的热通量，即聚变堆热输出功率除以面向等离子体的面积。	GB/T-4960.9
+wall-loading	zh	第一壁或偏滤器靶板上单位面积的热流密度，即聚变堆热输出功率除以面向等离子体的面积。	GB/T-4960.9
 plasma-start-up	en	Initial phase of tokamak operation involving gas breakdown, plasma formation, and current ramp-up to reach the target plasma parameters.	internal:dict-improvements
 plasma-start-up	zh	托卡马克运行初始阶段，包括气体击穿、等离子体形成和电流爬升至目标参数。	internal:dict-improvements
 disruption-avoidance	en	Real-time plasma control strategy that monitors proximity to stability boundaries and actively steers the discharge away from conditions that would lead to a disruption.	internal:dict-improvements
@@ -4988,7 +4988,7 @@ peeling-ballooning-mode	en	An MHD instability that couples peeling and balloonin
 peeling-ballooning-mode	zh	剥离-气球模是耦合剥离模与气球模并触发边缘局域模（ELM）的磁流体不稳定性。	corpus
 peer-review	zh	由同一职业中的其他人对商业、专业或学术方面的效率、能力等进行的审查或评审。同行评审还指：由相关领域的专家对申请资助的科学研究项目进行评价；学术期刊将收到的拟发表论文送交外部专家，请其就该论文的适宜性和价值提出意见的过程；审稿。	translated:IAEA-safety-glossary
 pellet-ablation	en	Surface ablation of a fuel pellet in hot plasma.	corpus
-pellet-ablation	zh	弹丸烧蚀是高温等离子体中燃料弹丸的表面烧蚀。	corpus
+pellet-ablation	zh	弹丸烧蚀是高温等离子体中燃料丸的表面烧蚀。	corpus
 performance	en	How well or badly something works, or how well or badly a task is done.	https://www.oxfordlearnersdictionaries.com/definition/english/performance
 performance	zh	性能指机器或系统运行的好坏程度，或任务完成的好坏程度。	https://www.oxfordlearnersdictionaries.com/definition/english/performance
 performance-assessment	zh	见 评价。	translated:IAEA-safety-glossary
@@ -6013,7 +6013,7 @@ parasitic-absorption	zh	寄生吸收：等离子体边界、天线结构或法�
 particle-confinement	en	Fusion/nuclear engineering term corresponding to 'particle confinement'.	internal:dict-improvements
 particle-confinement	zh	聚变/核工程术语，指“particle confinement”这一技术概念。	internal:dict-improvements
 pellet-penetration	en	The depth to which a fuel pellet penetrates into the plasma before complete ablation.	corpus
-pellet-penetration	zh	弹丸穿透深度：燃料弹丸进入等离子体后、在完全烧蚀前所达到的深度。	corpus
+pellet-penetration	zh	弹丸穿透深度：燃料丸进入等离子体后、在完全烧蚀前所达到的深度。	corpus
 permeation-rate	en	Fusion/nuclear engineering term corresponding to 'permeation rate'.	internal:dict-improvements
 permeation-rate	zh	聚变/核工程术语，指“permeation rate”这一技术概念。	internal:dict-improvements
 pitting-corrosion	en	Localized corrosion forming small cavities in metal surfaces.	corpus

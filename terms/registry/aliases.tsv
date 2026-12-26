@@ -2245,7 +2245,7 @@ thermal cycling absorption process	tcap	en	preferred
 TCAP	tcap	abbr	preferred
 热循环吸收工艺	tcap	zh	preferred
 fuel pellet	fuel-pellet	en	preferred
-燃料芯块	fuel-pellet	zh	preferred
+燃料丸	fuel-pellet	zh	preferred
 fueling efficiency	fueling-efficiency	en	preferred
 加料效率	fueling-efficiency	zh	preferred
 # ==== Batch 15: Diagnostic Systems ====
@@ -2413,7 +2413,7 @@ energetic particle mode	energetic-particle-mode	en	preferred
 EPM	energetic-particle-mode	abbr	preferred
 高能粒子模	energetic-particle-mode	zh	preferred
 parametric instability	parametric-instability	en	preferred
-参数不稳定性	parametric-instability	zh	preferred
+参量不稳定性	parametric-instability	zh	preferred
 # ==== Batch 21: Fusion Reactions & Nuclear Physics ====
 D-T reaction	dt-reaction	en	preferred
 D-T反应	dt-reaction	zh	preferred
@@ -3535,7 +3535,7 @@ L到H转变	l-h-transition	zh	deprecated	非标准：应为 L-H转换
 赫利孔电流驱动	helicon-current-drive	zh	forbidden	误音译helicon：正确为 螺旋波电流驱动
 螺旋子电流驱动	helicon-current-drive	zh	forbidden	误译helicon：正确为 螺旋波电流驱动
 阴离子源	negative-ion-source	zh	forbidden	误译negative：聚变应为 负离子源
-参量不稳定性	parametric-instability	zh	deprecated	非标准变体：应为 参数不稳定性
+参数不稳定性	parametric-instability	zh	alias	通行变体（GB/T 4960.9 用「参量不稳定性」）
 多路放电	multipactor	zh	forbidden	误译multipactor：正确为 二次电子倍增放电
 多重放电	multipactor	zh	forbidden	误译multipactor：正确为 二次电子倍增放电
 天线连接	antenna-coupling	zh	forbidden	误译coupling：正确为 天线耦合
@@ -4103,8 +4103,8 @@ FRC合并	frc-merging	zh	forbidden	误译merging：正确为 场反并合
 颗粒导管	pellet-guide-tube	zh	forbidden	误译pellet(弹丸≠颗粒)：正确为 弹丸导管
 丸料导管	pellet-guide-tube	zh	forbidden	误译pellet：正确为 弹丸导管
 钯薄膜反应器	palladium-membrane-reactor	zh	deprecated	非标准：应为 钯膜反应器
-燃料颗粒	fuel-pellet	zh	forbidden	误译pellet(芯块≠颗粒)：正确为 燃料芯块
-燃料弹丸	fuel-pellet	zh	forbidden	误混聚变弹丸义：正确为 燃料芯块
+燃料颗粒	fuel-pellet	zh	forbidden	误译pellet(丸≠颗粒)：正确为 燃料丸
+燃料弹丸	fuel-pellet	zh	alias	聚变燃料丸通行同义形式
 冷却液化学	coolant-chemistry	zh	forbidden	误译coolant：正确为 冷却剂化学
 废热回收	waste-heat-recovery	zh	forbidden	误译waste(余热≠废热)：正确为 余热回收
 磁通量环	magnetic-flux-loop	zh	forbidden	误译flux(磁通≠磁通量)：正确为 磁通环
@@ -12465,3 +12465,4 @@ tritium decay constant	decay-constant	en	alias	tritium-specific form
 渗透器	permeator	zh	preferred	preferred zh
 permeator	permeator	en	preferred	preferred en
 分界面功率	separatrix-power	zh	preferred	preferred zh
+燃料芯块	fuel-pellet	zh	deprecated	裂变燃料芯块义；聚变冷冻燃料应为 燃料丸

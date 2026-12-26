@@ -26,6 +26,7 @@ def test_scope_exceptions_file_loads_real_terms() -> None:
     assert "封闭磁面" in exc["封闭"]
     assert "热流密度" in exc["热流"]
     assert "中性束注入器" in exc["中性束注入"]
+    assert "核燃料芯块" in exc["燃料芯块"]
 
 
 def test_allow_context_exempts_compound_and_standalone_stays_strict() -> None:
@@ -108,9 +109,24 @@ def test_real_corpus_nbtf_injector_is_not_strict() -> None:
     assert hits == []
 
 
-def test_audit_cli_reports_strict_and_review() -> None:
+def test_audit_cli_reports_strict_and_review(tmp_path: Path) -> None:
+    definitions = tmp_path / "definitions.tsv"
+    definitions.write_text("pedestal-physics\tzh\t输运屏障。\tcorpus\n", encoding="utf-8")
     proc = subprocess.run(
-        [sys.executable, "scripts/audit_definition_terms.py", "--format", "json", "--decision", "strict"],
+        [
+            sys.executable,
+            "scripts/audit_definition_terms.py",
+            "--root",
+            str(tmp_path),
+            "--registry-dir",
+            str(REPO_ROOT / "terms" / "registry"),
+            "--definitions",
+            str(definitions),
+            "--format",
+            "json",
+            "--decision",
+            "strict",
+        ],
         cwd=REPO_ROOT,
         capture_output=True,
         text=True,
@@ -119,8 +135,7 @@ def test_audit_cli_reports_strict_and_review() -> None:
     assert proc.returncode == 0, proc.stderr
     data = json.loads(proc.stdout)
     assert data["contract"] == "fusion-definition-term-audit/v1"
-    assert data["summary"]["strict"] == data["summary"]["findings"]
-    assert data["summary"]["strict"] > 0
+    assert data["summary"]["strict"] == data["summary"]["findings"] == 1
     assert all(f["scope_decision"] == "strict" for f in data["findings"])
     assert all(f["line"] == f["definition_line"] for f in data["findings"])
 
@@ -155,11 +170,23 @@ def test_negated_context_does_not_shield_an_earlier_hit() -> None:
     assert all(f["scope_decision"] == "review" for f in got)
 
 
-def test_audit_gate_counts_strict_even_when_filtered_out() -> None:
+def test_audit_gate_counts_strict_even_when_filtered_out(tmp_path: Path) -> None:
+    definitions = tmp_path / "definitions.tsv"
+    definitions.write_text(
+        "pedestal-physics\tzh\t输运屏障。\tcorpus\n"
+        "radiated-power\tzh\t同步辐射与同步加速器辐射共同出现。\tcorpus\n",
+        encoding="utf-8",
+    )
     proc = subprocess.run(
         [
             sys.executable,
             "scripts/audit_definition_terms.py",
+            "--root",
+            str(tmp_path),
+            "--registry-dir",
+            str(REPO_ROOT / "terms" / "registry"),
+            "--definitions",
+            str(definitions),
             "--format",
             "json",
             "--decision",
@@ -204,6 +231,7 @@ def test_curated_contexts_exempt_real_valid_uses() -> None:
         "监管批准": "在监管批准下被授权方之间的放射性物质转移。",
         "质子": "等概率地生成氦核/中子、氚/质子的同时释放能量。",
         "辅助功率": "它使加热等离子体至受控点火值所需的辅助功率最小。",
+        "燃料芯块": "包壳用于容纳核燃料芯块并包容裂变产物。",
     }
     for term, text in samples.items():
         hits = [
@@ -240,15 +268,8 @@ def test_pending_strict_items_are_exact() -> None:
     assert proc.returncode == 0, proc.stderr
     data = json.loads(proc.stdout)
     pending = {(f["concept_id"], f["term"]) for f in data["findings"]}
-    assert pending == {
-        ("pedestal-physics", "输运屏障"),
-        ("radiated-power", "同步加速器辐射"),
-        ("helias", "磁流体动力学"),
-        ("laser-plasma-interaction", "参量不稳定性"),
-        ("pellet-ablation", "燃料弹丸"),
-        ("wall-loading", "热通量"),
-    }
-    assert data["summary"]["strict"] == 6
+    assert pending == set()
+    assert data["summary"]["strict"] == 0
 
 
 def test_ascii_allowed_context_matching_is_case_insensitive() -> None:

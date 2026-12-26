@@ -604,7 +604,7 @@ burn-fraction	metric	燃烧份额	burn fraction		active	Fraction of injected fue
 palladium-membrane-reactor	device	钯膜反应器	palladium membrane reactor		active	Device using palladium membrane for selective hydrogen isotope separation	corpus
 metal-hydride-bed	device	金属氢化物床	metal hydride bed		active	Storage and recovery system using reversible metal-hydrogen reactions	corpus
 tcap	method	热循环吸收工艺	thermal cycling absorption process	TCAP	active	Hydrogen isotope separation process using thermal cycling on metal hydrides	corpus
-fuel-pellet	concept	燃料芯块	fuel pellet		active	Frozen hydrogen isotope pellet for plasma fueling via pellet injection	corpus
+fuel-pellet	concept	燃料丸	fuel pellet		active	Frozen hydrogen isotope pellet for plasma fueling via pellet injection	corpus
 fueling-efficiency	metric	加料效率	fueling efficiency		active	Fraction of injected fuel reaching the plasma core	corpus
 # ==== Batch 15: Diagnostic Systems ====
 rogowski-coil	diagnostic	罗戈夫斯基线圈	Rogowski coil		active	Toroidal pickup coil measuring plasma current	corpus
@@ -671,7 +671,7 @@ alfven-continuum	concept	Alfvén连续谱	Alfvén continuum		active	Continuous s
 rsae	concept	反剪切Alfvén本征模	reversed shear Alfvén eigenmode	RSAE	active	Gap mode in reversed shear region, also called Alfvén cascade	corpus
 bae	concept	β诱导Alfvén本征模	beta-induced Alfvén eigenmode	BAE	active	Alfvén eigenmode in the beta-induced gap of the continuum	corpus
 energetic-particle-mode	concept	高能粒子模	energetic particle mode	EPM	active	Non-perturbative fast-ion driven mode in the Alfvén continuum	corpus
-parametric-instability	concept	参数不稳定性	parametric instability		active	Nonlinear laser-plasma coupling instability important in ICF	corpus
+parametric-instability	concept	参量不稳定性	parametric instability		active	Nonlinear laser-plasma coupling instability important in ICF	corpus
 # ==== Batch 21: Fusion Reactions & Nuclear Physics ====
 dt-reaction	concept	D-T反应	D-T reaction		active	Deuterium-tritium fusion reaction producing 14.1 MeV neutron and 3.5 MeV alpha	corpus
 deuterium-tritium	concept	氘氚	deuterium-tritium	D-T	active	Mixture of deuterium and tritium used as primary fusion fuel	corpus

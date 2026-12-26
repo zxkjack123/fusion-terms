@@ -485,7 +485,6 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 原硅酸锂	正硅酸锂	forbidden	zh	误译ortho-：正确为 正硅酸锂
 去氚系数	去氚因子	deprecated	zh	internal:dict-improvements
 去皮-气球模	剥离-气球模	forbidden	zh	误译peeling(剥离≠去皮)：正确为 剥离-气球模
-参量不稳定性	参数不稳定性	deprecated	zh	非标准变体：应为 参数不稳定性
 及时再堆积	即时再沉积	forbidden	zh	误译prompt+redeposition：正确为 即时再沉积
 双液体模型	双流体模型	forbidden	zh	误译fluid：正确为 双流体模型
 双空位形	双零位形	forbidden	zh	误译：正确为 双零位形
@@ -1342,12 +1341,12 @@ wastepackage	waste package	forbidden	en	auto-added for coverage uplift
 燃料回收	燃料再循环	forbidden	zh	误译recycling：正确为 燃料再循环
 燃料回炉	燃料再循环	forbidden	zh	非学术口语化：正确为 燃料再循环
 燃料回路	燃料循环	forbidden	zh	误译cycle(循环≠回路)：正确为 燃料循环
-燃料弹丸	燃料芯块	forbidden	zh	误混聚变弹丸义：正确为 燃料芯块
 燃料循环利用	燃料再循环	forbidden	zh	误译recycling：正确为 燃料再循环
 燃料留存	燃料滞留	deprecated	zh	internal:dict-improvements
 燃料胶囊	靶丸	forbidden	zh	误译capsule：正确为 靶丸
 燃料舱	靶丸	forbidden	zh	误译capsule：正确为 靶丸
-燃料颗粒	燃料芯块	forbidden	zh	误译pellet(芯块≠颗粒)：正确为 燃料芯块
+燃料芯块	燃料丸	deprecated	zh	裂变燃料芯块义；聚变冷冻燃料应为 燃料丸
+燃料颗粒	燃料丸	forbidden	zh	误译pellet(丸≠颗粒)：正确为 燃料丸
 燃油循环	燃料循环	forbidden	zh	误译fuel(燃料≠燃油)：正确为 燃料循环
 燃点	点火温度	forbidden	zh	误译(化学义)：聚变应为 点火温度
 燃烧分数	燃烧份额	deprecated	zh	非标准：应为 燃烧份额
