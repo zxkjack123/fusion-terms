@@ -98,9 +98,7 @@ def test_tsv_safe_for_line_based_importer(bridge):
 
 
 def test_cli_default_dry_run_and_path_guard(bridge):
-    scratch = Path('/home/gw/work/2026-12-09-approval-bridge')
-    scratch.mkdir(parents=True, exist_ok=True)
-    with tempfile.TemporaryDirectory(prefix='cli-check-', dir=scratch) as directory:
+    with tempfile.TemporaryDirectory(prefix='cli-check-') as directory:
         review, out = Path(directory) / 'review.tsv', Path(directory) / 'diff.tsv'
         data = [row('approve'), row('reject'), row(), row('approve', 'mystery')]
         with review.open('w', encoding='utf-8', newline='') as stream:
@@ -125,9 +123,7 @@ def test_cli_default_dry_run_and_path_guard(bridge):
 
 def test_real_importer_dry_run(bridge):
     repo = Path(__file__).resolve().parents[1]
-    scratch = Path('/home/gw/work/2026-12-09-approval-bridge')
-    scratch.mkdir(parents=True, exist_ok=True)
-    with tempfile.TemporaryDirectory(prefix='import-check-', dir=scratch) as directory:
+    with tempfile.TemporaryDirectory(prefix='import-check-') as directory:
         diff = Path(directory) / 'diff.tsv'
         data = row('approve')
         data['建议写法'] = 'approval bridge synthetic acceptance anchor'
