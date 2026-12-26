@@ -17,6 +17,7 @@
 
 ### Added
 
+- definitions/review：处理 review 队列第 1 批高频 6 组（扰动/回收/热流/间隙/穿透/供电，85 条命中）：热流 11 条改定义为「热流密度」，其余 74 条登记 73 条子句级语境豁免；review 261→176、strict 0。 #T-6196
 - definitions/registry：处理 #6196 最后 6 条 strict：6 行定义改用首选词（输运垒、同步辐射、磁流体力学、热流密度、燃料丸）；并纠正两条方向写反的判废——`parametric-instability` 首选改为 GB/T 的「参量不稳定性」（「参数不稳定性」降 alias），`fuel-pellet` 首选改为 GB/T 的「燃料丸」（「燃料芯块」降 deprecated 并为其裂变义加语境豁免，「燃料弹丸」转 alias）；strict 6→0、review 262。 #T-6196
 - definitions：按用户批准把 5 行定义中 6 处过程义「中性束注入」统一为 preferred「中性粒子束注入」，保留「中性束注入器」装置名；strict 从 10 降到 6。新增 `docs/notes/术语候选周期报告-2026-12-24.md`（11 条候选分诊：B 7 / C 4，无 A 档新增）。 #T-6196 #T-6471
 - cli：`fusion-term-lint` 取得可执行权限并安装到 `~/.local/bin/fusion-term-lint`（系统 PATH 软链）；`pipeline/term_lint.py` 新增 `merge_substitutions`——每次运行从 registry 现读术语，派生 substitutions 表只补建议、不能复活已删除词（防止陈旧产物报错）；新增 2 条回归测试（陈旧 substitutions、可执行入口/异目录运行）。 #T-6196

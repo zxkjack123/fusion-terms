@@ -47,3 +47,76 @@ mhd pressure drop	liquid-metal MHD pressure drop	英文定义中的固定技术�
 远程维修	远程维修或更换	remote maintenance 一般做法
 回收	回收可用能量	余热回收过程中回收可用能量，一般汉语动词义
 燃料芯块	核燃料芯块	裂变燃料芯块义（IAEA 包壳定义）；聚变冷冻燃料为 燃料丸
+扰动	ICF靶丸在早期辐照阶段由激光不均匀性留下的几何扰动印记	perturbation/扰动动词义，非 disruption
+扰动	一种破坏托卡马克轴对称性的磁场扰动	perturbation/扰动动词义，非 disruption
+扰动	与不稳定性时空结构(或频率和相位)相匹配的外加磁扰动	perturbation/扰动动词义，非 disruption
+扰动	仅包括那些可能导致对处置设施直接扰动（即扰动废物本身	perturbation/扰动动词义，非 disruption
+扰动	但并非所有有理面对给定扰动都共振	perturbation/扰动动词义，非 disruption
+扰动	使得密度扰动增长	perturbation/扰动动词义，非 disruption
+扰动	其扰动不影响等离子体边界的磁流体动力学不稳定性	perturbation/扰动动词义，非 disruption
+扰动	具有锯齿状振幅变化的大尺度内部磁流体动力学扰动	perturbation/扰动动词义，非 disruption
+扰动	利用脉冲极向场扰动驱动非感应电流的方法	perturbation/扰动动词义，非 disruption
+扰动	包括组成等离子体的粒子和电磁场的振荡在内的等离子体扰动的传播	perturbation/扰动动词义，非 disruption
+扰动	只演化扰动δf=f-f_0的PIC方法	perturbation/扰动动词义，非 disruption
+扰动	回旋玻姆输运 gyro-Bohm transport 与长波长等离子体扰动有关的反常扩散	perturbation/扰动动词义，非 disruption
+扰动	回旋频率)与某些外加扰动频率(例如	perturbation/扰动动词义，非 disruption
+扰动	在比较用于抑制边缘局域模的外加扰动时作为共振参考	perturbation/扰动动词义，非 disruption
+扰动	在电网扰动时为关键负载提供无缝供电	perturbation/扰动动词义，非 disruption
+扰动	在等离子体内出现某种扰动时	perturbation/扰动动词义，非 disruption
+扰动	垂直磁力线方向的任何扰动都有可能使磁力线相对等离子体滑动而产生重叠	perturbation/扰动动词义，非 disruption
+扰动	如果扰动的强度随时间而增长	perturbation/扰动动词义，非 disruption
+扰动	对密度的螺旋形扰动而出现的静电宏观不稳定性	perturbation/扰动动词义，非 disruption
+扰动	所研究扰动共振面近旁薄电阻层以外的区域	perturbation/扰动动词义，非 disruption
+扰动	所研究扰动发生共振的那个有理面近旁的很薄的一层	perturbation/扰动动词义，非 disruption
+扰动	是否与特定螺旋扰动共振取决于扰动模数	perturbation/扰动动词义，非 disruption
+扰动	没有外部扰动时	perturbation/扰动动词义，非 disruption
+扰动	用于描述扰动场中的输运	perturbation/扰动动词义，非 disruption
+扰动	用于施加磁扰动以研究边缘局域模抑制或缓解的线圈	perturbation/扰动动词义，非 disruption
+扰动	由一定匝数(通常为几十匝)截面较小(直径为零点几到几毫米)的线圈绕成的小螺旋管构成的测量线圈所在点磁场强度和磁扰动等的线圈	perturbation/扰动动词义，非 disruption
+扰动	由于某种扰动使磁化等离子体柱某些地方收缩	perturbation/扰动动词义，非 disruption
+扰动	由撕裂模产生的磁岛扰动使自举电流发生改变	perturbation/扰动动词义，非 disruption
+扰动	磁扰动使原本规则的运动轨道随机化后形成的轨道	perturbation/扰动动词义，非 disruption
+扰动	磁扰动使磁力线或粒子轨道随机化的性质	perturbation/扰动动词义，非 disruption
+扰动	聚变堆主要参数在远大于 α 粒子慢化时间或磁扰动穿透等离子体的时间或机械结构热平衡的时间内保持不变的运行	perturbation/扰动动词义，非 disruption
+扰动	适用于大幅扰动与边缘等离子体	perturbation/扰动动词义，非 disruption
+扰动	降低小幅扰动的统计噪声	perturbation/扰动动词义，非 disruption
+回收	「全寿期循环」（life cycle）一词（相对于寿命 lifetime）意味着寿命确实是循环性的（如回收或后处理的情形）	recovery/通用回收义，非 plasma recycling
+回收	为回收裂变材料而进行的后处理	recovery/通用回收义，非 plasma recycling
+回收	也称为溶液采矿或原地回收	recovery/通用回收义，非 plasma recycling
+回收	以便回收这些矿物	recovery/通用回收义，非 plasma recycling
+回收	包括由对先前已辐照燃料进行后处理所回收的可裂变材料制成的燃料	recovery/通用回收义，非 plasma recycling
+回收	可徒手接触回收的材料	recovery/通用回收义，非 plasma recycling
+回收	回收氚的工艺单元	recovery/通用回收义，非 plasma recycling
+回收	在布雷顿循环中回收排气流热量的换热器	recovery/通用回收义，非 plasma recycling
+回收	处理真空排气以回收D	recovery/通用回收义，非 plasma recycling
+回收	描述材料经中子活化后其活化产物能在更短时间内达到可回收水平的一种属性	recovery/通用回收义，非 plasma recycling
+回收	未来装置的活化材料回收时间表有望缩短	recovery/通用回收义，非 plasma recycling
+回收	水或废气流中去除并回收氚的系统统称（含大气与水的除氚系统）	recovery/通用回收义，非 plasma recycling
+回收	直接从排气中回收未燃尽燃料并回注	recovery/通用回收义，非 plasma recycling
+回收	贮存及回收设备的独立专用建筑	recovery/通用回收义，非 plasma recycling
+回收	远程操控回收是需要遥控操作设备进行的材料回收	recovery/通用回收义，非 plasma recycling
+热流	与现有装置在边缘局域模间歇期附着高约束模条件下的刮削层热流宽度测量相符	heat-flux 简写或复合词，非误用
+间隙	全局Alfvén本征模是剪切Alfvén间隙中具有全局空间结构的本征模	gap/物理间隙义，非 clearance
+间隙	反剪切Alfvén本征模是反剪切区中的间隙模	gap/物理间隙义，非 clearance
+间隙	存在于频谱间隙中的离散剪切Alfvén波	gap/物理间隙义，非 clearance
+间隙	它们是以不连续的无阻尼的间隙模式存在	gap/物理间隙义，非 clearance
+间隙	托卡马克(2.1.284)等离子体的环向特性使阿尔芬波的原先的连续谱产生间隙	gap/物理间隙义，非 clearance
+间隙	放电期间主动控制等离子体与器壁间隙以保持形状的方法	gap/物理间隙义，非 clearance
+间隙	裂变产物从燃料棒间隙的释放（尤其是在反应堆堆芯中）	gap/物理间隙义，非 clearance
+间隙	间隙原子是位移到晶格间隙位置的原子	gap/物理间隙义，非 clearance
+穿透	也可以将废物装入专门设计的“穿透器”	penetration 义，非 permeation
+穿透	以大于阿尔芬速度(相对于还未被它穿透的等离子体)的传播	penetration 义，非 permeation
+穿透	它随着磁场穿透壁的时间增长	penetration 义，非 permeation
+穿透	屏蔽中穿透件	penetration 义，非 permeation
+穿透	电子束穿透薄试样成像的电镜方法	penetration 义，非 permeation
+穿透	电流穿透优于偶宇称	penetration 义，非 permeation
+穿透	确保压力边界部件在失稳断裂前先出现可检测的穿透泄漏	penetration 义，非 permeation
+穿透	聚变堆主要参数在远大于 α 粒子慢化时间或磁扰动穿透等离子体的时间或机械结构热平衡的时间内保持不变的运行	penetration 义，非 permeation
+供电	为极向场线圈供电的电源系统	供电动词/通用电源义，非 power-supply 系统名
+供电	因而大大减少了欧姆线圈的安匝数及其供电电源的功率	供电动词/通用电源义，非 power-supply 系统名
+供电	在失超保护时提供电流旁路	供电动词/通用电源义，非 power-supply 系统名
+供电	在电网扰动时为关键负载提供无缝供电	供电动词/通用电源义，非 power-supply 系统名
+供电	失去厂外电源时为安全级负荷供电的备用柴油发电机组	供电动词/通用电源义，非 power-supply 系统名
+供电	或由备用交流电源供电的母线所损失的可用交流电	供电动词/通用电源义，非 power-supply 系统名
+供电	把超导磁体回路与其供电电源和低温供给连接起来的系统	供电动词/通用电源义，非 power-supply 系统名
+供电	经逆变器由厂内蓄电池供电的母线	供电动词/通用电源义，非 power-supply 系统名

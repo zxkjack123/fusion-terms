@@ -2537,7 +2537,7 @@ helicon-current-drive	zh	在低场等离子体中以低于ω_lh的螺旋波驱�
 helium-ash-removal	en	Active pumping of helium ash produced by D-T fusion to maintain low f_He in core plasma.	internal:dict-improvements
 helium-ash-removal	zh	主动抽除D-T聚变产生的氦灰，保持芯部低f_He的方法。	internal:dict-improvements
 high-heat-flux-testing	en	HHFT, qualification of plasma-facing components under cyclic heat fluxes (electron beam or neutral beam).	internal:dict-improvements
-high-heat-flux-testing	zh	以电子束或中性束进行循环热流加载，鉴定面向等离子体部件的试验。	internal:dict-improvements
+high-heat-flux-testing	zh	以电子束或中性束进行循环热流密度加载，鉴定面向等离子体部件的试验。	internal:dict-improvements
 hot-functional-testing	en	Pre-operational test of plant systems at design temperature and pressure without nuclear power.	internal:dict-improvements
 hot-functional-testing	zh	无核功率条件下在设计温度与压力下对装置系统进行的运行前试验。	internal:dict-improvements
 hot-isostatic-pressing	en	HIP, joining or densification process applying isostatic gas pressure at elevated temperature.	internal:dict-improvements
@@ -2915,7 +2915,7 @@ activation-foil	zh	置于中子场中的薄金属箔，辐照后通过γ计数�
 actively-cooled-component	en	Component with internal coolant channels removing heat continuously during plasma operation.	internal:dict-improvements
 actively-cooled-component	zh	内部带冷却剂通道，在等离子体放电期间连续散热的部件。	internal:dict-improvements
 armor-tile	en	Plasma-facing tile (W, Be, CFC) protecting structural materials from particle and heat fluxes.	internal:dict-improvements
-armor-tile	zh	面向等离子体的瓦片（W、Be、CFC），保护结构材料免受粒子与热流冲击。	internal:dict-improvements
+armor-tile	zh	面向等离子体的瓦片（W、Be、CFC），保护结构材料免受粒子与热流密度冲击。	internal:dict-improvements
 articulated-boom	en	Multi-jointed remote-handling arm deployed through equatorial port for in-vessel maintenance.	internal:dict-improvements
 articulated-boom	zh	通过赤道窗口部署的多关节遥操作机械臂，用于真空室内维护作业。	internal:dict-improvements
 atmosphere-detritiation-system	en	Building HVAC subsystem capturing tritium from room air via catalytic oxidation and water absorption.	internal:dict-improvements
@@ -2985,7 +2985,7 @@ fire-detection-system	zh	由烟、热、火焰传感器组成、触发火灾区�
 fire-suppression-system	en	Engineered system delivering water, gas (CO2, FK-5-1-12), or foam to extinguish fires; designed for nuclear-grade reliability.	internal:dict-improvements
 fire-suppression-system	zh	向火源喷射水、气体（CO2、FK-5-1-12）或泡沫的工程灭火系统，按核级可靠性设计。	internal:dict-improvements
 first-wall-cooling	en	Coolant circuit removing surface heat flux and nuclear heating from the first-wall panels.	internal:dict-improvements
-first-wall-cooling	zh	带走第一壁面板表面热流与核热沉积的冷却回路。	internal:dict-improvements
+first-wall-cooling	zh	带走第一壁面板表面热流密度与核热沉积的冷却回路。	internal:dict-improvements
 flux-conserver	en	Conducting wall around spheromak/FRC plasma whose image currents conserve magnetic flux on resistive timescales.	internal:dict-improvements
 flux-conserver	zh	围绕球马克/FRC等离子体的导电壁，其镜像电流在电阻时间尺度内保持磁通量守恒。	internal:dict-improvements
 flywheel-energy-storage	en	Rotating mass storing kinetic energy delivered as pulsed power to magnets via motor-generator.	internal:dict-improvements
@@ -3423,7 +3423,7 @@ impurity-spectroscopy	en	Spectroscopic measurement of impurity line emission to 
 impurity-spectroscopy	zh	测量杂质谱线辐射以推断杂质密度与输运的诊断。	internal:dict-improvements
 interferometry	en	Diagnostic measuring line-integrated electron density via phase shift of laser/microwave through plasma.	internal:dict-improvements
 ir-thermography	en	Infrared imaging of plasma-facing surfaces measuring surface temperature and inferring heat flux.	internal:dict-improvements
-ir-thermography	zh	面向等离子体表面的红外成像，测量表面温度并推断热流。	internal:dict-improvements
+ir-thermography	zh	面向等离子体表面的红外成像，测量表面温度并推断热流密度。	internal:dict-improvements
 langmuir-probe	en	Biased electrode immersed in edge plasma measuring local Te, ne, and floating potential.	internal:dict-improvements
 magnetic-diagnostics	en	Set of pickup coils, flux loops, and Rogowski coils measuring plasma magnetic configuration.	internal:dict-improvements
 magnetic-flux-loop	en	Single-turn coil around the vessel measuring poloidal flux for equilibrium reconstruction.	internal:dict-improvements
@@ -3565,7 +3565,7 @@ additive-risk-projection-model	zh	假设辐射诱发额外风险与基线风险�
 aditya-u	zh	印度IPR的中型托卡马克（ADITYA升级版），用于等离子体物理研究。	internal:dict-improvements
 adsorption	zh	气体或液体中的原子、分子或离子吸附到表面的过程。	internal:dict-improvements
 advanced-divertor-concept	en	Alternative divertor configurations (snowflake, super-X, X-divertor) for improved heat flux handling.	internal:dict-improvements
-advanced-divertor-concept	zh	改善热流处理的非常规偏滤器位形（雪花、超X、X偏滤器）。	internal:dict-improvements
+advanced-divertor-concept	zh	改善热流密度处理的非常规偏滤器位形（雪花、超X、X偏滤器）。	internal:dict-improvements
 advanced-fuel	en	Fusion fuel beyond DT (e.g., D-D, D-3He, p-11B) with reduced or no neutron output.	internal:dict-improvements
 advanced-fuel	zh	超越DT的聚变燃料（如D-D、D-3He、p-11B），中子产额降低或无中子。	internal:dict-improvements
 advanced-tokamak	en	Tokamak operation regime with high bootstrap-current fraction, weak/reversed shear, and improved confinement.	internal:dict-improvements
@@ -3624,7 +3624,7 @@ asynchronous	en	Operating without synchronized clocks; events occur independentl
 asynchronous	zh	无同步时钟运行，事件在时间上独立发生。	internal:dict-improvements
 atmospheric-dispersion	zh	释放的气载放射性物质在大气中的输运与稀释。	internal:dict-improvements
 attached-regime	en	Divertor operation with high plasma temperature at target (no detachment); high heat flux.	internal:dict-improvements
-attached-regime	zh	靶板高等离子体温度（未脱靶）的偏滤器运行模式，热流较高。	internal:dict-improvements
+attached-regime	zh	靶板高等离子体温度（未脱靶）的偏滤器运行模式，热流密度较高。	internal:dict-improvements
 attenuation	zh	辐射在介质中因吸收与散射而强度降低。	internal:dict-improvements
 attributable-risk	zh	在受照人群中可归因于该照射的额外风险。	internal:dict-improvements
 audit	zh	对过程、文件或系统进行独立系统的合规性核查。	internal:dict-improvements
@@ -4281,7 +4281,7 @@ flux-confinement	zh	场反位形中，等离子体由分界面内闭合的极向
 flux-coordinate	en	A coordinate system based on magnetic flux surfaces.	corpus
 flux-coordinate	zh	磁通坐标是基于磁通面的坐标系。	corpus
 flux-expansion	en	The geometric spreading of magnetic flux tubes, used to reduce the target heat flux.	corpus
-flux-expansion	zh	磁通膨胀是磁通管的几何扩张，用于降低靶板热流。	corpus
+flux-expansion	zh	磁通膨胀是磁通管的几何扩张，用于降低靶板热流密度。	corpus
 flux-surface	en	Nested toroidal surface on which the poloidal flux is constant.	corpus
 flux-surface	zh	极向磁通为常数的嵌套环形曲面。	corpus
 flux-tube	en	Tube-shaped region bounded by magnetic field lines.	corpus
@@ -5470,7 +5470,7 @@ slow-wave	en	The slow electrostatic wave branch in the lower hybrid range.	corpu
 slow-wave	zh	慢波是低杂波范围内的慢静电波支。	corpus
 small-freight-container	zh	见 货运容器。	translated:IAEA-safety-glossary
 snowflake-divertor	en	An advanced divertor whose second-order null point splits the heat flux.	corpus
-snowflake-divertor	zh	雪花偏滤器是二阶零点使热流分裂的先进偏滤器。	corpus
+snowflake-divertor	zh	雪花偏滤器是二阶零点使热流密度分裂的先进偏滤器。	corpus
 social-license	en	The informal acceptance by local communities and the public for siting and operating a fusion facility.	corpus
 social-license	zh	社会许可：当地社区与公众对聚变设施选址与运行的接受。	corpus
 software-dependency	en	A dependency on an external software package, not a physical dependency.	corpus
@@ -5562,7 +5562,7 @@ substantiation	zh	见 设备鉴定。	translated:IAEA-safety-glossary
 super-h-mode	en	A high-performance H-mode with a very wide and tall pedestal.	corpus
 super-h-mode	zh	超级H模是具有很宽、很高基座的高性能 H 模。	corpus
 super-x-divertor	en	An extended-leg divertor that increases the target radius to reduce heat flux.	corpus
-super-x-divertor	zh	Super-X偏滤器是通过增大靶板半径降低热流的延长腿偏滤器。	corpus
+super-x-divertor	zh	Super-X偏滤器是通过增大靶板半径降低热流密度的延长腿偏滤器。	corpus
 superconducting-joint	en	A joint between two superconducting conductors that is made with as low a resistance as possible, so that the connection does not significantly degrade the performance of the conductor it joins.	corpus
 superconducting-joint	zh	两根超导导体之间的连接，其电阻尽可能低，使该连接不致明显降低所连接导体的性能。	corpus
 superconducting-magnet	en	A magnet wound from superconducting wire and operated below its critical temperature.	corpus
@@ -5641,7 +5641,7 @@ thermal-scattering	en	Neutron scattering from atoms bound in a material at therm
 thermal-scattering	zh	热散射是热能量下束缚原子对中子的散射。	corpus
 thermal-shield	zh	聚变/核工程术语，指“冷屏”这一技术概念。	internal:dict-improvements
 thermal-shock	en	Single-pulse high heat flux damage to the PFC.	corpus
-thermal-shock	zh	热冲击是单脉冲高热流对PFC造成的损伤。	corpus
+thermal-shock	zh	热冲击是单脉冲高热流密度对PFC造成的损伤。	corpus
 thermodiffusion	en	Temperature-gradient-driven particle flux (Soret effect in plasmas).	corpus
 thermodiffusion	zh	热扩散是温度梯度驱动的粒子通量，即等离子体中的Soret效应。	corpus
 thermodynamic-diameter	zh	见 活度中位空气动力学直径。	translated:IAEA-safety-glossary
@@ -5899,7 +5899,7 @@ dissolution-rate	zh	溶解速率：结构材料在流动液态金属或冷却剂
 dissolved-hydrogen	en	Fusion/nuclear engineering term corresponding to 'dissolved hydrogen'.	internal:dict-improvements
 dissolved-hydrogen	zh	聚变/核工程术语，指“dissolved hydrogen”这一技术概念。	internal:dict-improvements
 divertor-erosion	en	Material removal from divertor target surfaces due to plasma particle and heat flux bombardment.	corpus
-divertor-erosion	zh	偏滤器侵蚀：偏滤器靶板表面在等离子体粒子与热流轰击下发生材料去除的过程。	corpus
+divertor-erosion	zh	偏滤器侵蚀：偏滤器靶板表面在等离子体粒子与热流密度轰击下发生材料去除的过程。	corpus
 divertor-spectroscopy	en	Optical spectroscopic diagnostics dedicated to divertor plasma characterization.	corpus
 divertor-spectroscopy	zh	偏滤器光谱诊断：专门用于偏滤器等离子体特性测量的光谱诊断方法。	corpus
 dual-coolant	en	Fusion/nuclear engineering term corresponding to 'dual coolant'.	internal:dict-improvements
