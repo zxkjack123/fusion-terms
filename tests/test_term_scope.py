@@ -243,6 +243,12 @@ def test_curated_contexts_exempt_real_valid_uses() -> None:
         "转化": "通过电荷交换将加速离子转化为中性粒子。",
         "流量": "温度或流体流量的变化。",
         "热通量": "热通量工程分析工具包（Heat flux Engineering Analysis Toolkit）。",
+        "最佳": "以实现对测量和/或观测数据的最佳拟合的过程。",
+        "步骤": "采样可作为测量的预备步骤。",
+        "喷射": "向火源喷射水。",
+        "波加热": "主要包括中性粒子束注入和射频波加热等。",
+        "弯曲": "带受控摩擦的弯曲导管。",
+        "覆盖层": "在工程覆盖层之下。",
     }
     for term, text in samples.items():
         hits = [

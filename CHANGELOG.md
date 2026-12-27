@@ -17,6 +17,7 @@
 
 ### Added
 
+- definitions/review：review 队列第 3 批——14 行定义改正（锯齿振荡、该回路、粉尘产生机制、磁化惯性聚变、离子注入、可用率、壁处理、维护窗口、模块化线圈、换热器、择优溅射等），77 条合法语境豁免；review 100→7，剩余 7 条均为「磁流体动力学」口径组；strict 0。 #T-6929
 - definitions/review：review 队列第 2 批——36 行定义改正（等离子体、真空室、中心螺管、内输运垒、三角形变、低杂波、电流猝灭、窗口插件等），34 条合法语境豁免；review 176→100、strict 0。 #T-6929
 - definitions/review：处理 review 队列第 1 批高频 6 组（扰动/回收/热流/间隙/穿透/供电，85 条命中）：热流 11 条改定义为「热流密度」，其余 74 条登记 73 条子句级语境豁免；review 261→176、strict 0。 #T-6196
 - definitions/registry：处理 #6196 最后 6 条 strict：6 行定义改用首选词（输运垒、同步辐射、磁流体力学、热流密度、燃料丸）；并纠正两条方向写反的判废——`parametric-instability` 首选改为 GB/T 的「参量不稳定性」（「参数不稳定性」降 alias），`fuel-pellet` 首选改为 GB/T 的「燃料丸」（「燃料芯块」降 deprecated 并为其裂变义加语境豁免，「燃料弹丸」转 alias）；strict 6→0、review 262。 #T-6196

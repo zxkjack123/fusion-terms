@@ -1413,7 +1413,7 @@ radio-frequency-heating	zh	RF加热 在等离子体中利用射频波(电磁波)
 residual-resistance-ratio	zh	超导体基体材料室温电阻与低温剩余电阻率之比。取略高于临界温度处的电阻值为剩余电阻率。	GB/T-4960.9
 resonant-ions-electrons	zh	当等离子体中粒子运动的特征频率之一(例如，回旋频率)与某些外加扰动频率(例如，射频波)匹配时发生共振的离子/电子。	GB/T-4960.9
 reversed-field-pinch	zh	极向场和环向场的大小接近的环向磁约束。当等离子体电流超过临界值时接近等离子体边缘的环向场变成反向，使稳定性得到维持。	GB/T-4960.9
-sawtooth-stabilization	zh	抑制各种锯齿波动使等离子体稳定的方法。	GB/T-4960.9
+sawtooth-stabilization	zh	抑制各种锯齿振荡使等离子体稳定的方法。	GB/T-4960.9
 septum	zh	横放于波导内并通过高导电接头连接于内壁上的金属板，该板体通常根据电感、电容或阻抗参数要求设计出一个或多个窗口。	GB/T-4960.9
 shockwave-tube	zh	充电到高压的电容器组在管的一端对气体放电来电离和加热气体，从而产生激波的充气管。	GB/T-4960.9
 shock-wave-heating	zh	利用激波的形成和传播实现等离子体加热。加热机理基本上不可逆，给予等离子体的能量总是大于由相同幅值的绝热压缩得到的值。	GB/T-4960.9
@@ -2900,7 +2900,7 @@ uninterruptible-power-supply	zh	UPS，电池支持的逆变器，在电网扰动
 w7-as	en	Wendelstein 7-AS, modular stellarator at IPP Garching (1988-2002), predecessor of W7-X.	internal:dict-improvements
 w7-as	zh	德国IPP Garching的W7-AS模块化仿星器（1988-2002），W7-X的前身。	internal:dict-improvements
 wendelstein-7x	en	W7-X, IPP Greifswald optimized stellarator with superconducting modular coils, R=5.5 m.	internal:dict-improvements
-wendelstein-7x	zh	德国IPP Greifswald的优化仿星器，采用超导模块线圈，R=5.5 m（W7-X）。	internal:dict-improvements
+wendelstein-7x	zh	德国IPP Greifswald的优化仿星器，采用超导模块化线圈，R=5.5 m（W7-X）。	internal:dict-improvements
 wham	en	Wisconsin HTS Axisymmetric Mirror, prototype HTS mirror device targeting high-mirror-ratio compact fusion path.	internal:dict-improvements
 wham	zh	威斯康星高温超导轴对称磁镜原型，目标高磁镜比的紧凑聚变路线（WHAM）。	internal:dict-improvements
 z-machine	en	Sandia pulsed-power facility delivering ~25 MA to wire-array Z-pinch targets for ICF and HEDP.	internal:dict-improvements
@@ -3371,7 +3371,7 @@ general-fusion	zh	加拿大民营聚变公司，开发磁化靶聚变（MTF）�
 helicity-space	en	US private fusion startup developing helicity-driven plasma propulsion and energy.	internal:dict-improvements
 helicity-space	zh	美国民营聚变创业公司，开发螺旋度驱动等离子体推进与能源。	internal:dict-improvements
 hyperjet-fusion	en	US private fusion startup developing plasma-jet driven magneto-inertial fusion.	internal:dict-improvements
-hyperjet-fusion	zh	美国民营聚变创业公司，开发等离子体喷流驱动磁惯性聚变。	internal:dict-improvements
+hyperjet-fusion	zh	美国民营聚变创业公司，开发等离子体喷流驱动磁化惯性聚变。	internal:dict-improvements
 kronos-fusion-energy	en	US private fusion startup pursuing innovative confinement schemes.	internal:dict-improvements
 kronos-fusion-energy	zh	美国民营聚变创业公司，研究新型约束方案。	internal:dict-improvements
 kyoto-fusioneering	en	Japanese fusion engineering company providing breeding-blanket and tritium technology services.	internal:dict-improvements
@@ -3540,7 +3540,7 @@ accuracy	zh	测量值或计算值与真实值的吻合程度。	internal:dict-im
 ace-format	en	A Compact ENDF: binary cross-section format used by MCNP and Serpent.	internal:dict-improvements
 ace-format	zh	紧凑ENDF格式，MCNP与Serpent使用的二进制截面格式。	internal:dict-improvements
 acoustic-driver	en	Mechanical driver using sound waves to compress fuel in some MIF schemes (e.g., General Fusion).	internal:dict-improvements
-acoustic-driver	zh	利用声波压缩燃料的机械驱动器，用于部分磁惯性聚变方案（如General Fusion）。	internal:dict-improvements
+acoustic-driver	zh	利用声波压缩燃料的机械驱动器，用于部分磁化惯性聚变方案（如General Fusion）。	internal:dict-improvements
 activated-carbon-filter	en	Filter using activated carbon to adsorb volatile species, including iodine and tritiated hydrocarbons.	internal:dict-improvements
 activated-carbon-filter	zh	使用活性炭吸附挥发性物质（包括碘和氚化烃）的过滤器。	internal:dict-improvements
 activated-corrosion-product	en	Radioactive nuclide produced when corrosion-released metal ions become activated by neutron flux in coolant loops.	internal:dict-improvements
@@ -3697,7 +3697,7 @@ bootstrap-generation	zh	环形等离子体中通过新经典机制产生环向�
 boozer-coordinates	en	Magnetic flux coordinates with straight field lines in 2D, used for stellarator equilibrium analysis.	internal:dict-improvements
 boozer-coordinates	zh	二维直磁力线磁通坐标，用于仿星器平衡分析。	internal:dict-improvements
 boron-powder-injection	en	Real-time wall conditioning by injecting fine boron powder during discharges to reduce impurities.	internal:dict-improvements
-boron-powder-injection	zh	放电期间实时注入细硼粉以减少杂质的壁条件控制方法。	internal:dict-improvements
+boron-powder-injection	zh	放电期间实时注入细硼粉以减少杂质的壁处理方法。	internal:dict-improvements
 bounce-averaged-drift	en	Drift averaged over the bounce motion of trapped particles, used in neoclassical theory.	internal:dict-improvements
 bounce-averaged-drift	zh	沿俘获粒子弹跳运动平均的漂移，用于新经典理论。	internal:dict-improvements
 boundary-condition	en	Constraint specifying solution behavior on the boundary of a computational domain.	internal:dict-improvements
@@ -3740,7 +3740,7 @@ carrier	zh	聚变/核工程术语，对应英文“carrier”。	internal:dict-i
 cascade-damage	en	Atomic displacement defect cascade from energetic particle impact.	corpus
 cascade-damage	zh	级联损伤是高能粒子撞击产生的原子位移缺陷级联。	corpus
 cassette-replacement	en	A remote-handling operation that extracts and replaces divertor cassettes through dedicated maintenance ports.	corpus
-cassette-replacement	zh	暗盒更换：经专用维护端口提取并更换偏滤器暗盒的遥控操作。	corpus
+cassette-replacement	zh	暗盒更换：经专用维护窗口提取并更换偏滤器暗盒的遥控操作。	corpus
 castellation	en	Castellated slots machined into plasma-facing component tiles in order to relieve thermal stress.	corpus
 castellation	zh	切槽结构：为释放热应力而在面向等离子体部件瓦块上机加工的槽。	corpus
 cause	zh	直接原因（direct cause）：使初始事件的观察原因得以发生的潜在薄弱环节（以及该潜在薄弱环节之所以存在的原因）。针对直接原因制定的纠正行动有时称为修复（repairs）。潜在薄弱环节（latent weakness）：安全层某一要素中未被察觉的劣化。若该要素被要求执行某项功能，此种劣化可能导致其无法按预期发挥作用。观察原因（observed cause）：直接导致初始事件的故障、动作、遗漏或状态。根本原因（root cause）：初始事件的根本原因，纠正该原因即可防止初始事件再次发生（即根本原因是指未能发现并纠正相关的潜在薄弱环节，以及此种未能发现并纠正之所以发生的原因）。针对根本原因制定的纠正行动有时称为补救（remedies）。	translated:IAEA-safety-glossary
@@ -3776,7 +3776,7 @@ cloud-shine	zh	云团浸没照射：空气中羽流内放射性核素发出的�
 co-deposition	en	Simultaneous deposition of eroded material with hydrogen isotopes.	corpus
 co-deposition	zh	共沉积是侵蚀材料与氢同位素的同步沉积。	corpus
 coating-degradation	en	The gradual deterioration of wall-conditioning coatings under plasma exposure.	corpus
-coating-degradation	zh	涂层退化：壁条件处理涂层在暴露于等离子体期间的逐渐劣化。	corpus
+coating-degradation	zh	涂层退化：壁处理涂层在暴露于等离子体期间的逐渐劣化。	corpus
 coincidence	zh	同时性：保护系统设计的一种特性，即须由若干通道给出两个或更多的重叠或同时的输出信号，方能由逻辑产生保护动作信号。	translated:IAEA-safety-glossary
 collisional-damping	en	Dissipation of wave or oscillation energy through collisions.	corpus
 collisional-damping	zh	碰撞阻尼是波或振荡能量通过碰撞耗散的过程。	corpus
@@ -4080,7 +4080,7 @@ dt-reaction	en	The reaction that at present offers the most promising route to t
 dust	en	Micron-scale particulates generated from PFC erosion and disruptions.	corpus
 dust	zh	粉尘是由 PFC 侵蚀与破裂产生的微米级颗粒物。	corpus
 dust-generation	en	Dust production mechanism from plasma erosion and flaking.	corpus
-dust-generation	zh	粉尘产生是等离子体侵蚀和剥落造成的粉尘生成机制。	corpus
+dust-generation	zh	等离子体侵蚀和剥落造成粉尘产生的机制。	corpus
 dust-safety	en	Safety concerns arising from mobilization of radioactive or toxic dust in loss events.	corpus
 dust-safety	zh	粉尘安全：事故工况下放射性/有毒粉尘再悬浮带来的安全问题。	corpus
 dust-transport	en	Dust dynamics, mobilization and transport inside the vacuum vessel.	corpus
@@ -4569,7 +4569,7 @@ iodine-thyroid-blocking	zh	在涉及放射性碘的核应急或辐射应急中�
 ion	zh	离子，指因获得或失去一个或多个绕核电子而带电的原子。完全电离的原子是指所有电子均被剥离的原子。	translated:ITER-glossary
 ion-bernstein-wave	en	A plasma wave that propagates perpendicular to the magnetic field at harmonics of the ion cyclotron frequency.	GB/T-4960.9
 ion-implantation	en	The embedding of energetic ions into the near-surface layers of plasma-facing component material.	corpus
-ion-implantation	zh	离子注入：能量离子嵌入面向等离子体部件材料的近表层。	corpus
+ion-implantation	zh	离子注入：能量离子注入面向等离子体部件材料的近表层。	corpus
 ionization	zh	聚变/核工程术语，对应英文“Ionization”。	internal:dict-improvements
 ionizing-radiation	zh	见 辐射。	translated:IAEA-safety-glossary
 irradiation-campaign	en	A planned series of material irradiation experiments carried out at a neutron source.	corpus
@@ -4976,7 +4976,7 @@ particle-pinch	en	Inward convective particle transport in tokamak plasmas.	corpu
 particle-pinch	zh	粒子箍缩是托卡马克等离子体中向内的对流粒子输运。	corpus
 passenger-aircraft	zh	见 飞机撞击。	translated:IAEA-safety-glossary
 passing-particle	en	In a toroidal magnetic confinement device, a particle that is not captured into a "banana orbit".	GB/T-4960.9
-passive-component	zh	其功能不依赖于诸如驱动、机械运动或供电等外部输入的部件。非能动部件没有运动部件，并且例如在履行其功能时只经历压力、温度或流体流量的变化。此外，某些以不可逆的作用或变化为基础而以极高可靠性发挥功能的部件可归入此类。非能动部件的例子有热交换器、管道、容器、电缆和构筑物。需要强调，本定义必然是概括性的，能动部件的相应定义也是如此。某些部件，如爆破片、止回阀、安全阀、注入器以及某些固态电子器件，具有在将其定为能动部件或非能动部件之前需特别考虑的特性。凡不是非能动部件的部件即为能动部件。另见部件、堆芯部件以及构筑物、系统和部件。	translated:IAEA-safety-glossary
+passive-component	zh	其功能不依赖于诸如驱动、机械运动或供电等外部输入的部件。非能动部件没有运动部件，并且例如在履行其功能时只经历压力、温度或流体流量的变化。此外，某些以不可逆的作用或变化为基础而以极高可靠性发挥功能的部件可归入此类。非能动部件的例子有换热器、管道、容器、电缆和构筑物。需要强调，本定义必然是概括性的，能动部件的相应定义也是如此。某些部件，如爆破片、止回阀、安全阀、注入器以及某些固态电子器件，具有在将其定为能动部件或非能动部件之前需特别考虑的特性。凡不是非能动部件的部件即为能动部件。另见部件、堆芯部件以及构筑物、系统和部件。	translated:IAEA-safety-glossary
 pathway	zh	见 照射途径。	translated:IAEA-safety-glossary
 patient	zh	接受卫生专业人员和/或其代理人服务的个人，这些服务旨在：(a) 促进健康；(b) 预防疾病和伤害；(c) 监测健康；(d) 维持健康；以及 (e) 对疾病、障碍和伤害进行医学治疗，以达到治愈，或在无法治愈时达到最佳的舒适和功能。包括某些无症状的个人。就 IAEA 安全标准中关于医疗照射的要求而言，「患者」一词仅指那些正在接受放射学诊疗程序的个人。	translated:IAEA-safety-glossary
 peak-ground-acceleration	zh	加速度记录图上显示的地面加速度的最大绝对值；地震在某一场址产生的最大的地面加速度。	translated:IAEA-safety-glossary
@@ -5099,7 +5099,7 @@ predator-prey-oscillation	zh	捕食-被捕食振荡是湍流与带状流之间�
 predictive-maintenance	zh	见 维护。	translated:IAEA-safety-glossary
 predisposal-management	zh	见 放射性废物管理。	translated:IAEA-safety-glossary
 preferential-sputtering	en	The preferential ejection of the lighter element from a multi-component target.	corpus
-preferential-sputtering	zh	择优溅射：多组分靶中较轻元素被优先溅射出去。	corpus
+preferential-sputtering	zh	择优溅射：多组分靶中较轻元素被择优溅射出去。	corpus
 preparedness-stage	zh	见 应急准备。	translated:IAEA-safety-glossary
 presheath	en	The ion acceleration transition region ahead of the Debye sheath.	corpus
 presheath	zh	预鞘是Debye鞘层之前的离子加速过渡区。	corpus
@@ -5114,7 +5114,7 @@ pressurizer	zh	稳压器是维持冷却回路系统压力的压力控制容器�
 pretreatment	zh	见 放射性废物管理。	translated:IAEA-safety-glossary
 preventive-maintenance	zh	见 维护。	translated:IAEA-safety-glossary
 primary-heat-transfer	en	Removal of heat from the fusion chamber by the primary coolant loop, which transfers it to the intermediate loop; this primary loop is the primary heat transfer system (PHTS).	https://www.osti.gov/servlets/purl/3452321
-primary-heat-transfer	zh	一回路传热：由一回路冷却剂回路把聚变腔室的热量移出、并输送给中间回路的传热过程；该主回路即一回路传热系统（PHTS）。	https://www.osti.gov/servlets/purl/3452321
+primary-heat-transfer	zh	一回路传热：由一回路冷却剂回路把聚变腔室的热量移出、并输送给中间回路的传热过程；该回路即一回路传热系统（PHTS）。	https://www.osti.gov/servlets/purl/3452321
 primary-limit	zh	见 限值。	translated:IAEA-safety-glossary
 primary-loop	en	The primary coolant circuit that removes heat from the blanket and the divertor.	corpus
 primary-loop	zh	一回路是将热量从包层与偏滤器导出的主冷却剂回路。	corpus
@@ -5285,7 +5285,7 @@ relative-biological-effectiveness	zh	衡量不同辐射类型诱发特定健康�
 relative-biological-effectiveness-weighted-absorbed-dose-adt	zh	见剂量量：吸收剂量。	translated:IAEA-safety-glossary
 relative-risk	zh	见 风险。	translated:IAEA-safety-glossary
 release	zh	释放或使被释放、或允许或使被允许自由移动或流动的动作或过程。! 释放既用于物理的“科学”含义（见排放（1）），也用于“监管”含义（见解控），还用于诸如能量释放之类的通常含义。	translated:IAEA-safety-glossary
-reliability	zh	系统、部件或物项在规定时间段内和在规定运行条件下，在被要求时满足其最低性能要求的概率。例如，基于计算机的系统的可靠性包括硬件的可靠性（通常为定量量度）和软件的可靠性（由于没有普遍公认的软件可靠性定量方法，通常为定性量度）。另见可用性。	translated:IAEA-safety-glossary
+reliability	zh	系统、部件或物项在规定时间段内和在规定运行条件下，在被要求时满足其最低性能要求的概率。例如，基于计算机的系统的可靠性包括硬件的可靠性（通常为定量量度）和软件的可靠性（由于没有普遍公认的软件可靠性定量方法，通常为定性量度）。另见可用率。	translated:IAEA-safety-glossary
 reliability-centred-maintenance	zh	见 维护。	translated:IAEA-safety-glossary
 reliability-engineering	en	The engineering discipline that ensures plant components meet required failure-rate and lifetime targets.	corpus
 reliability-engineering	zh	可靠性工程：确保电站部件达到所需失效率和寿命指标的工程学科。	corpus
@@ -6559,7 +6559,7 @@ first-wall-armour	zh	覆盖在第一壁面向等离子体表面的抗高热负�
 first-wall-armour	en	Plasma-facing armour layer on the first wall, such as tungsten tiles, designed to withstand high heat loads.	corpus:iter-ebh-vol1
 compact-stellarator	zh	尺寸接近先进托卡马克的紧凑型仿星器概念，旨在降低造价但增加部件制造与装配复杂度。	corpus:iter-ebh-vol1
 compact-stellarator	en	Stellarator concept with compact dimensions comparable to advanced tokamaks, intended to reduce capital cost but increasing component complexity.	corpus:iter-ebh-vol1
-planar-coil	zh	各匝位于同一平面内的磁体线圈，与仿星器常用的非平面模块线圈相对。	corpus:pm-task-6828
+planar-coil	zh	各匝位于同一平面内的磁体线圈，与仿星器常用的非平面模块化线圈相对。	corpus:pm-task-6828
 planar-coil	en	Magnet coil whose turns lie in a single plane, in contrast to the non-planar modular coils used in stellarators.	corpus:pm-task-6828
 helical-coil	zh	仿星器外围的螺旋形磁体线圈，传统仿星器依靠它产生旋转变换。	corpus:iter-ebh-vol1
 helical-coil	en	Helical magnet coil surrounding a stellarator plasma, used in classical stellarators to provide rotational transform.	corpus:iter-ebh-vol1
