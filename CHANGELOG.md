@@ -17,6 +17,7 @@
 
 ### Added
 
+- scripts/collector：修复 `registry_status()` 残余失效——可接受 alias 不再误标 `alias(deprecated/forbidden)`，明确返回 `已为 alias`；查询原/建议写法时去首尾空白；`promote_approved_candidates` 对 `已为 alias` 视为已在库跳过；定向测试 50 passed，4 个语义变异全 KILLED。 #T-6471
 - docs：新增术语候选周期报告 2026-12-27（第 5 期）——窗口内采集 2898 会话 / 14 办公文档，过滤后 5 条候选，全部为 2026-12-24 重复（B 2 / C 3，A 0），未改动 registry。 #T-6471
 - definitions/review：用户裁决 MHD 口径采用库内首选「磁流体力学」，7 行定义（1011/1128/1164/1177/1179/1186/1270）统一，并刷新 1186 的 `扰动` 语境豁免；review 7→0、strict 0。 #T-6929
 - definitions/review：review 队列第 3 批——14 行定义改正（锯齿振荡、该回路、粉尘产生机制、磁化惯性聚变、离子注入、可用率、壁处理、维护窗口、模块化线圈、换热器、择优溅射等），77 条合法语境豁免；review 100→7，剩余 7 条均为「磁流体动力学」口径组；strict 0。 #T-6929

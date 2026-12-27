@@ -207,12 +207,23 @@ def load_registry(repo):
 
 
 def registry_status(wrong, right, repo=REPO, index=None):
+    """Return the strongest existing-registry coverage for a candidate pair.
+
+    Both the wrong form and the suggested right form are queried (trimmed,
+    case-insensitive, exact-form).  Preferred wins over accepted alias, which
+    wins over deprecated/forbidden; an accepted alias must not be reported as
+    deprecated just because it shares the legacy label bucket.
+    """
     index = load_registry(repo) if index is None else index
-    hits = list(index.get(wrong.casefold(), []))
-    if right:
-        hits.extend(index.get(right.casefold(), []))
-    if any(hit['kind'] == 'preferred' for hit in hits):
+    hits = []
+    for value in (wrong, right):
+        key = (value or '').strip().casefold()
+        if key:
+            hits.extend(index.get(key, []))
+    if any(hit.get('kind') == 'preferred' for hit in hits):
         return '已为 preferred'
+    if any(hit.get('kind') == 'alias' for hit in hits):
+        return '已为 alias'
     return '已为 alias(deprecated/forbidden)' if hits else '未收录'
 
 
@@ -426,7 +437,7 @@ def main(argv=None):
 
 只采真人 source.kind=user 的 user/message，以及 Office 修订与批注。统计 JSON 不保留会话上下文全文。
 逐字原文为命中所在句，按。！？及换行切句，保持句内原字；超400字符保留前199和后200字符并插入…，含省略号总长400。TSV 使用 JSON 数组编码。待审表按原写法与建议写法聚合，保留扫描顺序首次句级证据与最多三个来源。扫描顺序按路径排序，不声称是事件时间最早。裸箭头及裸写成不作为纠正符；候选限定2至30字符并排除代码字符和功能停用词。
-registry 现状为大小写不敏感的精确词形查询，同时查询原写法与非空建议写法；任一侧命中 preferred 即返回“已为 preferred”，否则任一侧命中 alias/deprecated/forbidden 返回对应状态。它不证明概念语义已覆盖，也不自动批准条目；冲突和政策变化仍需人工检查。
+registry 现状为大小写不敏感（去首尾空白）的精确词形查询，同时查询原写法与非空建议写法；任一侧命中 preferred 返回“已为 preferred”，否则命中可接受 alias 返回“已为 alias”，仅命中 deprecated/forbidden 返回“已为 alias(deprecated/forbidden)”，否则“未收录”。它不证明概念语义已覆盖，也不自动批准条目；冲突和政策变化仍需人工检查。
 领域闸只影响待审表，不删除“候选明细全量.tsv”中的原始命中。判定顺序为：句内/词形命中聚变领域关键词或 registry 已知精确词形时优先放行；随后拦截父级/协调者/规程层/修订模式/agent 等明确工作流负向词；其余候选默认过滤。正向领域锚优先于负向工作流锚，尽量避免真实聚变语境被误杀；未知新术语若上下文缺少任一领域锚，可能被过滤，这是确定性白名单策略的已知代价。
 所有审核结论为空，只有人工批准才能进入后续入库流程。本脚本没有 registry 写入功能。
 

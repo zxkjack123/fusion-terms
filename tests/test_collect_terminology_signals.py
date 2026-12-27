@@ -45,11 +45,16 @@ def test_docx_revision_fixture(tmp_path):
 def test_registry_status_readonly(tmp_path):
     reg=tmp_path/'terms'/'registry'
     reg.mkdir(parents=True)
-    (reg/'aliases.tsv').write_text('alias\tconcept_id\tkind\nwall\tc1\tforbidden\n',encoding='utf8')
-    (reg/'concepts.tsv').write_text('concept_id\tpreferred_zh\tpreferred_en\nc1\t壁\twall\n',encoding='utf8')
+    (reg/'aliases.tsv').write_text('alias\tconcept_id\tkind\nwall\tc1\tforbidden\naccepted\tc2\talias\nobsolete\tc2\tdeprecated\n',encoding='utf8')
+    (reg/'concepts.tsv').write_text('concept_id\tpreferred_zh\tpreferred_en\nc1\t壁\twall\nc2\t旧词\told\n',encoding='utf8')
     assert collector.registry_status('wall', 'x', tmp_path)=='已为 preferred'
     # right 侧已有 preferred 覆盖时，也应视为已入库
     assert collector.registry_status('未收录旧写法', '壁', tmp_path)=='已为 preferred'
+    # 首尾空白不影响精确查询
+    assert collector.registry_status('未收录旧写法', ' 壁 ', tmp_path)=='已为 preferred'
+    # 可接受 alias 不能被误标成 deprecated/forbidden
+    assert collector.registry_status('未收录旧写法', 'accepted', tmp_path)=='已为 alias'
+    assert collector.registry_status('obsolete', '', tmp_path)=='已为 alias(deprecated/forbidden)'
     # 空 right 不应参与查询，避免把空值误判为命中
     assert collector.registry_status('未收录旧写法', '', tmp_path)=='未收录'
     assert not (reg/'aliases.tsv').read_text().endswith('壁处理')

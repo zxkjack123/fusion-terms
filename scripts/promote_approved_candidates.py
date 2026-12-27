@@ -21,7 +21,7 @@ parenthetical -> approved，term/en=建议写法，zh=原写法（候选中英�
 correction -> conflict，term=原写法，action=deprecated（纠正不等于可用别名）
 error_expression -> conflict，term=原写法，action=forbidden（目标通常为空）
 correction + 已为 alias(deprecated/forbidden) -> conflict，action=recurrence_evidence
-已为 preferred -> 已在库跳过，不生成可导入行
+已为 preferred / 已为 alias -> 已在库跳过，不生成可导入行
 其他模式（包括采集器聚合的逗号组合）或未知处置 -> conflict，并报 stderr
 现有导入器不支持给已有概念追加 deprecated/forbidden 或复发证据，
 也不读取 action；因此这些行必须隔离为 conflict，不能冒充 alias。
@@ -49,7 +49,7 @@ def convert(data, source, evidence_url):
         else:
             stats['未审核'] += 1
             continue
-        if row.get('registry 现状', '').strip() == '已为 preferred':
+        if row.get('registry 现状', '').strip() in {'已为 preferred', '已为 alias'}:
             stats['已在库跳过'] += 1
             continue
         disposition = row.get('处置建议', '').strip()

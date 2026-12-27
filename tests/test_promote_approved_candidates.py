@@ -81,6 +81,12 @@ def test_recurrence_and_preferred(bridge):
     assert stats['已在库跳过'] == 1
 
 
+def test_accepted_alias_is_already_covered(bridge):
+    rows, stats, issues = bridge.convert([row('approve', registry='已为 alias')], 'src', 'url')
+    assert rows == []
+    assert stats['已在库跳过'] == 1
+
+
 def test_stable_and_separate_counts(bridge):
     data = [row('approve'), row('reject'), row(''), row('approve', 'mystery')]
     a = bridge.convert(data, 'src', 'url')
