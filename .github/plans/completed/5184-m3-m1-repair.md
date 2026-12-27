@@ -337,17 +337,21 @@ files_sha256:
   - **不执行** `python3 -m pipeline.build_terms ...`（F10：`domain_terms.txt` 非 aliases 派生）。
   - 断言脚本（`set -euo pipefail`，可用 `python3 - <<'PY'`）逐条断言 F7 的**反演**：
     ```python
-    d=json.load(open('artifacts/translation_dict.json',encoding='utf-8'))
-    q=json.load(open('artifacts/query_expansions.json',encoding='utf-8'))
-    assert d['zh2en']['物理溅射']=='physical sputtering'   # rev 3：标签映射（值= en preferred 标签），非 concept_id
-    assert d['zh2en']['溅射']=='sputtering'
-    assert d['en2zh']['physical sputtering']=='物理溅射'
-    assert d['en2zh']['sputtering']=='溅射'
-    assert q['alias_index']['物理溅射']=='physical-sputtering'
-    assert '物理溅射' in q['concepts']['physical-sputtering']['all_terms']
-    assert '物理溅射' not in q['concepts']['sputtering']['all_terms']
-    assert sum(1 for v in d['zh2en'].values() if v=='physical sputtering') >= 1   # rev 3：按 en preferred 标签计数；旧式 v=='physical-sputtering' 逻辑矛盾（恒 0），已废止
-    print('PROJECTION_OK')
+    d = json.load(open("artifacts/translation_dict.json", encoding="utf-8"))
+    q = json.load(open("artifacts/query_expansions.json", encoding="utf-8"))
+    assert (
+        d["zh2en"]["物理溅射"] == "physical sputtering"
+    )  # rev 3：标签映射（值= en preferred 标签），非 concept_id
+    assert d["zh2en"]["溅射"] == "sputtering"
+    assert d["en2zh"]["physical sputtering"] == "物理溅射"
+    assert d["en2zh"]["sputtering"] == "溅射"
+    assert q["alias_index"]["物理溅射"] == "physical-sputtering"
+    assert "物理溅射" in q["concepts"]["physical-sputtering"]["all_terms"]
+    assert "物理溅射" not in q["concepts"]["sputtering"]["all_terms"]
+    assert (
+        sum(1 for v in d["zh2en"].values() if v == "physical sputtering") >= 1
+    )  # rev 3：按 en preferred 标签计数；旧式 v=='physical-sputtering' 逻辑矛盾（恒 0），已废止
+    print("PROJECTION_OK")
     ```
   - 追加断言：`artifacts/terminology_substitutions.tsv` 中 `物理溅射率`/`物理喷溅`/`物理飞溅` 三行的 preferred 列由 `physical sputtering` 变为 `物理溅射`（**A′ 的预期派生副作用**，见 §9 K-2）；`artifacts/vale/accept.txt` 仍含 `物理溅射`；`artifacts/vale/reject.txt` 仍含 `物理溅射率`；`物理溅射` **不同时**出现在 accept 与 reject。
 - **修改边界**：不得手改任何 artifacts 文件（**全部必须由导出器生成**）；不得改 `terms/`；不得 commit（提交在 M3-4）。

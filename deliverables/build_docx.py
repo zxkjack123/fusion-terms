@@ -14,6 +14,7 @@ r"""md → docx 排版构建器（fusion-terms 文档工程）
       → 第二遍写回页码 → 再转 pdf 校验页码未漂移。
 退出码: 0 成功；2 图片缺失或页码不收敛（已降级为无页码说明）。
 """
+
 from __future__ import annotations
 
 import argparse
@@ -28,10 +29,10 @@ REPO = Path("/home/gw/opt/fusion-terms")
 FIGDIR = REPO / "deliverables" / "figures"
 BUILD = REPO / "deliverables" / "build"
 
-FONT_SERIF = "宋体"   # 正文（收件人机器必有）
-FONT_SANS = "宋体"     # 标题/图表题
-FONT_MONO = "Consolas"             # 代码
-FONT_LATIN = "Times New Roman"     # 西文正文
+FONT_SERIF = "宋体"  # 正文（收件人机器必有）
+FONT_SANS = "宋体"  # 标题/图表题
+FONT_MONO = "Consolas"  # 代码
+FONT_LATIN = "Times New Roman"  # 西文正文
 
 
 # ---------------------------------------------------------------- md 合并
@@ -63,7 +64,6 @@ def h1_titles(md: str) -> list[str]:
     return [m.group(1).strip() for m in re.finditer(r"^#\s+(.+)$", stripped, re.M)]
 
 
-
 def normalize_tables(md: str) -> str:
     """在“表题/正文紧贴表格”处补空行，使 pandoc 把竖线表识别为表格（跳过围栏代码块）。"""
     out: list[str] = []
@@ -82,7 +82,9 @@ def normalize_tables(md: str) -> str:
     return "\n".join(out)
 
 
-def make_front(title: str, meta: str, entries: list[str], pages: dict[str, str] | None) -> str:
+def make_front(
+    title: str, meta: str, entries: list[str], pages: dict[str, str] | None
+) -> str:
     """封面 + 目录。目录用 markdown 表；页码占位与写回都是同一张表，行数不变 → 版式稳定。"""
     rows = ["|  |  |", "|---|---|"]
     for t in entries:
@@ -90,8 +92,8 @@ def make_front(title: str, meta: str, entries: list[str], pages: dict[str, str] 
         rows.append(f"| {t} | {page} |")
     toc = "\n".join(rows)
     return (
-        f"::: {{custom-style=\"CoverTitle\"}}\n{title}\n:::\n\n"
-        f"::: {{custom-style=\"CoverMeta\"}}\n{meta}\n:::\n\n"
+        f'::: {{custom-style="CoverTitle"}}\n{title}\n:::\n\n'
+        f'::: {{custom-style="CoverMeta"}}\n{meta}\n:::\n\n'
         "```{=openxml}\n"
         '<w:p><w:r><w:br w:type="page"/></w:r></w:p>\n'
         "```\n\n"
@@ -110,7 +112,8 @@ def build_reference() -> Path:
         return ref
     raw = subprocess.run(
         ["pandoc", "--print-default-data-file", "reference.docx"],
-        capture_output=True, check=True,
+        capture_output=True,
+        check=True,
     ).stdout
     tmp = BUILD / "ref-raw.docx"
     tmp.write_bytes(raw)
@@ -128,12 +131,16 @@ def build_reference() -> Path:
         if color:
             style.font.color.rgb = RGBColor(*color)
         rpr = style.element.get_or_add_rPr()
-        rfonts = rpr.find("{http://schemas.openxmlformats.org/wordprocessingml/2006/main}rFonts")
+        rfonts = rpr.find(
+            "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}rFonts"
+        )
         if rfonts is None:
             from docx.oxml.ns import qn
+
             rfonts = rpr.makeelement(qn("w:rFonts"), {})
             rpr.append(rfonts)
         from docx.oxml.ns import qn
+
         rfonts.set(qn("w:eastAsia"), name)
         latin = name if name == FONT_MONO else FONT_LATIN
         rfonts.set(qn("w:ascii"), latin)
@@ -172,6 +179,7 @@ def build_reference() -> Path:
     # pandoc 的 reference.docx 里没有 Source Code 段落样式，缺则自建
     if "Source Code" not in [x.name for x in d.styles]:
         from docx.enum.style import WD_STYLE_TYPE
+
         st = d.styles.add_style("Source Code", WD_STYLE_TYPE.PARAGRAPH)
         st.base_style = d.styles["Normal"]
     setfont(d.styles["Source Code"], FONT_MONO, 8.5, mono=True)
@@ -189,6 +197,7 @@ def build_reference() -> Path:
     for nm, size, bold in (("CoverTitle", 30, True), ("CoverMeta", 12, False)):
         if nm not in [s.name for s in d.styles]:
             from docx.enum.style import WD_STYLE_TYPE
+
             st = d.styles.add_style(nm, WD_STYLE_TYPE.PARAGRAPH)
             st.base_style = d.styles["Normal"]
             setfont(st, FONT_SANS, size, bold=bold)
@@ -252,7 +261,10 @@ def postprocess(path: Path, title: str) -> dict:
                     for r in p.runs:
                         r.font.size = Pt(9)
                         r.font.name = FONT_SERIF
-                        if r._element.rPr is not None and r._element.rPr.rFonts is not None:
+                        if (
+                            r._element.rPr is not None
+                            and r._element.rPr.rFonts is not None
+                        ):
                             r._element.rPr.rFonts.set(qn("w:eastAsia"), FONT_SERIF)
         # 表头行加粗 + 底纹
         try:
@@ -396,6 +408,7 @@ def postprocess(path: Path, title: str) -> dict:
                     tcPr.remove(shd)
             for par in row.cells[-1].paragraphs:
                 from docx.enum.text import WD_ALIGN_PARAGRAPH as _WA
+
                 par.alignment = _WA.RIGHT
 
     # 统一西文字体：除 Consolas 之外的 run，ascii/hAnsi 一律 Times New Roman（R2）
@@ -433,9 +446,19 @@ def to_pdf(docx_path: Path, outdir: Path) -> Path:
     prof_home = Path("/home/gw/opt/fusion-terms/.dsh/tmp/lo")
     prof_home.mkdir(parents=True, exist_ok=True)
     subprocess.run(
-        ["soffice", "--headless", f"-env:UserInstallation=file://{prof_home}/.lo",
-         "--convert-to", "pdf", "--outdir", str(outdir), str(docx_path)],
-        check=True, capture_output=True, timeout=900,
+        [
+            "soffice",
+            "--headless",
+            f"-env:UserInstallation=file://{prof_home}/.lo",
+            "--convert-to",
+            "pdf",
+            "--outdir",
+            str(outdir),
+            str(docx_path),
+        ],
+        check=True,
+        capture_output=True,
+        timeout=900,
         env={"HOME": str(prof_home), "PATH": "/usr/bin:/bin:/usr/local/bin"},
     )
     pdf = outdir / (docx_path.stem + ".pdf")
@@ -445,12 +468,16 @@ def to_pdf(docx_path: Path, outdir: Path) -> Path:
 
 
 def pdf_pages(pdf: Path) -> int:
-    out = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True, check=True).stdout
+    out = subprocess.run(
+        ["pdfinfo", str(pdf)], capture_output=True, text=True, check=True
+    ).stdout
     m = re.search(r"^Pages:\s+(\d+)$", out, re.M)
     return int(m.group(1)) if m else -1
 
 
-def heading_pages(pdf: Path, headings: list[str], pages: int, title: str = "") -> dict[str, str]:
+def heading_pages(
+    pdf: Path, headings: list[str], pages: int, title: str = ""
+) -> dict[str, str]:
     """章标题总是另起页（Heading 1 设了 page_break_before），
     因此"某页第一行非页眉文字就是该章标题"。用这条结构不变量反查，比全文搜索可靠：
     目录表里也有标题文本，全文搜索会误命中。"""
@@ -459,7 +486,8 @@ def heading_pages(pdf: Path, headings: list[str], pages: int, title: str = "") -
     for i in range(1, pages + 1):
         txt = subprocess.run(
             ["pdftotext", "-layout", "-f", str(i), "-l", str(i), str(pdf), "-"],
-            capture_output=True, text=True,
+            capture_output=True,
+            text=True,
         ).stdout
         for line in txt.splitlines():
             flat = re.sub(r"\s+", "", line)
@@ -470,15 +498,22 @@ def heading_pages(pdf: Path, headings: list[str], pages: int, title: str = "") -
             for h, hf in heads_flat:
                 if h in found:
                     continue
-                if hf and flat.startswith(hf[:min(len(hf), 12)]):
+                if hf and flat.startswith(hf[: min(len(hf), 12)]):
                     found[h] = str(i)
             break  # 只看该页第一个有内容的非页眉行
     return found
 
 
 # ---------------------------------------------------------------- 主流程
-def build_once(src: Path, out: Path, title: str, meta: str, toc_level: int,
-               pages: dict[str, str] | None, td: Path) -> tuple[Path, list[str]]:
+def build_once(
+    src: Path,
+    out: Path,
+    title: str,
+    meta: str,
+    toc_level: int,
+    pages: dict[str, str] | None,
+    td: Path,
+) -> tuple[Path, list[str]]:
     md = merge(collect_md(src))
     entries = h1_titles(md)
     front = make_front(title, meta, entries, pages)
@@ -487,10 +522,16 @@ def build_once(src: Path, out: Path, title: str, meta: str, toc_level: int,
 
     ref = build_reference()
     cmd = [
-        "pandoc", str(merged), "-o", str(out),
-        "--reference-doc", str(ref),
-        "--from", "markdown-smart",
-        "--resource-path", str(FIGDIR.parent),
+        "pandoc",
+        str(merged),
+        "-o",
+        str(out),
+        "--reference-doc",
+        str(ref),
+        "--from",
+        "markdown-smart",
+        "--resource-path",
+        str(FIGDIR.parent),
     ]
     subprocess.run(cmd, check=True, capture_output=True, timeout=600)
     postprocess(out, title)
@@ -531,14 +572,20 @@ def main() -> int:
         n1 = pdf_pages(pdf1)
 
         result = {
-            "src": str(src), "out": str(out), "title": a.title,
-            "headings": len(entries), "pages_pass1": n1,
-            "missing_images": missing, "pass": 1,
+            "src": str(src),
+            "out": str(out),
+            "title": a.title,
+            "headings": len(entries),
+            "pages_pass1": n1,
+            "missing_images": missing,
+            "pass": 1,
         }
         if not a.two_pass:
             print(json.dumps(result, ensure_ascii=False, indent=2))
             if a.stats:
-                Path(a.stats).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+                Path(a.stats).write_text(
+                    json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8"
+                )
             return 0 if not missing else 2
 
         # pass 2（真实页码）
@@ -550,8 +597,15 @@ def main() -> int:
         hp2 = heading_pages(pdf2, entries, n2, title=a.title)
 
         stable = (hp == hp2) and (n1 == n2)
-        result.update({"pages": n2, "pass": 2, "page_map": hp2,
-                       "stable": stable, "pages_pass1": n1})
+        result.update(
+            {
+                "pages": n2,
+                "pass": 2,
+                "page_map": hp2,
+                "stable": stable,
+                "pages_pass1": n1,
+            }
+        )
         if not stable:
             # 页码漂移：重算一次；仍漂移则降级为「无页码」表述
             out3, _ = build_once(src, out, a.title, a.meta, a.toc_level, hp2, td)
@@ -559,14 +613,22 @@ def main() -> int:
             n3 = pdf_pages(pdf3)
             hp3 = heading_pages(pdf3, entries, n3, title=a.title)
             if hp2 == hp3 and n2 == n3:
-                result.update({"pages": n3, "page_map": hp3, "stable": True, "iterated": True})
+                result.update(
+                    {"pages": n3, "page_map": hp3, "stable": True, "iterated": True}
+                )
             else:
                 build_once(src, out, a.title, a.meta, a.toc_level, None, td)
-                result.update({"stable": False, "pages": pdf_pages(to_pdf(out, BUILD / "render"))})
-        result["pages"] = pdf_pages(out.with_suffix(".docx")) if False else result["pages"]
+                result.update(
+                    {"stable": False, "pages": pdf_pages(to_pdf(out, BUILD / "render"))}
+                )
+        result["pages"] = (
+            pdf_pages(out.with_suffix(".docx")) if False else result["pages"]
+        )
         print(json.dumps(result, ensure_ascii=False, indent=2))
         if a.stats:
-            Path(a.stats).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+            Path(a.stats).write_text(
+                json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8"
+            )
     return 0 if (not missing and result.get("stable")) else 2
 
 

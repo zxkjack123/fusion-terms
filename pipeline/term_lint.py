@@ -142,7 +142,10 @@ def _context_needs_review(ch: str) -> bool:
         return False
     if unicodedata.category(ch)[0] in {"P", "S", "Z"}:
         return False
-    if ch in "的在为是由将与及或被把对从于以等时中内上下来后前和但若则且并而也还都就才只更最很已会能可要应须需得使让令":
+    if (
+        ch
+        in "的在为是由将与及或被把对从于以等时中内上下来后前和但若则且并而也还都就才只更最很已会能可要应须需得使让令"
+    ):
         return False
     return True
 
@@ -252,7 +255,7 @@ def _suggestion_from_comment(comment: str, pref_zh: str, pref_en: str) -> str:
     for marker in ("正确为", "应为"):
         idx = comment.find(marker)
         if idx >= 0:
-            tail = comment[idx + len(marker):].strip()
+            tail = comment[idx + len(marker) :].strip()
             # ``正确为 清理`` / ``正确为「清理」`` -> first whitespace-delimited chunk
             tail = tail.split("(")[0].split("（")[0].strip()
             tail = tail.strip("「」\"'。.;；")
@@ -261,7 +264,9 @@ def _suggestion_from_comment(comment: str, pref_zh: str, pref_en: str) -> str:
     return pref_zh or pref_en or ""
 
 
-def load_profile(root: Path, name: str, profiles_dir: str = DEFAULT_PROFILES_DIR) -> list[BadTerm]:
+def load_profile(
+    root: Path, name: str, profiles_dir: str = DEFAULT_PROFILES_DIR
+) -> list[BadTerm]:
     """Load ``terms/profiles/<name>.yaml``. Missing file -> empty list."""
     p = root / profiles_dir / f"{name}.yaml"
     if not p.exists():
@@ -441,7 +446,9 @@ def _covered(start: int, end: int, spans: list[tuple[int, int]]) -> bool:
 _NEGATION_CHARS = set("不非未无没")
 
 
-def _in_allowed_context(line: str, start: int, end: int, contexts: list[str] | tuple[str, ...]) -> bool:
+def _in_allowed_context(
+    line: str, start: int, end: int, contexts: list[str] | tuple[str, ...]
+) -> bool:
     for context in contexts:
         if not context:
             continue
@@ -455,7 +462,7 @@ def _in_allowed_context(line: str, start: int, end: int, contexts: list[str] | t
         while pos >= 0:
             if pos <= start and end <= pos + len(context):
                 # "不封闭磁面" must not be swallowed by the 封闭磁面 exemption.
-                prefix = line[max(0, pos - 2):pos]
+                prefix = line[max(0, pos - 2) : pos]
                 if not any(ch in _NEGATION_CHARS for ch in prefix):
                     return True
             pos = haystack.find(needle, pos + 1)

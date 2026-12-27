@@ -303,7 +303,9 @@ def test_explicit_concept_id_category_and_corpus_forms(
     new_row = [ln for ln in concepts if ln.startswith("rational-surface\t")]
     assert len(new_row) == 1, concepts
     fields = new_row[0].split("\t")
-    assert fields[0] == "rational-surface", fields  # explicit id, not "resonant-surface"
+    assert fields[0] == "rational-surface", (
+        fields
+    )  # explicit id, not "resonant-surface"
     assert fields[1] == "diagnostic", fields  # per-row category, not the CLI default
     assert fields[2] == "有理面", fields
 
@@ -355,7 +357,9 @@ def test_alias_status_attaches_zh_only(mock_registry: Path, tmp_path: Path):
     assert len(evidence) == 2, evidence  # unchanged
 
     aliases = _data_lines(mock_registry / "terms" / "registry" / "aliases.tsv")
-    pairs = {(ln.split("\t")[0], ln.split("\t")[1], ln.split("\t")[3]) for ln in aliases}
+    pairs = {
+        (ln.split("\t")[0], ln.split("\t")[1], ln.split("\t")[3]) for ln in aliases
+    }
     assert ("托卡马克装置", "tokamak", "alias") in pairs
     assert ("磁约束环形装置", "tokamak", "alias") in pairs
     # No English alias was invented for the existing concept: the rows this run

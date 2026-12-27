@@ -90,7 +90,11 @@ def test_context_scope_can_be_disabled_for_legacy_behavior() -> None:
 
 def test_real_corpus_nbtf_injector_is_not_strict() -> None:
     reg = load_registry(REPO_ROOT)
-    lines = (REPO_ROOT / "terms/registry/definitions.tsv").read_text(encoding="utf-8").splitlines()
+    lines = (
+        (REPO_ROOT / "terms/registry/definitions.tsv")
+        .read_text(encoding="utf-8")
+        .splitlines()
+    )
     row = next(line for line in lines if line.startswith("nbtf\tzh\t"))
     text = row.split("\t")[2]
     got = lint_text(
@@ -111,7 +115,9 @@ def test_real_corpus_nbtf_injector_is_not_strict() -> None:
 
 def test_audit_cli_reports_strict_and_review(tmp_path: Path) -> None:
     definitions = tmp_path / "definitions.tsv"
-    definitions.write_text("pedestal-physics\tzh\t输运屏障。\tcorpus\n", encoding="utf-8")
+    definitions.write_text(
+        "pedestal-physics\tzh\t输运屏障。\tcorpus\n", encoding="utf-8"
+    )
     proc = subprocess.run(
         [
             sys.executable,
@@ -212,7 +218,12 @@ def test_audit_rejects_empty_or_malformed_input(tmp_path: Path) -> None:
     malformed.write_text("bad\tonly-two-fields\n", encoding="utf-8")
     for path in (empty, malformed):
         proc = subprocess.run(
-            [sys.executable, "scripts/audit_definition_terms.py", "--definitions", str(path)],
+            [
+                sys.executable,
+                "scripts/audit_definition_terms.py",
+                "--definitions",
+                str(path),
+            ],
             cwd=REPO_ROOT,
             capture_output=True,
             text=True,
@@ -292,7 +303,14 @@ def test_pending_strict_items_are_exact() -> None:
 def test_ascii_allowed_context_matching_is_case_insensitive() -> None:
     got = lint_text(
         "Dimensionless group for LIQUID-METAL MHD PRESSURE DROP in the blanket.\n",
-        bad=[BadTerm(term="mhd pressure drop", kind="forbidden", suggestion="MHD压降", lang="en")],
+        bad=[
+            BadTerm(
+                term="mhd pressure drop",
+                kind="forbidden",
+                suggestion="MHD压降",
+                lang="en",
+            )
+        ],
         protected=set(),
         file="x.md",
         audience="internal",

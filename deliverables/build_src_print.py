@@ -9,6 +9,7 @@
       行号右对齐 / 行号与正文间两空格 / 页眉文档名 / 页脚「第 X 页 / 共 Y 页」/
       目录表含真实起始页（渲染后回填并复核未漂移）。
 """
+
 from __future__ import annotations
 
 import argparse
@@ -35,7 +36,16 @@ EXTRA_FILES = [
     "requirements-dev.txt",
     ".pre-commit-config.yaml",
 ]
-EXCLUDE_DIR_PARTS = {"__pycache__", ".venv", ".git", "artifacts", "dist", "build", ".dsh", "deliverables"}
+EXCLUDE_DIR_PARTS = {
+    "__pycache__",
+    ".venv",
+    ".git",
+    "artifacts",
+    "dist",
+    "build",
+    ".dsh",
+    "deliverables",
+}
 MAX_COLS = 108
 
 
@@ -85,8 +95,9 @@ def wrap(line: str) -> list[str]:
     return out
 
 
-def build_docx(files: list[Path], out: Path, title: str, version: str,
-               pages: dict[str, str] | None) -> dict:
+def build_docx(
+    files: list[Path], out: Path, title: str, version: str, pages: dict[str, str] | None
+) -> dict:
     import docx
     from docx.shared import Cm, Pt, RGBColor
     from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -119,8 +130,17 @@ def build_docx(files: list[Path], out: Path, title: str, version: str,
     pf.line_spacing = Pt(9)
     pf.first_line_indent = Pt(0)
 
-    def para(text="", size=7.5, bold=False, font=FONT_MONO, space_before=0, space_after=0,
-             line_spacing=None, align=None, page_break=False):
+    def para(
+        text="",
+        size=7.5,
+        bold=False,
+        font=FONT_MONO,
+        space_before=0,
+        space_after=0,
+        line_spacing=None,
+        align=None,
+        page_break=False,
+    ):
         p = d.add_paragraph()
         p.paragraph_format.space_before = Pt(space_before)
         p.paragraph_format.space_after = Pt(space_after)
@@ -143,12 +163,26 @@ def build_docx(files: list[Path], out: Path, title: str, version: str,
         return p
 
     # ---- 封面 ----
-    para(title, size=24, bold=True, font="Noto Sans CJK SC", space_before=140,
-         align=WD_ALIGN_PARAGRAPH.CENTER)
-    para(version, size=13, font="Noto Sans CJK SC", space_before=14,
-         align=WD_ALIGN_PARAGRAPH.CENTER)
-    head = subprocess.run(["git", "-C", str(REPO), "rev-parse", "--short", "HEAD"],
-                          capture_output=True, text=True).stdout.strip()
+    para(
+        title,
+        size=24,
+        bold=True,
+        font="Noto Sans CJK SC",
+        space_before=140,
+        align=WD_ALIGN_PARAGRAPH.CENTER,
+    )
+    para(
+        version,
+        size=13,
+        font="Noto Sans CJK SC",
+        space_before=14,
+        align=WD_ALIGN_PARAGRAPH.CENTER,
+    )
+    head = subprocess.run(
+        ["git", "-C", str(REPO), "rev-parse", "--short", "HEAD"],
+        capture_output=True,
+        text=True,
+    ).stdout.strip()
     total_lines = sum(expand(f)[1] for f in files)
     meta = [
         f"仓库：{REPO}",
@@ -159,14 +193,23 @@ def build_docx(files: list[Path], out: Path, title: str, version: str,
         "用途：代码评审与存档打印件（不可编辑副本，改动请回到 Git 仓库）",
     ]
     for i, m in enumerate(meta):
-        para(m, size=11, font="Noto Sans CJK SC", space_before=(40 if i == 0 else 4),
-             align=WD_ALIGN_PARAGRAPH.CENTER)
+        para(
+            m,
+            size=11,
+            font="Noto Sans CJK SC",
+            space_before=(40 if i == 0 else 4),
+            align=WD_ALIGN_PARAGRAPH.CENTER,
+        )
 
     # ---- 目录 ----
     d.add_page_break()
     para("文件清单", size=16, bold=True, font="Noto Sans CJK SC", space_after=8)
-    para("说明：起始页取自 A4 渲染的真实页码；每页页脚为连续编号。", size=9,
-         font="Noto Sans CJK SC", space_after=6)
+    para(
+        "说明：起始页取自 A4 渲染的真实页码；每页页脚为连续编号。",
+        size=9,
+        font="Noto Sans CJK SC",
+        space_after=6,
+    )
     table = d.add_table(rows=1, cols=4)
     table.style = "Table Grid"
     hdr = ["#", "路径", "行数", "起始页"]
@@ -195,8 +238,11 @@ def build_docx(files: list[Path], out: Path, title: str, version: str,
         lines, n = expand(f)
         # 文件头块
         para(f"文件：{rel}", size=10, bold=True, space_before=0, page_break=True)
-        para(f"行数：{n}　SHA256(16)：{sha16(f)}　打印日期：2026-11-18", size=8,
-             font="Noto Sans CJK SC")
+        para(
+            f"行数：{n}　SHA256(16)：{sha16(f)}　打印日期：2026-11-18",
+            size=8,
+            font="Noto Sans CJK SC",
+        )
         p = para("", size=4, space_after=2)
         pPr = p._p.get_or_add_pPr()
         borders = OxmlElement("w:pBdr")
@@ -277,9 +323,19 @@ def build_docx(files: list[Path], out: Path, title: str, version: str,
 def to_pdf(docx_path: Path, outdir: Path) -> Path:
     outdir.mkdir(parents=True, exist_ok=True)
     subprocess.run(
-        ["soffice", "--headless", "-env:UserInstallation=file:///tmp/lo-prof-srcprint",
-         "--convert-to", "pdf", "--outdir", str(outdir), str(docx_path)],
-        check=True, capture_output=True, timeout=1800,
+        [
+            "soffice",
+            "--headless",
+            "-env:UserInstallation=file:///tmp/lo-prof-srcprint",
+            "--convert-to",
+            "pdf",
+            "--outdir",
+            str(outdir),
+            str(docx_path),
+        ],
+        check=True,
+        capture_output=True,
+        timeout=1800,
     )
     pdf = outdir / (docx_path.stem + ".pdf")
     if not pdf.exists():
@@ -288,7 +344,9 @@ def to_pdf(docx_path: Path, outdir: Path) -> Path:
 
 
 def pdf_pages(pdf: Path) -> int:
-    out = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True, check=True).stdout
+    out = subprocess.run(
+        ["pdfinfo", str(pdf)], capture_output=True, text=True, check=True
+    ).stdout
     m = re.search(r"^Pages:\s+(\d+)$", out, re.M)
     return int(m.group(1)) if m else -1
 
@@ -296,8 +354,11 @@ def pdf_pages(pdf: Path) -> int:
 def find_start_pages(pdf: Path, rels: list[str], pages: int) -> dict[str, str]:
     found: dict[str, str] = {}
     for i in range(1, pages + 1):
-        txt = subprocess.run(["pdftotext", "-f", str(i), "-l", str(i), str(pdf), "-"],
-                             capture_output=True, text=True).stdout
+        txt = subprocess.run(
+            ["pdftotext", "-f", str(i), "-l", str(i), str(pdf), "-"],
+            capture_output=True,
+            text=True,
+        ).stdout
         flat = re.sub(r"\s+", "", txt)
         for rel in rels:
             if rel in found:
@@ -328,9 +389,14 @@ def main() -> int:
     n1 = pdf_pages(pdf1)
     sp1 = find_start_pages(pdf1, rels, n1)
 
-    result = {"docx": str(out), "files": stats["files"],
-              "source_lines": stats["source_lines"], "pages_pass1": n1,
-              "toc_hits_pass1": len(sp1), "toc_total": len(rels)}
+    result = {
+        "docx": str(out),
+        "files": stats["files"],
+        "source_lines": stats["source_lines"],
+        "pages_pass1": n1,
+        "toc_hits_pass1": len(sp1),
+        "toc_total": len(rels),
+    }
     if not a.no_pass2:
         build_docx(files, out, a.title, a.version, sp1)
         pdf2 = to_pdf(out, BUILD / "srcprint")
@@ -343,17 +409,33 @@ def main() -> int:
             pdf3 = to_pdf(out, BUILD / "srcprint")
             n3 = pdf_pages(pdf3)
             sp3 = find_start_pages(pdf3, rels, n3)
-            result.update({"pages": n3, "toc_hits": len(sp3), "stable": (sp2 == sp3 and n2 == n3)})
+            result.update(
+                {"pages": n3, "toc_hits": len(sp3), "stable": (sp2 == sp3 and n2 == n3)}
+            )
     else:
         result.update({"pages": n1, "toc_hits": len(sp1)})
 
     result["pdf"] = str(pdf1.parent / (out.stem + ".pdf"))
-    result["sha256_per_file"] = {f.relative_to(REPO).as_posix(): sha16(f) for f in files}
-    result["line_counts_per_file"] = {f.relative_to(REPO).as_posix(): expand(f)[1] for f in files}
-    Path(REPO / a.stats).write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(json.dumps({k: v for k, v in result.items()
-                      if k not in ("sha256_per_file", "line_counts_per_file")},
-                     ensure_ascii=False, indent=2))
+    result["sha256_per_file"] = {
+        f.relative_to(REPO).as_posix(): sha16(f) for f in files
+    }
+    result["line_counts_per_file"] = {
+        f.relative_to(REPO).as_posix(): expand(f)[1] for f in files
+    }
+    Path(REPO / a.stats).write_text(
+        json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    print(
+        json.dumps(
+            {
+                k: v
+                for k, v in result.items()
+                if k not in ("sha256_per_file", "line_counts_per_file")
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+    )
     return 0
 
 

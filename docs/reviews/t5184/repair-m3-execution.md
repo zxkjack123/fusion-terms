@@ -56,17 +56,18 @@ Reproduced by:
 
 ```python
 import json
-d=json.load(open('artifacts/translation_dict.json',encoding='utf-8'))
-q=json.load(open('artifacts/query_expansions.json',encoding='utf-8'))
-assert d['zh2en']['物理溅射']=='physical sputtering'
-assert d['zh2en']['溅射']=='sputtering'
-assert d['en2zh']['physical sputtering']=='物理溅射'
-assert d['en2zh']['sputtering']=='溅射'
-assert q['alias_index']['物理溅射']=='physical-sputtering'
-assert '物理溅射' in q['concepts']['physical-sputtering']['all_terms']
-assert '物理溅射' not in q['concepts']['sputtering']['all_terms']
-assert sum(1 for v in d['zh2en'].values() if v=='physical sputtering') >= 1
-print('PROJECTION_OK')
+
+d = json.load(open("artifacts/translation_dict.json", encoding="utf-8"))
+q = json.load(open("artifacts/query_expansions.json", encoding="utf-8"))
+assert d["zh2en"]["物理溅射"] == "physical sputtering"
+assert d["zh2en"]["溅射"] == "sputtering"
+assert d["en2zh"]["physical sputtering"] == "物理溅射"
+assert d["en2zh"]["sputtering"] == "溅射"
+assert q["alias_index"]["物理溅射"] == "physical-sputtering"
+assert "物理溅射" in q["concepts"]["physical-sputtering"]["all_terms"]
+assert "物理溅射" not in q["concepts"]["sputtering"]["all_terms"]
+assert sum(1 for v in d["zh2en"].values() if v == "physical sputtering") >= 1
+print("PROJECTION_OK")
 ```
 
 ## 4. Gates (each with recorded exit code)

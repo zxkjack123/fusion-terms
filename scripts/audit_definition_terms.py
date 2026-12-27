@@ -47,7 +47,9 @@ def main(argv: list[str] | None = None) -> int:
     rows_with_findings: set[int] = set()
     lines = path.read_text(encoding="utf-8").splitlines()
     if not lines:
-        print(f"audit_definition_terms: empty definitions file: {path}", file=sys.stderr)
+        print(
+            f"audit_definition_terms: empty definitions file: {path}", file=sys.stderr
+        )
         return 2
     for lineno, line in enumerate(lines, start=1):
         if not line.strip() or line.lstrip().startswith("#"):

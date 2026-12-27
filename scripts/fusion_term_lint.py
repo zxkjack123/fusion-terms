@@ -44,7 +44,9 @@ def build_parser() -> argparse.ArgumentParser:
         help="who reads the text; profile entries may map severities per audience",
     )
     p.add_argument("--format", choices=("json", "text"), default="json")
-    p.add_argument("--root", default=str(REPO_ROOT), help="repository root (default: repo)")
+    p.add_argument(
+        "--root", default=str(REPO_ROOT), help="repository root (default: repo)"
+    )
     p.add_argument("--registry-dir", default=DEFAULT_REGISTRY)
     p.add_argument("--substitutions", default=DEFAULT_SUBSTITUTIONS)
     p.add_argument("--profiles-dir", default=DEFAULT_PROFILES_DIR)
@@ -70,7 +72,9 @@ def main(argv: list[str] | None = None) -> int:
 
     if not paths:
         if sys.stdin.isatty():
-            print("fusion-term-lint: no input (give a path or pipe text)", file=sys.stderr)
+            print(
+                "fusion-term-lint: no input (give a path or pipe text)", file=sys.stderr
+            )
             return 2
         text = sys.stdin.read()
         from pipeline.term_lint import (  # local import
@@ -102,7 +106,9 @@ def main(argv: list[str] | None = None) -> int:
     else:
         missing = [str(p) for p in paths if not p.exists()]
         if missing:
-            print(f"fusion-term-lint: no such path: {', '.join(missing)}", file=sys.stderr)
+            print(
+                f"fusion-term-lint: no such path: {', '.join(missing)}", file=sys.stderr
+            )
             return 2
         findings = lint_paths(
             root,

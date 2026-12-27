@@ -383,9 +383,15 @@ def validate_registry(terms_dir: Path) -> None:
             )
         term, context, reason = r.fields
         if not term.strip() or not context.strip() or not reason.strip():
-            _fail(r.path, r.lineno, "term, allowed_context and reason must be non-empty")
+            _fail(
+                r.path, r.lineno, "term, allowed_context and reason must be non-empty"
+            )
         if term not in bad_aliases:
-            _fail(r.path, r.lineno, f"scope exception term {term!r} is not a forbidden/deprecated alias")
+            _fail(
+                r.path,
+                r.lineno,
+                f"scope exception term {term!r} is not a forbidden/deprecated alias",
+            )
         if term.lower() not in context.lower():
             _fail(
                 r.path,

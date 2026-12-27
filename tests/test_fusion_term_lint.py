@@ -132,12 +132,18 @@ def test_every_finding_is_traceable() -> None:
         path_part, _, lineno = source.rpartition(":")
         name = Path(path_part).name
         assert name in registry_lines, f"unknown source file: {source}"
-        assert 1 <= int(lineno) <= len(registry_lines[name]), f"line out of range: {source}"
+        assert 1 <= int(lineno) <= len(registry_lines[name]), (
+            f"line out of range: {source}"
+        )
 
 
 # AC6 — the tool never writes the registry
 def test_registry_untouched() -> None:
-    before = {p: hashlib.sha256(p.read_bytes()).hexdigest() for p in REGISTRY_FILES if p.exists()}
+    before = {
+        p: hashlib.sha256(p.read_bytes()).hexdigest()
+        for p in REGISTRY_FILES
+        if p.exists()
+    }
     _json(
         "--profile",
         "pB-Fuel-Cycle",
@@ -145,7 +151,11 @@ def test_registry_untouched() -> None:
         "external",
         str(FIXTURES / "pb_fuel_cycle_excerpt.md"),
     )
-    after = {p: hashlib.sha256(p.read_bytes()).hexdigest() for p in REGISTRY_FILES if p.exists()}
+    after = {
+        p: hashlib.sha256(p.read_bytes()).hexdigest()
+        for p in REGISTRY_FILES
+        if p.exists()
+    }
     assert before == after
 
 
@@ -235,6 +245,7 @@ def test_inline_code_is_masked() -> None:
 
 # ---- 2026-12-18: English matching is case-insensitive --------------------
 
+
 def test_english_matching_is_case_insensitive() -> None:
     from pipeline.term_lint import BadTerm
 
@@ -269,6 +280,7 @@ def test_english_hit_is_real_in_registry() -> None:
 
 # ---- 2026-12-18: short CJK terms are downgraded, long ones stay errors ----
 
+
 def test_short_cjk_downgraded_but_long_stays_error() -> None:
     from pipeline.term_lint import BadTerm
 
@@ -299,7 +311,9 @@ def test_short_cjk_downgraded_but_long_stays_error() -> None:
     assert by_term["端口插件"]["severity"] == "error"
 
 
-def test_stale_substitution_row_does_not_resurrect_removed_alias(tmp_path: Path) -> None:
+def test_stale_substitution_row_does_not_resurrect_removed_alias(
+    tmp_path: Path,
+) -> None:
     """The generated substitutions TSV must never outvote the current registry."""
     from pipeline.term_lint import load_registry, merge_substitutions
 

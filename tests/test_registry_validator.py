@@ -602,11 +602,15 @@ def _scope_registry(tmp_path: Path, scope_text: str) -> Path:
         ),
         evidence="iter\thttps://www.iter.org\t\t\t2026-02-04\n",
     )
-    (terms_dir / "registry" / "scope_exceptions.tsv").write_text(scope_text, encoding="utf-8")
+    (terms_dir / "registry" / "scope_exceptions.tsv").write_text(
+        scope_text, encoding="utf-8"
+    )
     return terms_dir
 
 
-def test_validate_registry_accepts_scope_exception_with_case_variant(tmp_path: Path) -> None:
+def test_validate_registry_accepts_scope_exception_with_case_variant(
+    tmp_path: Path,
+) -> None:
     repo_root = Path(__file__).resolve().parents[1]
     terms_dir = _scope_registry(
         tmp_path,
@@ -618,7 +622,9 @@ def test_validate_registry_accepts_scope_exception_with_case_variant(tmp_path: P
 
 def test_validate_registry_rejects_scope_exception_without_term(tmp_path: Path) -> None:
     repo_root = Path(__file__).resolve().parents[1]
-    terms_dir = _scope_registry(tmp_path, "mhd pressure drop\tunrelated phrase\treason\n")
+    terms_dir = _scope_registry(
+        tmp_path, "mhd pressure drop\tunrelated phrase\treason\n"
+    )
     p = _run_validator(repo_root, terms_dir)
     assert p.returncode != 0
     combined = (p.stdout or "") + "\n" + (p.stderr or "")

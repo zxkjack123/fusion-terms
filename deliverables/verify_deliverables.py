@@ -8,6 +8,7 @@
   03 无图形界面说明：页数 ≥10、表格 ≥8、汉字 ≥10000
 另查：docx 能被 python-docx 打开、PNG 均存在且非空、PDF 字体已嵌入。
 """
+
 from __future__ import annotations
 
 import json
@@ -31,7 +32,14 @@ results: list[tuple[str, str, str, str]] = []  # (gate, metric, value, verdict)
 
 
 def rec(gate: str, metric: str, value, ok: bool, expect: str = ""):
-    results.append((gate, metric, str(value), "PASS" if ok else "FAIL" + (f" (需 {expect})" if expect else "")))
+    results.append(
+        (
+            gate,
+            metric,
+            str(value),
+            "PASS" if ok else "FAIL" + (f" (需 {expect})" if expect else ""),
+        )
+    )
     return ok
 
 
@@ -54,6 +62,7 @@ def pdf_fonts_embedded(pdf: Path) -> tuple[int, int]:
 
 def doc_stats(path: Path) -> dict:
     import docx
+
     d = docx.Document(str(path))
     text = "\n".join(p.text for p in d.paragraphs)
     for t in d.tables:
@@ -65,8 +74,13 @@ def doc_stats(path: Path) -> dict:
     h2 = sum(1 for p in d.paragraphs if p.style.name == "Heading 2")
     h3 = sum(1 for p in d.paragraphs if p.style.name == "Heading 3")
     return {
-        "han": han, "chars": len(text), "tables": len(d.tables),
-        "images": len(d.inline_shapes), "h1": h1, "h2": h2, "h3": h3,
+        "han": han,
+        "chars": len(text),
+        "tables": len(d.tables),
+        "images": len(d.inline_shapes),
+        "h1": h1,
+        "h2": h2,
+        "h3": h3,
         "paras": len(d.paragraphs),
     }
 
@@ -80,14 +94,26 @@ def check_chapter_substance() -> None:
         tables = len(re.findall(r"\n\|---", t))
         figs = len(re.findall(r"!\[", t))
         rec(g, f"{f.name} 表/图", f"{tables}表 {figs}图", tables + figs >= 1, "≥1")
-    rec(g, "章节数", len(list(manual.glob("part-*.md"))), len(list(manual.glob("part-*.md"))) >= 16, "≥16")
+    rec(
+        g,
+        "章节数",
+        len(list(manual.glob("part-*.md"))),
+        len(list(manual.glob("part-*.md"))) >= 16,
+        "≥16",
+    )
 
 
 def check_doc1() -> None:
     g = "01 使用说明书"
     if not rec(g, "docx 存在", DOC1, DOC1.exists()):
         return
-    rec(g, "文件大小 (MB)", f"{DOC1.stat().st_size/1e6:.2f}", DOC1.stat().st_size > 300_000, ">0.3MB")
+    rec(
+        g,
+        "文件大小 (MB)",
+        f"{DOC1.stat().st_size / 1e6:.2f}",
+        DOC1.stat().st_size > 300_000,
+        ">0.3MB",
+    )
     pdf = BUILD / "render" / (DOC1.stem + ".pdf")
     pages = pdf_pages(pdf)
     rec(g, "页数", pages, pages >= 45, "≥45")
@@ -118,7 +144,9 @@ def check_doc2() -> None:
     rec(g, "目录页码命中", f"{hit}/{total}", hit == total)
     rec(g, "页码两遍稳定", st.get("stable"), bool(st.get("stable")))
     d = __import__("docx").Document(str(DOC2))
-    rec(g, "docx 可打开(段落数)", len(d.paragraphs), len(d.paragraphs) > 10000, ">10000")
+    rec(
+        g, "docx 可打开(段落数)", len(d.paragraphs), len(d.paragraphs) > 10000, ">10000"
+    )
     emb, tot = pdf_fonts_embedded(pdf)
     rec(g, "PDF 字体嵌入", f"{emb}/{tot}", tot > 0 and emb == tot)
 
@@ -142,9 +170,15 @@ def check_figures() -> None:
     for pref in FIGS_REQUIRED:
         hit = [n for n in names if n.startswith(pref)]
         size = (FIGS / hit[0]).stat().st_size if hit else 0
-        rec(g, f"{pref}*.png", f"{size/1024:.0f}KB" if hit else "缺失",
-            bool(hit) and size > 40_000, ">40KB")
+        rec(
+            g,
+            f"{pref}*.png",
+            f"{size / 1024:.0f}KB" if hit else "缺失",
+            bool(hit) and size > 40_000,
+            ">40KB",
+        )
     from PIL import Image
+
     for n in names:
         if any(n.startswith(p) for p in FIGS_REQUIRED):
             with Image.open(FIGS / n) as im:

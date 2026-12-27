@@ -198,9 +198,7 @@ def main() -> None:
     else:
         # ``alias`` rows attach surface forms to an existing concept; they carry
         # no definition, so they are importable in default mode too.
-        candidates = [
-            r for r in diff_rows if r.get("status") in ("approved", "alias")
-        ]
+        candidates = [r for r in diff_rows if r.get("status") in ("approved", "alias")]
 
     if not candidates:
         print("No importable entries found in diff file.")
@@ -396,14 +394,13 @@ def main() -> None:
             )
         for bad_zh in zh_deprecated:
             alias_lines_extra.append(
-                f"{bad_zh}\t{concept_id}\tzh\tdeprecated"
-                f"\t源语料写法，非标准：应为 {zh}"
+                f"{bad_zh}\t{concept_id}\tzh\tdeprecated\t源语料写法，非标准：应为 {zh}"
             )
 
         # evidence.tsv: concept_id, source, quote, added_by, added_at
-        evidence_quote = row.get("evidence_quote", "").strip() or row.get(
-            "evidence", ""
-        ).strip()
+        evidence_quote = (
+            row.get("evidence_quote", "").strip() or row.get("evidence", "").strip()
+        )
         evidence_line = (
             f"{concept_id}\t{args.evidence_url}\t{evidence_quote}"
             f"\timport_approved_terms\t{today}"
